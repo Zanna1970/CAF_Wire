@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Scarica repository
         uses: actions/checkout@v4
@@ -62,6 +62,19 @@ jobs:
         with:
           path: "."
 
+      - name: Attendi indicizzazione artifact
+        run: sleep 6
+
       - name: Pubblica su GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Attesa prima del secondo tentativo
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 12
+
+      - name: Pubblica su GitHub Pages (riprova)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
