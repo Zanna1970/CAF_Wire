@@ -1,8 +1,30 @@
 {
   "date": "2026-11-17",
-  "updated_at": "2026-12-04T17:45:50.228610+01:00",
-  "count": 1,
+  "updated_at": "2026-12-04T18:00:03.413938+01:00",
+  "count": 3,
   "articles": [
+    {
+      "id": "1b0d5edc8bde6612",
+      "title": "Carta anziani, il bonus da 300 euro non sarà per tutti: ecco come funziona e chi potrà riceverlo",
+      "url": "https://www.lavoroediritti.com/soldi-e-diritti/bonus-anziani-300-euro-2027",
+      "summary": "Nel 2027 milioni di pensionati potrebbero ricevere un contributo di 300 euro per acquistare medicinali, pagare visite specialistiche e sostenere altre spese sanitarie. È il cosiddetto bonus anziani 300 euro, una delle misure previste dalla nuova Legge di...",
+      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/11/carta-anziani-300-euro-2027-bonus-pensionati-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-11-17T14:30:09+01:00",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "b16c934037dfcf73",
+      "title": "Assegno unico, pagamenti di novembre al via: le date INPS e aumenti in arrivo",
+      "url": "https://www.lavoroediritti.com/soldi-e-diritti/assegno-unico-novembre-pagamenti-novita-2027",
+      "summary": "Arriva una nuova boccata d’ossigeno per le famiglie che ricevono l’Assegno unico e universale per i figli a carico. Da una parte si avvicinano i pagamenti della mensilità, con alcune possibili anticipazioni rispetto alle date stabilite dall’INPS....",
+      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/11/assegno-unico-novembre-2026-pagamenti-inps-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-11-17T11:33:37+01:00",
+      "date": "2026-11-17"
+    },
     {
       "id": "0c5a427f73a7a592",
       "title": "Ristorni dei frontalieri, oltre 9 milioni a Como e 4,8 alla Provincia: ecco tutti i fondi per il territorio",

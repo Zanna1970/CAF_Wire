@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-12-04T17:45:50.228610+01:00",
-  "count": 6,
+  "updated_at": "2026-12-04T18:00:03.413938+01:00",
+  "count": 5,
   "articles": [
+    {
+      "id": "3601c02baa884a8f",
+      "title": "Pensioni di dicembre, l’INPS conferma due pagamenti extra oltre alla tredicesima: a chi spettano",
+      "url": "https://www.lavoroediritti.com/pensioni-oggi/pensioni-dicembre-2026-quattordicesima-bonus-natale",
+      "summary": "Non solo tredicesima. Per alcuni pensionati, l’ultimo assegno del 2026 sarà particolarmente ricco grazie all’arrivo di altre due somme aggiuntive. L’INPS ha infatti comunicato di aver concluso le elaborazioni per il pagamento della quattordicesima e...",
+      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/11/pensioni-dicembre-2026-quattordicesima-bonus-natale-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-11-30T17:00:00+01:00",
+      "date": "2026-11-30"
+    },
     {
       "id": "fa85516a52d63545",
       "title": "Ristorni frontalieri, a Verbania un milione di euro in meno",
@@ -12,28 +23,6 @@
       "source": "Verbania Notizie",
       "category": "Frontalieri",
       "published_at": "2026-11-30T08:01:00+01:00",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "80dddf54e1730ec5",
-      "title": "Gente di mare: ampliata la platea dei beneficiari dell’esonero contributivo",
-      "url": "https://www.ipsoa.it/documents/quotidiano/2026/11/30/mare-ampliata-platea-beneficiari-esonero-contributivo",
-      "summary": "Con il messaggio n. 3922 del 2026, l’INPS chiarisce gli effetti delle modifiche apportate dalla Legge n. 70/2026 al Codice della navigazione. A decorrere dal 10 maggio 2026, l’esonero contributivo per la salvaguardia dell’occupazione della gente di mare è...",
-      "image": "",
-      "source": "IPSOA · Lavoro",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-11-30T06:00:00+01:00",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "0499dd7d545fd4e5",
-      "title": "Ex ILVA e indotto: adempimenti SIISL prorogati al 3 marzo 2027",
-      "url": "https://www.ipsoa.it/documents/quotidiano/2026/11/30/ex-ilva-indotto-adempimenti-siisl-prorogati-3-marzo-2027",
-      "summary": "Con il messaggio n. 3927 del 2026, l’INPS fornisce chiarimenti sulle modalità di iscrizione alla piattaforma SIISL, sugli obblighi di attivazione lavorativa e sul regime sanzionatorio applicabile ai beneficiari delle prestazioni integrative previste dagli...",
-      "image": "",
-      "source": "IPSOA · Lavoro",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-11-30T06:00:00+01:00",
       "date": "2026-11-30"
     },
     {

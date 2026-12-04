@@ -1,8 +1,19 @@
 {
   "date": "2026-11-23",
-  "updated_at": "2026-12-04T17:45:50.228610+01:00",
-  "count": 2,
+  "updated_at": "2026-12-04T18:00:03.413938+01:00",
+  "count": 3,
   "articles": [
+    {
+      "id": "9dc2bca24dae29ac",
+      "title": "Pensionati, attenzione alle lettere dell’INPS: cambia il modo di riceverle e leggerle",
+      "url": "https://www.lavoroediritti.com/pensioni-oggi/comunicazioni-inps-send-2027",
+      "summary": "Dal 2027 cambia il modo in cui l’INPS comunica con i pensionati e con gli altri cittadini che ricevono determinate prestazioni. Le tradizionali lettere e raccomandate cartacee lasceranno progressivamente spazio alle notifiche digitali, consultabili...",
+      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/11/comunicazioni-inps-send-2027-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-11-23T17:50:45+01:00",
+      "date": "2026-11-23"
+    },
     {
       "id": "e6c413fb333251f1",
       "title": "Istituzione dei codici tributo per il versamento anticipato, tramite modello “F24 Versamenti con elementi identificativi” (F24 ELIDE), di somme commisurate alle ritenute e alle imposte sostitutive su utili...",
