@@ -30,25 +30,75 @@ function initAmbientParticles() {
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
 
+  // Offscreen canvas ridotto per ottenere una sfumatura setosa da aurora reale a 60fps
+  const off = document.createElement("canvas");
+  const offCtx = off.getContext("2d");
+  if (!offCtx) return;
+
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let width = 0;
   let height = 0;
-  let particles = [];
-  const mouse = { x: -999, y: -999 };
+  let ow = 0;
+  let oh = 0;
+  let t = 0;
 
-  function buildParticles() {
-    const targetCount = Math.max(120, Math.min(260, Math.floor((width * height) / 6000)));
-    particles = [];
-    for (let i = 0; i < targetCount; i++) {
-      particles.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.42,
-        vy: (Math.random() - 0.5) * 0.42,
-        r: 1.3 + Math.random() * 1.9,
-      });
-    }
-  }
+  const targetMouse = { x: -999, y: -999 };
+  const smoothMouse = { x: -999, y: -999 };
+
+  const ribbons = [
+    {
+      baseY: 0.26,
+      thickness: 0.34,
+      amp1: 0.08,
+      amp2: 0.045,
+      freq1: 0.015,
+      freq2: 0.032,
+      speed1: 0.012,
+      speed2: 0.018,
+      phase: 0.0,
+      dark: ["rgba(16,185,129,0)", "rgba(16,185,129,0.42)", "rgba(34,211,238,0.28)", "rgba(59,130,246,0)"],
+      light: ["rgba(16,185,129,0)", "rgba(16,185,129,0.22)", "rgba(14,165,233,0.16)", "rgba(37,99,235,0)"],
+    },
+    {
+      baseY: 0.45,
+      thickness: 0.38,
+      amp1: 0.09,
+      amp2: 0.05,
+      freq1: 0.012,
+      freq2: 0.027,
+      speed1: 0.009,
+      speed2: 0.015,
+      phase: 1.7,
+      dark: ["rgba(56,189,248,0)", "rgba(56,189,248,0.36)", "rgba(59,130,246,0.26)", "rgba(139,92,246,0)"],
+      light: ["rgba(14,165,233,0)", "rgba(14,165,233,0.20)", "rgba(37,99,235,0.14)", "rgba(124,58,237,0)"],
+    },
+    {
+      baseY: 0.64,
+      thickness: 0.35,
+      amp1: 0.085,
+      amp2: 0.04,
+      freq1: 0.017,
+      freq2: 0.029,
+      speed1: 0.011,
+      speed2: 0.014,
+      phase: 3.3,
+      dark: ["rgba(139,92,246,0)", "rgba(139,92,246,0.30)", "rgba(16,185,129,0.24)", "rgba(16,185,129,0)"],
+      light: ["rgba(124,58,237,0)", "rgba(124,58,237,0.16)", "rgba(5,150,105,0.14)", "rgba(5,150,105,0)"],
+    },
+    {
+      baseY: 0.82,
+      thickness: 0.32,
+      amp1: 0.07,
+      amp2: 0.04,
+      freq1: 0.014,
+      freq2: 0.025,
+      speed1: 0.010,
+      speed2: 0.016,
+      phase: 4.8,
+      dark: ["rgba(52,211,153,0)", "rgba(52,211,153,0.30)", "rgba(37,99,235,0.22)", "rgba(37,99,235,0)"],
+      light: ["rgba(5,150,105,0)", "rgba(5,150,105,0.18)", "rgba(37,99,235,0.12)", "rgba(37,99,235,0)"],
+    },
+  ];
 
   function resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -57,103 +107,148 @@ function initAmbientParticles() {
     canvas.width = Math.floor(width * dpr);
     canvas.height = Math.floor(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    buildParticles();
+
+    ow = Math.max(180, Math.floor(width / 6));
+    oh = Math.max(120, Math.floor(height / 6));
+    off.width = ow;
+    off.height = oh;
   }
 
   window.addEventListener("mousemove", (e) => {
-    mouse.x = e.clientX;
-    mouse.y = e.clientY;
+    targetMouse.x = e.clientX;
+    targetMouse.y = e.clientY;
+    if (smoothMouse.x < 0) {
+      smoothMouse.x = e.clientX;
+      smoothMouse.y = e.clientY;
+    }
   });
 
   document.addEventListener("mouseleave", () => {
-    mouse.x = -999;
-    mouse.y = -999;
+    targetMouse.x = -999;
+    targetMouse.y = -999;
   });
 
   function draw() {
-    if (width === 0 || height === 0) {
+    if (width === 0 || height === 0 || ow === 0 || oh === 0) {
       requestAnimationFrame(draw);
       return;
     }
 
-    ctx.clearRect(0, 0, width, height);
-    const isDark = document.documentElement.getAttribute("data-theme") !== "light";
-    const dotColor = isDark ? "96, 165, 250" : "37, 99, 235";
-    const lineColor = isDark ? "56, 189, 248" : "59, 130, 246";
-    const maxDist = 130;
-    const maxDistSq = maxDist * maxDist;
-
-    if (mouse.x > 0 && mouse.y > 0) {
-      const grad = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 220);
-      grad.addColorStop(0, isDark ? "rgba(59, 130, 246, 0.16)" : "rgba(37, 99, 235, 0.11)");
-      grad.addColorStop(0.5, isDark ? "rgba(16, 185, 129, 0.06)" : "rgba(5, 150, 105, 0.04)");
-      grad.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(mouse.x, mouse.y, 220, 0, Math.PI * 2);
-      ctx.fill();
+    if (!reduceMotion) {
+      t += 1;
+      if (targetMouse.x > 0) {
+        smoothMouse.x += (targetMouse.x - smoothMouse.x) * 0.07;
+        smoothMouse.y += (targetMouse.y - smoothMouse.y) * 0.07;
+      } else {
+        smoothMouse.x = -999;
+        smoothMouse.y = -999;
+      }
     }
 
-    for (let i = 0; i < particles.length; i++) {
-      const p = particles[i];
-      if (!reduceMotion) {
-        p.x += p.vx;
-        p.y += p.vy;
+    const isDark = document.documentElement.getAttribute("data-theme") !== "light";
+    offCtx.clearRect(0, 0, ow, oh);
+    offCtx.globalCompositeOperation = isDark ? "screen" : "source-over";
 
-        if (mouse.x > 0 && mouse.y > 0) {
-          const mdx = mouse.x - p.x;
-          const mdy = mouse.y - p.y;
-          const mDistSq = mdx * mdx + mdy * mdy;
-          if (mDistSq > 900 && mDistSq < 32400) {
-            p.x += mdx * 0.006;
-            p.y += mdy * 0.006;
+    const mx = smoothMouse.x > 0 ? (smoothMouse.x / width) * ow : -999;
+    const my = smoothMouse.y > 0 ? (smoothMouse.y / height) * oh : -999;
+    const step = 6;
+
+    for (let r = 0; r < ribbons.length; r++) {
+      const rb = ribbons[r];
+      const colors = isDark ? rb.dark : rb.light;
+      const topPts = [];
+      const botPts = [];
+      let minTop = oh;
+      let maxBot = 0;
+
+      for (let x = 0; x <= ow + step; x += step) {
+        const wave =
+          Math.sin(x * rb.freq1 + t * rb.speed1 + rb.phase) * (oh * rb.amp1) +
+          Math.cos(x * rb.freq2 - t * rb.speed2 + rb.phase * 0.7) * (oh * rb.amp2);
+
+        const swell = 0.75 + 0.35 * Math.sin(x * 0.021 - t * 0.013 + rb.phase);
+        const halfH = oh * rb.thickness * 0.5 * swell;
+
+        let centerY = oh * rb.baseY + wave;
+
+        if (mx > 0 && my > 0) {
+          const dx = x - mx;
+          const dy = centerY - my;
+          const dist = Math.hypot(dx, dy);
+          const radius = ow * 0.28;
+          if (dist < radius) {
+            const pull = Math.sin((1 - dist / radius) * Math.PI * 0.5);
+            centerY += (my - centerY) * 0.25 * pull;
           }
         }
 
-        if (p.x < 0 || p.x > width) p.vx *= -1;
-        if (p.y < 0 || p.y > height) p.vy *= -1;
-        p.x = Math.max(0, Math.min(width, p.x));
-        p.y = Math.max(0, Math.min(height, p.y));
+        const yt = centerY - halfH;
+        const yb = centerY + halfH;
+        if (yt < minTop) minTop = yt;
+        if (yb > maxBot) maxBot = yb;
+        topPts.push({ x, y: yt });
+        botPts.push({ x, y: yb });
       }
 
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(${dotColor}, ${isDark ? 0.55 : 0.38})`;
-      ctx.fill();
+      const grad = offCtx.createLinearGradient(0, minTop, 0, maxBot);
+      grad.addColorStop(0, colors[0]);
+      grad.addColorStop(0.35, colors[1]);
+      grad.addColorStop(0.68, colors[2]);
+      grad.addColorStop(1, colors[3]);
 
-      for (let j = i + 1; j < particles.length; j++) {
-        const q = particles[j];
-        const dx = p.x - q.x;
-        const dy = p.y - q.y;
-        const distSq = dx * dx + dy * dy;
-        if (distSq < maxDistSq) {
-          const dist = Math.sqrt(distSq);
-          const alpha = (1 - dist / maxDist) * (isDark ? 0.22 : 0.14);
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(q.x, q.y);
-          ctx.strokeStyle = `rgba(${lineColor}, ${alpha})`;
-          ctx.lineWidth = 0.9;
-          ctx.stroke();
-        }
+      offCtx.beginPath();
+      offCtx.moveTo(topPts[0].x, topPts[0].y);
+      for (let i = 1; i < topPts.length; i++) {
+        offCtx.lineTo(topPts[i].x, topPts[i].y);
       }
+      for (let i = botPts.length - 1; i >= 0; i--) {
+        offCtx.lineTo(botPts[i].x, botPts[i].y);
+      }
+      offCtx.closePath();
+      offCtx.fillStyle = grad;
+      offCtx.fill();
 
-      if (mouse.x > 0 && mouse.y > 0) {
-        const mdx = p.x - mouse.x;
-        const mdy = p.y - mouse.y;
-        const mDistSq = mdx * mdx + mdy * mdy;
-        if (mDistSq < 28900) {
-          const mDist = Math.sqrt(mDistSq);
-          const mAlpha = (1 - mDist / 170) * (isDark ? 0.42 : 0.28);
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = `rgba(16, 185, 129, ${mAlpha})`;
-          ctx.lineWidth = 1.1;
-          ctx.stroke();
-        }
+      // Fasci verticali luminosi tipici dell'aurora boreale
+      for (let i = 0; i < topPts.length; i += 2) {
+        const tp = topPts[i];
+        const bp = botPts[i];
+        const shimmer = 0.5 + 0.5 * Math.sin(tp.x * 0.14 + t * 0.028 + r);
+        if (shimmer < 0.35) continue;
+
+        const rayGrad = offCtx.createLinearGradient(tp.x, tp.y, tp.x, bp.y);
+        rayGrad.addColorStop(0, "rgba(0,0,0,0)");
+        rayGrad.addColorStop(0.45, colors[1]);
+        rayGrad.addColorStop(1, "rgba(0,0,0,0)");
+
+        offCtx.beginPath();
+        offCtx.moveTo(tp.x, tp.y);
+        offCtx.lineTo(tp.x, bp.y);
+        offCtx.strokeStyle = rayGrad;
+        offCtx.globalAlpha = shimmer * (isDark ? 0.32 : 0.22);
+        offCtx.lineWidth = 4;
+        offCtx.stroke();
       }
+      offCtx.globalAlpha = 1;
     }
+
+    ctx.clearRect(0, 0, width, height);
+    ctx.save();
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(off, 0, 0, width, height);
+
+    // Velo luminoso soffuso che segue il puntatore
+    if (smoothMouse.x > 0 && smoothMouse.y > 0) {
+      const mGrad = ctx.createRadialGradient(smoothMouse.x, smoothMouse.y, 0, smoothMouse.x, smoothMouse.y, 260);
+      mGrad.addColorStop(0, isDark ? "rgba(52, 211, 153, 0.16)" : "rgba(16, 185, 129, 0.10)");
+      mGrad.addColorStop(0.5, isDark ? "rgba(56, 189, 248, 0.07)" : "rgba(37, 99, 235, 0.05)");
+      mGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = mGrad;
+      ctx.beginPath();
+      ctx.arc(smoothMouse.x, smoothMouse.y, 260, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
 
     if (!reduceMotion) {
       requestAnimationFrame(draw);
