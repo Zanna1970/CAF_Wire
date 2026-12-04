@@ -22,16 +22,16 @@ IT_MONTHS = {
 }
 
 FEEDS = [
-    # Frontalieri · Ticino & Italia
+    # Frontalieri · Ticino & Italia (tutte gratuite)
     {
-        "name": "VareseNews · Frontalieri",
+        "name": "VareseNews \u00b7 Frontalieri",
         "url": "https://www.varesenews.it/feed/",
         "category": "Frontalieri",
         "max_items": 10,
         "frontalieri_filter": True,
     },
     {
-        "name": "Frontalieri · Ticino & Svizzera",
+        "name": "Frontalieri \u00b7 Ticino & Svizzera",
         "url": "https://news.google.com/rss/search?q=(frontalieri+OR+frontaliere)+(fisco+OR+tasse+OR+%22imposta+alla+fonte%22+OR+ristorni+OR+LPP+OR+pilastro+OR+telelavoro+OR+%22tassa+salute%22+OR+figli+OR+OCST)&hl=it&gl=CH&ceid=CH:it",
         "category": "Frontalieri",
         "max_items": 12,
@@ -40,7 +40,7 @@ FEEDS = [
         "frontalieri_filter": True,
     },
     {
-        "name": "Frontalieri · Italia & Confine",
+        "name": "Frontalieri \u00b7 Italia & Confine",
         "url": "https://news.google.com/rss/search?q=(frontalieri+OR+frontaliere)+(Svizzera+OR+Ticino)+(fisco+OR+730+OR+INPS+OR+NASPI+OR+franchigia+OR+%22tassa+salute%22+OR+ristorni+OR+pensione+OR+telelavoro)&hl=it&gl=IT&ceid=IT:it",
         "category": "Frontalieri",
         "max_items": 12,
@@ -51,13 +51,13 @@ FEEDS = [
 
     # Agenzia delle Entrate (Sito Ufficiale)
     {
-        "name": "Agenzia Entrate · News",
+        "name": "Agenzia Entrate \u00b7 News",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=79b071d0-a537-4a3d-86cc-7a7d5a36f2a9",
         "category": "Agenzia Entrate",
         "max_items": 15,
     },
     {
-        "name": "Agenzia Entrate · Normativa e Prassi",
+        "name": "Agenzia Entrate \u00b7 Normativa e Prassi",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
         "category": "Agenzia Entrate",
         "max_items": 15,
@@ -65,25 +65,25 @@ FEEDS = [
 
     # INPS & Ministero del Lavoro (Siti Ufficiali)
     {
-        "name": "INPS · News",
+        "name": "INPS \u00b7 News",
         "url": "https://www.inps.it/it/it.rss.news.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
     },
     {
-        "name": "INPS · Circolari",
+        "name": "INPS \u00b7 Circolari",
         "url": "https://www.inps.it/it/it.rss.circolari.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
     },
     {
-        "name": "INPS · Messaggi",
+        "name": "INPS \u00b7 Messaggi",
         "url": "https://www.inps.it/it/it.rss.messaggi.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
     },
     {
-        "name": "INPS · Comunicati",
+        "name": "INPS \u00b7 Comunicati",
         "url": "https://www.inps.it/it/it.rss.comunicati.xml",
         "category": "INPS & Lavoro",
         "max_items": 12,
@@ -97,20 +97,7 @@ FEEDS = [
         "caf_filter": True,
     },
 
-    # Fisco & Prassi Professionale
-    {
-        "name": "IPSOA · Fisco",
-        "url": "https://www.ipsoa.it/RSS-Feeds/Fisco.aspx",
-        "category": "Fisco & Prassi",
-        "max_items": 15,
-    },
-    {
-        "name": "IPSOA · Lavoro",
-        "url": "https://www.ipsoa.it/RSS-Feeds/Lavoro.aspx",
-        "category": "Fisco & Prassi",
-        "max_items": 12,
-        "caf_filter": True,
-    },
+    # Fisco & Prassi (solo testate 100% gratuite, senza paywall)
     {
         "name": "FISCOeTASSE",
         "url": "https://www.fiscoetasse.com/feed",
@@ -119,13 +106,26 @@ FEEDS = [
         "caf_filter": True,
     },
     {
-        "name": "Il Sole 24 Ore · Norme e Tributi",
-        "url": "https://www.ilsole24ore.com/rss/norme-e-tributi.xml",
+        "name": "Lavoro e Diritti",
+        "url": "https://www.lavoroediritti.com/feed",
+        "category": "Fisco & Prassi",
+        "max_items": 15,
+        "caf_filter": True,
+    },
+    {
+        "name": "PMI.it",
+        "url": "https://www.pmi.it/feed",
         "category": "Fisco & Prassi",
         "max_items": 15,
         "caf_filter": True,
     },
 ]
+
+REMOVED_SOURCES = {
+    "IPSOA \u00b7 Fisco",
+    "IPSOA \u00b7 Lavoro",
+    "Il Sole 24 Ore \u00b7 Norme e Tributi",
+}
 
 INTERNAL_OR_OFFTOPIC = re.compile(
     r"\b(bando di gara|procedura aperta|procedura negoziata|affidamento del servizio|"
@@ -148,7 +148,7 @@ CAF_KEYWORDS = re.compile(
     r"partita iva|familiari a carico|spese sanitarie|ristrutturazione|ecobonus|"
     r"superbonus|sismabonus|bonus mobili|welfare|fringe benefit|lavoro domestico|"
     r"colf|badanti|tredicesima|legge di bilancio|manovra|aliquota|aliquote|"
-    r"frontalieri|frontaliere)\b",
+    r"frontalieri|frontaliere|carta dedicata a te|assegno sociale)\b",
     re.IGNORECASE,
 )
 
@@ -253,7 +253,6 @@ def save_json(path: Path, payload) -> None:
 
 
 def fetch_ocst_frontalieri(now_rome: datetime) -> list[dict]:
-    """Scarica le news frontalieri direttamente da ocst.ch (feed Joomla o HTML)."""
     base_url = "https://www.ocst.ch/frontalieri/news-frontalieri"
     rss_url = f"{base_url}?format=feed&type=rss"
     items = []
@@ -288,7 +287,6 @@ def fetch_ocst_frontalieri(now_rome: datetime) -> list[dict]:
     except Exception as exc:
         print(f"  [!] OCST RSS non disponibile ({exc}), passo a lettura pagina...")
 
-    # Fallback: lettura diretta della pagina HTML News Frontalieri OCST
     try:
         resp = requests.get(base_url, headers=HEADERS, timeout=25)
         resp.raise_for_status()
@@ -349,10 +347,8 @@ def main():
     now_rome = datetime.now(ROME_TZ)
     fetched_articles = []
 
-    # 1. Scarica direttamente OCST Frontalieri
     fetched_articles.extend(fetch_ocst_frontalieri(now_rome))
 
-    # 2. Scarica tutti gli altri feed RSS
     for feed_cfg in FEEDS:
         print(f"Scaricamento: {feed_cfg['name']}...")
         try:
@@ -457,11 +453,21 @@ def main():
         if not arts:
             continue
 
+        cleaned_arts = [a for a in arts if a.get("source") not in REMOVED_SOURCES]
+        if len(cleaned_arts) != len(arts):
+            arts = cleaned_arts
+            day_data["articles"] = arts
+            day_data["count"] = len(arts)
+            day_data["updated_at"] = now_rome.isoformat()
+            save_json(fpath, day_data)
+
+        if not arts:
+            continue
+
         dates_index.append({"date": d_str, "count": len(arts)})
         if idx < 4:
             all_recent.extend(arts)
         elif idx < 20:
-            # Mantiene comunque gli ultimi aggiornamenti OCST/Frontalieri in homepage
             frontalieri_extra.extend([a for a in arts if a.get("category") == "Frontalieri"])
 
     unique_recent = {a["id"]: a for a in all_recent}
