@@ -12,7 +12,6 @@
 <body>
   <div class="ambient-layer" aria-hidden="true">
     <div class="ambient-liquid"></div>
-    <canvas id="bg-canvas"></canvas>
   </div>
 
   <header class="site-header">
@@ -44,32 +43,22 @@
 
   <main class="container">
     <section class="controls-bar">
-      <div class="date-tabs" id="date-tabs">
-        <button class="tab-btn active" data-mode="latest">Ultime Notizie</button>
-        <button class="tab-btn" id="btn-yesterday" data-mode="yesterday" disabled>Notizie di Ieri</button>
-        <label class="archive-select-wrap">
-          <span>Archivio</span>
-          <select id="archive-select">
-            <option value="">Seleziona una data...</option>
-          </select>
-        </label>
+      <div class="category-pills" id="category-pills">
+        <button class="pill active" data-category="Tutte">Tutte</button>
+        <button class="pill" data-category="Frontalieri">Frontalieri</button>
+        <button class="pill" data-category="Agenzia Entrate">Agenzia Entrate</button>
+        <button class="pill" data-category="INPS & Lavoro">INPS &amp; Lavoro</button>
+        <button class="pill" data-category="Fisco & Prassi">Fisco &amp; Prassi</button>
       </div>
 
       <div class="filters-row">
-        <div class="category-pills" id="category-pills">
-          <button class="pill active" data-category="Tutte">Tutte</button>
-          <button class="pill" data-category="Frontalieri">Frontalieri</button>
-          <button class="pill" data-category="Agenzia Entrate">Agenzia Entrate</button>
-          <button class="pill" data-category="INPS & Lavoro">INPS &amp; Lavoro</button>
-          <button class="pill" data-category="Fisco & Prassi">Fisco &amp; Prassi</button>
-        </div>
-
-        <div class="search-source">
-          <select id="source-filter">
-            <option value="Tutte">Tutte le fonti</option>
-          </select>
-          <input type="search" id="search-input" placeholder="Cerca (es. 730, ISEE, frontalieri, OCST, LPP...)" />
-        </div>
+        <select id="archive-select" aria-label="Archivio per data">
+          <option value="">Archivio: Ultime notizie</option>
+        </select>
+        <select id="source-filter" aria-label="Filtra per fonte">
+          <option value="Tutte">Tutte le fonti</option>
+        </select>
+        <input type="search" id="search-input" placeholder="Cerca (es. 730, ISEE, frontalieri, OCST, LPP...)" />
       </div>
     </section>
 
