@@ -207,7 +207,7 @@ main.container {
 
 .controls-bar { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
 
-.category-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+.category-pills { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 
 .pill {
   background: var(--control-bg);
@@ -221,6 +221,9 @@ main.container {
   font-size: 1.06rem;
   letter-spacing: -0.015em;
   transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .pill:hover {
@@ -231,6 +234,21 @@ main.container {
 .pill.active {
   background: var(--accent);
   border-color: var(--accent);
+  color: #ffffff;
+}
+
+.fav-count {
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 2px 8px;
+  border-radius: 999px;
+  line-height: 1.2;
+}
+
+.pill.active .fav-count {
+  background: rgba(255, 255, 255, 0.24);
   color: #ffffff;
 }
 
@@ -328,6 +346,7 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
   padding-top: 12px;
   border-top: 1px solid var(--border);
   font-size: 0.82rem;
@@ -335,6 +354,33 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
 
 .card-actions a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .card-actions a:hover { text-decoration: underline; }
+
+/* Pulsante Preferito su ogni scheda */
+.fav-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.fav-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.fav-btn.saved {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
 
 .empty-state {
   grid-column: 1 / -1;
