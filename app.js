@@ -1,6 +1,19 @@
+const FAV_KEY = "caf-wire-favorites";
+
+function loadFavoritesFromStorage() {
+  try {
+    const raw = localStorage.getItem(FAV_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (e) {
+    return [];
+  }
+}
+
 const state = {
   sections: [],
   loadedIds: new Set(),
+  favorites: loadFavoritesFromStorage(),
   dates: [],
   nextDateIndex: 0,
   isLoadingMore: false,
@@ -19,8 +32,58 @@ const els = {
   searchInput: document.getElementById("search-input"),
   categoryPills: document.getElementById("category-pills"),
   themeToggle: document.getElementById("theme-toggle"),
+  favCount: document.getElementById("fav-count"),
   sentinel: null,
 };
+
+function saveFavorites() {
+  try {
+    localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites));
+  } catch (e) {
+    console.warn("Impossibile salvare i preferiti:", e);
+  }
+  updateFavCount();
+}
+
+function isFavorite(id) {
+  return state.favorites.some((item) => item.id === id);
+}
+
+function updateFavCount() {
+  if (els.favCount) {
+    els.favCount.textContent = String(state.favorites.length);
+  }
+}
+
+function toggleFavorite(art, btnEl) {
+  const exists = isFavorite(art.id);
+  if (exists) {
+    state.favorites = state.favorites.filter((item) => item.id !== art.id);
+  } else {
+    state.favorites.unshift({
+      id: art.id,
+      title: art.title,
+      url: art.url,
+      summary: art.summary || "",
+      image: art.image || "",
+      source: art.source,
+      category: art.category,
+      published_at: art.published_at,
+      date: art.date,
+    });
+  }
+  saveFavorites();
+
+  if (state.selectedCategory === "Preferiti") {
+    populateSourceFilter();
+    renderArticles();
+  } else if (btnEl) {
+    const saved = !exists;
+    btnEl.classList.toggle("saved", saved);
+    btnEl.textContent = saved ? "\u2605 Salvata" : "\u2606 Salva";
+    btnEl.setAttribute("aria-pressed", String(saved));
+  }
+}
 
 function formatItalianDateTime(iso) {
   if (!iso) return "";
@@ -49,8 +112,8 @@ function getAllLoadedArticles() {
 }
 
 function populateSourceFilter() {
-  const allArticles = getAllLoadedArticles();
-  const sources = [...new Set(allArticles.map((a) => a.source))].sort();
+  const pool = state.selectedCategory === "Preferiti" ? state.favorites : getAllLoadedArticles();
+  const sources = [...new Set(pool.map((a) => a.source))].sort();
   const prev = state.selectedSource;
   els.sourceFilter.innerHTML = '<option value="Tutte">Tutte le fonti</option>';
   sources.forEach((src) => {
@@ -64,7 +127,13 @@ function populateSourceFilter() {
 }
 
 function matchesFilters(art) {
-  if (state.selectedCategory !== "Tutte" && art.category !== state.selectedCategory) return false;
+  if (
+    state.selectedCategory !== "Tutte" &&
+    state.selectedCategory !== "Preferiti" &&
+    art.category !== state.selectedCategory
+  ) {
+    return false;
+  }
   if (state.selectedSource !== "Tutte" && art.source !== state.selectedSource) return false;
   const q = state.searchQuery.trim().toLowerCase();
   if (q) {
@@ -115,13 +184,23 @@ function createCardElement(art) {
 
   const actions = document.createElement("div");
   actions.className = "card-actions";
+
   const readLink = document.createElement("a");
   readLink.href = art.url;
   readLink.target = "_blank";
   readLink.rel = "noopener noreferrer";
   readLink.textContent = "Apri documento / articolo \u2192";
-  actions.append(readLink);
 
+  const saved = isFavorite(art.id);
+  const favBtn = document.createElement("button");
+  favBtn.type = "button";
+  favBtn.className = saved ? "fav-btn saved" : "fav-btn";
+  favBtn.textContent = saved ? "\u2605 Salvata" : "\u2606 Salva";
+  favBtn.setAttribute("aria-pressed", String(saved));
+  favBtn.title = saved ? "Rimuovi dai preferiti" : "Aggiungi ai preferiti";
+  favBtn.addEventListener("click", () => toggleFavorite(art, favBtn));
+
+  actions.append(readLink, favBtn);
   body.append(meta, h2, summary, actions);
   card.appendChild(body);
   return card;
@@ -129,6 +208,13 @@ function createCardElement(art) {
 
 function updateSentinel() {
   if (!els.sentinel) return;
+
+  if (state.selectedCategory === "Preferiti") {
+    els.sentinel.style.display = "none";
+    return;
+  }
+
+  els.sentinel.style.display = "flex";
   els.sentinel.innerHTML = "";
   if (state.dates.length === 0) return;
 
@@ -152,9 +238,32 @@ function updateSentinel() {
 }
 
 function renderArticles() {
+  els.grid.innerHTML = "";
+
+  if (state.selectedCategory === "Preferiti") {
+    const filteredFavs = state.favorites.filter(matchesFilters);
+    els.statusBar.textContent = `Preferiti salvati: ${filteredFavs.length} su ${state.favorites.length}`;
+
+    if (filteredFavs.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent =
+        state.favorites.length === 0
+          ? "Non hai ancora salvato nessuna notizia. Premi «\u2606 Salva» su una notizia per aggiungerla ai tuoi preferiti."
+          : "Nessun preferito trovato con i filtri selezionati.";
+      els.grid.appendChild(empty);
+    } else {
+      filteredFavs.forEach((art) => {
+        els.grid.appendChild(createCardElement(art));
+      });
+    }
+
+    updateSentinel();
+    return;
+  }
+
   const totalAvailable = getAllLoadedArticles().length;
   let totalVisible = 0;
-  els.grid.innerHTML = "";
 
   state.sections.forEach((sec) => {
     const filtered = sec.articles.filter(matchesFilters);
@@ -186,6 +295,7 @@ function renderArticles() {
 }
 
 async function loadNextArchiveDays() {
+  if (state.selectedCategory === "Preferiti") return;
   if (state.isLoadingMore || state.nextDateIndex >= state.dates.length) return;
 
   const token = state.loadToken;
@@ -277,6 +387,7 @@ async function init() {
 
   const savedTheme = localStorage.getItem("caf-wire-theme") || "dark";
   updateThemeUI(savedTheme);
+  updateFavCount();
 
   const brandHome = document.getElementById("brand-home");
   if (brandHome) {
@@ -321,6 +432,12 @@ async function init() {
 
   els.archiveSelect.addEventListener("change", async (e) => {
     const dateVal = e.target.value;
+    if (state.selectedCategory === "Preferiti") {
+      state.selectedCategory = "Tutte";
+      els.categoryPills.querySelectorAll(".pill").forEach((p) => {
+        p.classList.toggle("active", p.dataset.category === "Tutte");
+      });
+    }
     if (!dateVal) {
       await loadLatest();
     } else {
@@ -333,6 +450,7 @@ async function init() {
       els.categoryPills.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
       pill.classList.add("active");
       state.selectedCategory = pill.dataset.category;
+      populateSourceFilter();
       renderArticles();
     });
   });
