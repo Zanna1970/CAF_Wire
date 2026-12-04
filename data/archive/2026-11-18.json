@@ -1,8 +1,30 @@
 {
   "date": "2026-11-18",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 3,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 5,
   "articles": [
+    {
+      "id": "f1aaa89c56cdce95",
+      "title": "Frontalieri Svizzera fuori fascia: come funziona la tassazione",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1icURoM2dMNnVUYUdjT1ZpVDlrMW1GaGdvcnhNcUdSV2QyLWgtT2dyZ3NNQ0xieF8tX24tc0Zyc2RIYnBxV25Hd2hOaXplUUhNNHFvcmNMNVg2RHU2cGlCZmNpeV9FM3dlZEQ3SnhJd2R5OTg5dkhr?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Fiscomania",
+      "category": "Frontalieri",
+      "published_at": "2026-11-18T09:00:00+01:00",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "983d3b3ab38b2315",
+      "title": "Ristorni dei frontalieri, oltre 43 milioni di euro al Varesotto. I soldi Comune per Comune",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0N1Q1BiQ2hraWFDLUJVYzVKSGQ4M1JGa00tRlVGOWJKbzJZMlNEV0RtZFhrMC1vWHZUV04tQUM5S3N2VEtIbGxSd2I4RjlwWkJCc2l0N2lCX3BCR1BseFAxVlV1bG90enEzdTg1RU83TnFQaXpabkdZV09NYXZIbA?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Il Giorno",
+      "category": "Frontalieri",
+      "published_at": "2026-11-18T09:00:00+01:00",
+      "date": "2026-11-18"
+    },
     {
       "id": "d1a752ed1f0a56d5",
       "title": "Interpello: Ritenute sugli interessi relativi a finanziamenti a medio–lungo termine – applicabilità dell'esenzione a un finanziamento erogato da un REIT estero – articolo 26, comma 5–bis, del d.P.R. n. 600...",

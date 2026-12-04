@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 13,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 15,
   "articles": [
     {
       "id": "356346b320763660",
@@ -34,6 +34,17 @@
       "source": "IPSOA · Fisco",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-03T21:00:00+01:00",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "28190c425182e486",
+      "title": "Frontalieri con figli, dal 2027 scende il netto in busta paga. Chi pagherà davvero di più?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQU5MTTcwbUhEcERRbjJVQUpfTHI4TFlJbGZNUW9xbzZmVUw0ZGQ3VnVnRjRUZFg3SFZ4Tmcxa3RfRjZtTzFRMWR4Q0JWWnhUbjhOMlYzTjVkTnI2NlFLdWMtT19BZDQ5b2gtWDlmX0VGejBUQlFLVko1NEdGaVZuR1BfeTlmQWNoT0JST1JzU0YzbWZRSEs3cFV2N2dCTndHZTNHRXRtUEU0UQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-03T14:30:26+01:00",
       "date": "2026-12-03"
     },
     {
@@ -89,6 +100,17 @@
       "source": "IPSOA · Lavoro",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-03T06:00:00+01:00",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "8c8bfb767215af38",
+      "title": "Stangata in vista per i frontalieri: da gennaio il Canton Ticino cancella le deduzioni per i figli",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPamRzNGw2NmFGc1FraFBIcWJ6dmM3MUotT1lBOEhUU0xQVEVJY3k1ZHRTM2JJS0pvaEVSMk11ZkZObzc1aGdQQS0tZTdKQ2gzcDVFR1duVG9YLVhQd2RMX2tGMVZBYlg1a0tpWmxwM3lTTVlqM3ZWanNGMGdXZmNuSE16WEppY28?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Il Giorno",
+      "category": "Frontalieri",
+      "published_at": "2026-12-03T02:01:00+01:00",
       "date": "2026-12-03"
     },
     {

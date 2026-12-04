@@ -1,8 +1,19 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 4,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 5,
   "articles": [
+    {
+      "id": "e2fae45d3192a68d",
+      "title": "Frontalieri con figli, dal 2027 saltano le deduzioni cantonali e comunali: 9 milioni in più per Cantone e Comuni",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemVZb2lacFNCcHBaUHJrbm5kSVlNMTZrV0YwLWxUOXFGYk9STDFSQVRDVXdFYmlJV29GdGxLaXdXRHBDVGhtdU4zd3pENXZsamppTmxGbFFCZEdVRmZibWlJYi1wUm11MXBHZGFHT1RUaWpGSG5ZZ09ieEQxd0V3dS1mT2JxbzlmR0E?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "MoneyMag.ch",
+      "category": "Frontalieri",
+      "published_at": "2026-12-01T19:23:00+01:00",
+      "date": "2026-12-01"
+    },
     {
       "id": "2e198cb1c702b865",
       "title": "Cinema e audiovisivo: novità su tutele previdenziali e assistenziali per lavoratori subordinati e autonomi",

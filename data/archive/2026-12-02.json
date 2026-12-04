@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 7,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 11,
   "articles": [
     {
       "id": "c53d408d09702c16",
@@ -12,6 +12,50 @@
       "source": "IPSOA · Lavoro",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-02T20:00:00+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2f8e00424e9018b2",
+      "title": "Batosta per i frontalieri, dal 2027 tagliate le deduzioni per i figli: chi perde e quanto",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEY0eDNGTG80MnQ1a0RiT0xiSEhkS0tKYmVpckkwWG1uM2xEa1J2aXl2NW1ZNC1rNjU1RHNsd0ZsQ3p5SlJfMTlDSUctVjJyU2daVnhOX0FVa0ROTy1sSG55QzFaWlE1d1RXazBiRm82SFZTSDRaQUJtakM3WW9oamNYY052czJEOEVsQVZB?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "QuiComo",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T15:03:23+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "8a34fb77d8a78e9c",
+      "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWQ2UDg0MVBLZmk2N1NhYXFTMTNKekN6dWR3QUpheWhnMFJkeWFQQ1hUWDlRdnlsZW9nYVQ4WW9BQl9KaFhaRHBjT0o1RFM2X0Q0Wml4el82WS0yX2d1QWJCOGRZbm5LSjMwQXBCRzJscTJPdHltSlFxSTE5MTJoVm1PMjNvWTRIQ2k0NUZiUk1fTW1MczNvMEZpdFlkS3A0OElKQXp0ZTVGWVVudFFVVm0za0NWMmVNZWtJakFNRQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinolibero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T11:54:00+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "bccc224f9f0f0aa2",
+      "title": "Stangata fiscale per i frontalieri, dal 2027 taglio alle deduzioni per i figli: chi ci perde e cosa cambia in busta paga",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0ZIOTlZSUJMMHRpV2hjN1NfUE95X000YjkxUGFqOUNxVGstUktPNHkybENxcE45bm1tY1ptTjhTSHcyaVo1VGVpcEl5b05SXzV0NTNmblllN1E0ZzBMM3FtU25VX2I1cHhwWlNuSjJlZi1JT18yVFF6alRkR3NWLWROSENwMEcyYlFTdjJENE5Idw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ComoZero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T11:16:34+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "72755c29f6d412f0",
+      "title": "Frontalieri, addio alle deduzioni per i figli: «Una misura scorretta»",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUxiZElLbWwzRU80a3VqZHRJWVNhRUhsNmZoQ2tpTGFwUnFIbk5RYXNmbVM5VDg0dkJvcEdpZWhiM1Z0bDJSczZkSGZmZ21MdF9EU093M3J1UVdkM2h3TlNSVzhST1lKTExjUkFHcnotYnEzcW1UUHMwOE5PX3FreUY2YzZZNE5yd09oRW84cnAyLUl5aXc2el9MSWtVN0ptMnVzeUo0VXRDWnZz?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T10:08:23+01:00",
       "date": "2026-12-02"
     },
     {

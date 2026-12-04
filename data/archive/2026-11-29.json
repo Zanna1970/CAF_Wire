@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 1,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 2,
   "articles": [
     {
       "id": "86a566abd0df3345",
@@ -12,6 +12,17 @@
       "source": "IPSOA · Lavoro",
       "category": "Fisco & Prassi",
       "published_at": "2026-11-29T19:00:00+01:00",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "4c0618ee26b41fb2",
+      "title": "Frontalieri, con i nuovi calcoli Verbania perde oltre un milione di euro di ristorni",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWlTVFdwa0pvTlg3QUVLQWFDOGxKNk9jZ0ZDRThyanMycWxwZHBJWWx3T1M2dDEzV0ZuSWNvQm1oLXJoUExKYVVOMXR4VktTZEcyZ0xtaWN0YnJTVEVQc1hvWDJCeHJwbGp0ZHB3WlhkVEVDZ1ZIQUNuWE5MMlN6eEhTclJMcGlIOEd1dVk1TWJCZFRmV0ZHQUhHTzQtZWxWWkxBQnZRMk5YVExSM2xLX3lQMA?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "La Stampa",
+      "category": "Frontalieri",
+      "published_at": "2026-11-29T05:00:00+01:00",
       "date": "2026-11-29"
     }
   ]

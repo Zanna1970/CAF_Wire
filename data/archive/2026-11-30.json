@@ -1,8 +1,19 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-12-04T17:36:52.184730+01:00",
-  "count": 5,
+  "updated_at": "2026-12-04T17:45:50.228610+01:00",
+  "count": 6,
   "articles": [
+    {
+      "id": "fa85516a52d63545",
+      "title": "Ristorni frontalieri, a Verbania un milione di euro in meno",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpkN1ZONml0Y0lmSkt6ZzVPd2tBNnVBS29id3dYcjlDMXQ5ZEZrR1BsaWRxeE55QWF4c2JFRmVZbE52OFVRVFlKNGZKeHhNZU5Scl9MTFlZU1d6bFlsdVRkSlVPeDhyck1FRUlxZ2N5NENhRE1RS25ZcjhKU2FZWnFPQ04zeFZ5T0FEVXU1Y05Wd1lDMVRvR0E0VjZ0ZzlrR2tyNNIBpgFBVV95cUxPSHdGLXo4RmxPdkpKcDVyb2RqNUw3V1ZpSjh1eXNpMTdWamxlZWFGYnpab2JYZFd6VnBuazZjSWZUS3VESDhYcmpCX3FvWUxuYnVYSmk2SndEVGVEa3dOSVlSb0VGVTREa0FiYW96MUNPNjVKcGFQeWhQVGZoREJCWWw0aThFRXo4UTVHYkRGSVRFZWhPUnBiUTU1a19JUlJTelZyWV9B?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Verbania Notizie",
+      "category": "Frontalieri",
+      "published_at": "2026-11-30T08:01:00+01:00",
+      "date": "2026-11-30"
+    },
     {
       "id": "80dddf54e1730ec5",
       "title": "Gente di mare: ampliata la platea dei beneficiari dell’esonero contributivo",
