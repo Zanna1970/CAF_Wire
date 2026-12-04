@@ -4,6 +4,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from time import mktime
+from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 import feedparser
@@ -14,44 +15,75 @@ ROME_TZ = ZoneInfo("Europe/Rome")
 DATA_DIR = Path("data")
 ARCHIVE_DIR = DATA_DIR / "archive"
 
+IT_MONTHS = {
+    "gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4,
+    "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8,
+    "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12,
+}
+
 FEEDS = [
+    # Frontalieri · Ticino & Italia
     {
-        "name": "Agenzia Entrate \u00b7 News",
+        "name": "VareseNews · Frontalieri",
+        "url": "https://www.varesenews.it/feed/",
+        "category": "Frontalieri",
+        "max_items": 10,
+        "frontalieri_filter": True,
+    },
+    {
+        "name": "Frontalieri · Ticino & Svizzera",
+        "url": "https://news.google.com/rss/search?q=(frontalieri+OR+frontaliere)+(fisco+OR+tasse+OR+%22imposta+alla+fonte%22+OR+ristorni+OR+LPP+OR+pilastro+OR+telelavoro+OR+%22tassa+salute%22+OR+figli+OR+OCST)&hl=it&gl=CH&ceid=CH:it",
+        "category": "Frontalieri",
+        "max_items": 12,
+        "google_news": True,
+        "max_age_days": 45,
+        "frontalieri_filter": True,
+    },
+    {
+        "name": "Frontalieri · Italia & Confine",
+        "url": "https://news.google.com/rss/search?q=(frontalieri+OR+frontaliere)+(Svizzera+OR+Ticino)+(fisco+OR+730+OR+INPS+OR+NASPI+OR+franchigia+OR+%22tassa+salute%22+OR+ristorni+OR+pensione+OR+telelavoro)&hl=it&gl=IT&ceid=IT:it",
+        "category": "Frontalieri",
+        "max_items": 12,
+        "google_news": True,
+        "max_age_days": 45,
+        "frontalieri_filter": True,
+    },
+
+    # Agenzia delle Entrate (Sito Ufficiale)
+    {
+        "name": "Agenzia Entrate · News",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=79b071d0-a537-4a3d-86cc-7a7d5a36f2a9",
         "category": "Agenzia Entrate",
         "max_items": 15,
-        "noise_only": True,
     },
     {
-        "name": "Agenzia Entrate \u00b7 Normativa e Prassi",
+        "name": "Agenzia Entrate · Normativa e Prassi",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
         "category": "Agenzia Entrate",
         "max_items": 15,
-        "noise_only": True,
     },
+
+    # INPS & Ministero del Lavoro (Siti Ufficiali)
     {
-        "name": "INPS \u00b7 News",
+        "name": "INPS · News",
         "url": "https://www.inps.it/it/it.rss.news.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
-        "noise_only": True,
     },
     {
-        "name": "INPS \u00b7 Circolari",
+        "name": "INPS · Circolari",
         "url": "https://www.inps.it/it/it.rss.circolari.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
-        "noise_only": True,
     },
     {
-        "name": "INPS \u00b7 Messaggi",
+        "name": "INPS · Messaggi",
         "url": "https://www.inps.it/it/it.rss.messaggi.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
-        "noise_only": True,
     },
     {
-        "name": "INPS \u00b7 Comunicati",
+        "name": "INPS · Comunicati",
         "url": "https://www.inps.it/it/it.rss.comunicati.xml",
         "category": "INPS & Lavoro",
         "max_items": 12,
@@ -64,15 +96,16 @@ FEEDS = [
         "max_items": 12,
         "caf_filter": True,
     },
+
+    # Fisco & Prassi Professionale
     {
-        "name": "IPSOA \u00b7 Fisco",
+        "name": "IPSOA · Fisco",
         "url": "https://www.ipsoa.it/RSS-Feeds/Fisco.aspx",
         "category": "Fisco & Prassi",
         "max_items": 15,
-        "noise_only": True,
     },
     {
-        "name": "IPSOA \u00b7 Lavoro",
+        "name": "IPSOA · Lavoro",
         "url": "https://www.ipsoa.it/RSS-Feeds/Lavoro.aspx",
         "category": "Fisco & Prassi",
         "max_items": 12,
@@ -86,7 +119,7 @@ FEEDS = [
         "caf_filter": True,
     },
     {
-        "name": "Il Sole 24 Ore \u00b7 Norme e Tributi",
+        "name": "Il Sole 24 Ore · Norme e Tributi",
         "url": "https://www.ilsole24ore.com/rss/norme-e-tributi.xml",
         "category": "Fisco & Prassi",
         "max_items": 15,
@@ -98,7 +131,7 @@ INTERNAL_OR_OFFTOPIC = re.compile(
     r"\b(bando di gara|procedura aperta|procedura negoziata|affidamento del servizio|"
     r"brokeraggio assicurativo|elenco cig|appalto|soggiorni invernali|soggiorni estivi|"
     r"case del maestro|omicidio|omicidi|ergastolo|delitto|rapina|aggressione|"
-    r"incidente stradale|calciomercato)\b",
+    r"incidente stradale|calciomercato|allarme bomba|traffico in tilt|code al valico)\b",
     re.IGNORECASE,
 )
 
@@ -114,7 +147,16 @@ CAF_KEYWORDS = re.compile(
     r"visto di conformit\u00e0|rottamazione|cartella|cartelle|riscossione|forfettario|"
     r"partita iva|familiari a carico|spese sanitarie|ristrutturazione|ecobonus|"
     r"superbonus|sismabonus|bonus mobili|welfare|fringe benefit|lavoro domestico|"
-    r"colf|badanti|tredicesima|legge di bilancio|manovra|aliquota|aliquote)\b",
+    r"colf|badanti|tredicesima|legge di bilancio|manovra|aliquota|aliquote|"
+    r"frontalieri|frontaliere)\b",
+    re.IGNORECASE,
+)
+
+FRONTALIERI_KEYWORDS = re.compile(
+    r"\b(frontalieri|frontaliere|frontalierato|imposta alla fonte|ristorni|"
+    r"tassa salute|tassa sulla salute|decreto omnibus|vecchi frontalieri|nuovi frontalieri|"
+    r"secondo pilastro|ii pilastro|lpp|avs|ladi|naspi|telelavoro|franchigia|"
+    r"figli a carico|ocst|scambio automatico|comuni di confine|doppie imposizioni)\b",
     re.IGNORECASE,
 )
 
@@ -123,10 +165,12 @@ HEADERS = {
 }
 
 
-def is_relevant(title: str, summary: str, caf_filter: bool = False) -> bool:
+def is_relevant(title: str, summary: str, caf_filter: bool = False, frontalieri_filter: bool = False) -> bool:
     text = f"{title} {summary}"
     if INTERNAL_OR_OFFTOPIC.search(text):
         return False
+    if frontalieri_filter:
+        return bool(FRONTALIERI_KEYWORDS.search(text))
     if caf_filter and not CAF_KEYWORDS.search(text):
         return False
     return True
@@ -175,6 +219,20 @@ def parse_date(entry) -> datetime:
     return datetime.now(ROME_TZ)
 
 
+def parse_italian_date(text: str) -> datetime | None:
+    m = re.search(
+        r"\b(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+(\d{4})\b",
+        text,
+        re.IGNORECASE,
+    )
+    if not m:
+        return None
+    day = int(m.group(1))
+    month = IT_MONTHS[m.group(2).lower()]
+    year = int(m.group(3))
+    return datetime(year, month, day, 9, 0, tzinfo=ROME_TZ)
+
+
 def make_id(url: str, title: str) -> str:
     base = (url or title).encode("utf-8")
     return hashlib.sha256(base).hexdigest()[:16]
@@ -194,11 +252,107 @@ def save_json(path: Path, payload) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def fetch_ocst_frontalieri(now_rome: datetime) -> list[dict]:
+    """Scarica le news frontalieri direttamente da ocst.ch (feed Joomla o HTML)."""
+    base_url = "https://www.ocst.ch/frontalieri/news-frontalieri"
+    rss_url = f"{base_url}?format=feed&type=rss"
+    items = []
+
+    print("Scaricamento: OCST \u00b7 Frontalieri...")
+    try:
+        resp_rss = requests.get(rss_url, headers=HEADERS, timeout=20)
+        if resp_rss.status_code == 200 and "<rss" in resp_rss.text[:400].lower():
+            parsed = feedparser.parse(resp_rss.content)
+            for entry in parsed.entries[:10]:
+                title = clean_html(entry.get("title", ""), max_len=210)
+                link = (entry.get("link") or "").strip()
+                if not title or not link:
+                    continue
+                summary = clean_html(entry.get("summary") or "", max_len=260)
+                pub_dt = parse_date(entry)
+                if pub_dt > now_rome + timedelta(hours=2):
+                    pub_dt = now_rome
+                items.append({
+                    "id": make_id(link, title),
+                    "title": title,
+                    "url": link,
+                    "summary": summary,
+                    "image": extract_image(entry),
+                    "source": "OCST \u00b7 Frontalieri",
+                    "category": "Frontalieri",
+                    "published_at": pub_dt.isoformat(),
+                    "date": pub_dt.strftime("%Y-%m-%d"),
+                })
+            if items:
+                return items
+    except Exception as exc:
+        print(f"  [!] OCST RSS non disponibile ({exc}), passo a lettura pagina...")
+
+    # Fallback: lettura diretta della pagina HTML News Frontalieri OCST
+    try:
+        resp = requests.get(base_url, headers=HEADERS, timeout=25)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        seen_links = set()
+
+        for a in soup.find_all("a", href=True):
+            href = a["href"].strip()
+            if "/frontalieri/news-frontalieri/" not in href:
+                continue
+            if "?" in href or href.rstrip("/") == "/frontalieri/news-frontalieri":
+                continue
+
+            title = clean_html(a.get_text(" ", strip=True), max_len=210)
+            if not title or len(title) < 12 or title.lower().startswith("leggi tutto"):
+                continue
+
+            full_url = urljoin("https://www.ocst.ch", href)
+            if full_url in seen_links:
+                continue
+            seen_links.add(full_url)
+
+            container = a.find_parent(["article", "div", "section"]) or a.parent
+            block_text = container.get_text(" ", strip=True) if container else ""
+            pub_dt = parse_italian_date(block_text) or now_rome
+            if pub_dt > now_rome + timedelta(hours=2):
+                pub_dt = now_rome
+
+            summary = ""
+            if container:
+                for p in container.find_all("p"):
+                    p_txt = clean_html(p.get_text(" ", strip=True), max_len=260)
+                    if len(p_txt) > 35 and p_txt != title:
+                        summary = p_txt
+                        break
+
+            items.append({
+                "id": make_id(full_url, title),
+                "title": title,
+                "url": full_url,
+                "summary": summary,
+                "image": "",
+                "source": "OCST \u00b7 Frontalieri",
+                "category": "Frontalieri",
+                "published_at": pub_dt.isoformat(),
+                "date": pub_dt.strftime("%Y-%m-%d"),
+            })
+            if len(items) >= 10:
+                break
+    except Exception as exc:
+        print(f"  [!] Errore su OCST Frontalieri: {exc}")
+
+    return items
+
+
 def main():
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     now_rome = datetime.now(ROME_TZ)
     fetched_articles = []
 
+    # 1. Scarica direttamente OCST Frontalieri
+    fetched_articles.extend(fetch_ocst_frontalieri(now_rome))
+
+    # 2. Scarica tutti gli altri feed RSS
     for feed_cfg in FEEDS:
         print(f"Scaricamento: {feed_cfg['name']}...")
         try:
@@ -210,7 +364,14 @@ def main():
             continue
 
         count = 0
-        for entry in parsed.entries:
+        is_gnews = bool(feed_cfg.get("google_news"))
+        max_age_days = feed_cfg.get("max_age_days")
+
+        entries = parsed.entries
+        if is_gnews:
+            entries = sorted(entries, key=parse_date, reverse=True)
+
+        for entry in entries:
             if count >= feed_cfg["max_items"]:
                 break
 
@@ -219,25 +380,42 @@ def main():
             if not title or not link:
                 continue
 
+            source_name = feed_cfg["name"]
+            if is_gnews:
+                publisher = (entry.get("source") or {}).get("title", "").strip()
+                if publisher:
+                    source_name = publisher
+                    suffix = f" - {publisher}"
+                    if title.endswith(suffix):
+                        title = title[: -len(suffix)].strip()
+
             raw_summary = entry.get("summary") or ""
             if not raw_summary and entry.get("content"):
                 raw_summary = entry["content"][0].get("value", "")
-            summary = clean_html(raw_summary, max_len=260)
+            summary = "" if is_gnews else clean_html(raw_summary, max_len=260)
 
-            if not is_relevant(title, summary, caf_filter=bool(feed_cfg.get("caf_filter"))):
+            if not is_relevant(
+                title,
+                summary,
+                caf_filter=bool(feed_cfg.get("caf_filter")),
+                frontalieri_filter=bool(feed_cfg.get("frontalieri_filter")),
+            ):
                 continue
 
             pub_dt = parse_date(entry)
             if pub_dt > now_rome + timedelta(hours=2):
                 pub_dt = now_rome
 
+            if max_age_days and (now_rome - pub_dt).days > max_age_days:
+                continue
+
             article = {
                 "id": make_id(link, title),
                 "title": title,
                 "url": link,
                 "summary": summary,
-                "image": extract_image(entry),
-                "source": feed_cfg["name"],
+                "image": "" if is_gnews else extract_image(entry),
+                "source": source_name,
                 "category": feed_cfg["category"],
                 "published_at": pub_dt.isoformat(),
                 "date": pub_dt.strftime("%Y-%m-%d"),
@@ -270,6 +448,7 @@ def main():
     archive_files = sorted(ARCHIVE_DIR.glob("*.json"), reverse=True)
     dates_index = []
     all_recent = []
+    frontalieri_extra = []
 
     for idx, fpath in enumerate(archive_files):
         day_data = load_json(fpath, {})
@@ -279,11 +458,17 @@ def main():
             continue
 
         dates_index.append({"date": d_str, "count": len(arts)})
-        if idx < 3:
+        if idx < 4:
             all_recent.extend(arts)
+        elif idx < 20:
+            # Mantiene comunque gli ultimi aggiornamenti OCST/Frontalieri in homepage
+            frontalieri_extra.extend([a for a in arts if a.get("category") == "Frontalieri"])
 
     unique_recent = {a["id"]: a for a in all_recent}
-    latest_sorted = sorted(unique_recent.values(), key=lambda x: x["published_at"], reverse=True)[:90]
+    for f_art in sorted(frontalieri_extra, key=lambda x: x["published_at"], reverse=True)[:12]:
+        unique_recent.setdefault(f_art["id"], f_art)
+
+    latest_sorted = sorted(unique_recent.values(), key=lambda x: x["published_at"], reverse=True)[:100]
 
     save_json(
         DATA_DIR / "latest.json",
