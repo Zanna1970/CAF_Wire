@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAF Wire &mdash; Aggiornamenti Fiscali e Previdenziali</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-liquid"></div>
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#" id="brand-home" class="brand brand-link" title="Torna alla homepage">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <h1>CAF Wire</h1>
+            <p class="subtitle">Rassegna operativa quotidiana per operatori CAF e fiscali</p>
+          </div>
+        </a>
+
+        <div class="header-right">
+          <span id="last-updated" class="update-status">Caricamento...</span>
+          <nav class="header-menu" aria-label="Menu principale">
+            <button id="theme-toggle" class="menu-item" type="button" title="Passa tra Dark e Light">Dark</button>
+          </nav>
+        </div>
+      </div>
+
+      <div class="header-bio">
+        <p class="bio-line">
+          Ciao, mi chiamo Roberto: ho realizzato CAF Wire come ausilio quotidiano per gli operatori fiscali, raccogliendo da Agenzia delle Entrate, INPS e fonti tecniche tutte le novit&agrave; su 730, ISEE, RED, IMU, bonus e scadenze annuali.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls-bar">
+      <div class="date-tabs" id="date-tabs">
+        <button class="tab-btn active" data-mode="latest">Ultime Notizie</button>
+        <button class="tab-btn" id="btn-yesterday" data-mode="yesterday" disabled>Notizie di Ieri</button>
+        <label class="archive-select-wrap">
+          <span>Archivio</span>
+          <select id="archive-select">
+            <option value="">Seleziona una data...</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filters-row">
+        <div class="category-pills" id="category-pills">
+          <button class="pill active" data-category="Tutte">Tutte</button>
+          <button class="pill" data-category="Agenzia Entrate">Agenzia Entrate</button>
+          <button class="pill" data-category="INPS & Lavoro">INPS &amp; Lavoro</button>
+          <button class="pill" data-category="Fisco & Prassi">Fisco &amp; Prassi</button>
+        </div>
+
+        <div class="search-source">
+          <select id="source-filter">
+            <option value="Tutte">Tutte le fonti</option>
+          </select>
+          <input type="search" id="search-input" placeholder="Cerca (es. 730, ISEE, RED, IMU, ADI...)" />
+        </div>
+      </div>
+    </section>
+
+    <div id="status-bar" class="status-bar"></div>
+    <section id="news-grid" class="news-grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Creato da <strong>ErreZeta</strong> &middot; Aggiornamento automatico quotidiano con archivio storico.</p>
+      <span class="beta-badge">Beta v.1 &middot; 2026</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
