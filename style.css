@@ -236,22 +236,23 @@ main.container {
   padding: 40px 20px 64px;
 }
 
-.controls-bar { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
-.date-tabs { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.controls-bar { display: flex; flex-direction: column; gap: 18px; margin-bottom: 26px; }
+.date-tabs { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 
+/* Pulsanti piu grandi e ben visibili */
 .tab-btn, .pill {
   background: var(--control-bg);
   border: 1px solid var(--border);
   color: var(--text-muted);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  padding: 8px 15px;
-  border-radius: 10px;
+  padding: 11px 22px;
+  border-radius: 12px;
   cursor: pointer;
   font-family: inherit;
   font-weight: 600;
-  font-size: 0.86rem;
-  letter-spacing: -0.01em;
+  font-size: 1.1rem;
+  letter-spacing: -0.015em;
   transition: all 0.15s ease;
 }
 
@@ -271,8 +272,9 @@ main.container {
 .archive-select-wrap {
   display: flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.86rem;
+  gap: 10px;
+  font-size: 0.96rem;
+  font-weight: 500;
   color: var(--text-muted);
   margin-left: auto;
 }
@@ -284,9 +286,9 @@ select, input[type="search"] {
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   font-family: inherit;
-  padding: 8px 12px;
-  border-radius: 10px;
-  font-size: 0.86rem;
+  padding: 10px 14px;
+  border-radius: 11px;
+  font-size: 0.96rem;
   letter-spacing: -0.01em;
   outline: none;
   transition: border-color 0.15s ease;
@@ -294,12 +296,12 @@ select, input[type="search"] {
 
 select:focus, input[type="search"]:focus { border-color: var(--accent); }
 
-.filters-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-.category-pills { display: flex; gap: 8px; flex-wrap: wrap; }
-.pill { padding: 6px 13px; border-radius: 999px; font-size: 0.82rem; }
-.search-source { display: flex; gap: 8px; flex-wrap: wrap; }
-.search-source input { min-width: 240px; }
-.status-bar { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px; }
+.filters-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.category-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+.pill { padding: 9px 18px; border-radius: 999px; font-size: 1.04rem; }
+.search-source { display: flex; gap: 10px; flex-wrap: wrap; }
+.search-source input { min-width: 260px; }
+.status-bar { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 16px; }
 
 /* Card notizie traslucide */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
@@ -401,10 +403,10 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   color: var(--text);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  padding: 9px 18px;
-  border-radius: 10px;
+  padding: 10px 20px;
+  border-radius: 11px;
   font-family: inherit;
-  font-size: 0.84rem;
+  font-size: 0.92rem;
   font-weight: 600;
   cursor: pointer;
   transition: border-color 0.15s ease, color 0.15s ease;
@@ -455,6 +457,8 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   .header-right { width: 100%; justify-content: space-between; }
   .header-bio { padding-left: 0; }
   main.container { padding: 28px 16px 48px; }
+  .tab-btn { padding: 9px 16px; font-size: 1rem; }
+  .pill { padding: 8px 14px; font-size: 0.95rem; }
   .archive-select-wrap { margin-left: 0; }
   .footer-inner { justify-content: center; text-align: center; }
 }
