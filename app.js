@@ -17,171 +17,10 @@ const els = {
   archiveSelect: document.getElementById("archive-select"),
   sourceFilter: document.getElementById("source-filter"),
   searchInput: document.getElementById("search-input"),
-  btnYesterday: document.getElementById("btn-yesterday"),
-  dateTabs: document.getElementById("date-tabs"),
   categoryPills: document.getElementById("category-pills"),
   themeToggle: document.getElementById("theme-toggle"),
   sentinel: null,
 };
-
-function initAmbientParticles() {
-  const canvas = document.getElementById("bg-canvas");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
-
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let width = 0;
-  let height = 0;
-  let orbs = [];
-  let t = 0;
-  const mouse = { x: -999, y: -999 };
-
-  const darkPalette = [
-    "59, 130, 246",   // blu
-    "56, 189, 248",   // ciano
-    "16, 185, 129",   // smeraldo
-    "139, 92, 246",   // viola tenue
-  ];
-
-  const lightPalette = [
-    "37, 99, 235",    // blu
-    "14, 165, 233",   // azzurro
-    "5, 150, 105",    // verde acqua
-    "99, 102, 241",   // indaco
-  ];
-
-  function buildOrbs() {
-    const count = Math.max(24, Math.min(44, Math.floor((width * height) / 38000)));
-    orbs = [];
-    for (let i = 0; i < count; i++) {
-      const layer = Math.random(); // 0 = lontano/grande, 1 = vicino/piccolo
-      const r = layer < 0.35 ? 55 + Math.random() * 55 : layer < 0.75 ? 28 + Math.random() * 34 : 14 + Math.random() * 18;
-      orbs.push({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        r,
-        vy: -(0.18 + layer * 0.38),
-        swayAmp: 0.18 + Math.random() * 0.35,
-        swaySpeed: 0.008 + Math.random() * 0.012,
-        phase: Math.random() * Math.PI * 2,
-        colorIdx: i % 4,
-        softOnly: layer < 0.35, // le sfere lontane sono piu sfocate senza bordo
-        baseAlpha: layer < 0.35 ? 0.14 : layer < 0.75 ? 0.22 : 0.28,
-      });
-    }
-  }
-
-  function resize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    width = window.innerWidth;
-    height = window.innerHeight;
-    canvas.width = Math.floor(width * dpr);
-    canvas.height = Math.floor(height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    buildOrbs();
-  }
-
-  window.addEventListener("mousemove", (e) => {
-    mouse.x = e.clientX;
-    mouse.y = e.clientY;
-  });
-
-  document.addEventListener("mouseleave", () => {
-    mouse.x = -999;
-    mouse.y = -999;
-  });
-
-  function draw() {
-    if (width === 0 || height === 0) {
-      requestAnimationFrame(draw);
-      return;
-    }
-
-    ctx.clearRect(0, 0, width, height);
-    const isDark = document.documentElement.getAttribute("data-theme") !== "light";
-    const palette = isDark ? darkPalette : lightPalette;
-
-    if (!reduceMotion) {
-      t += 1;
-    }
-
-    ctx.save();
-    ctx.globalCompositeOperation = isDark ? "screen" : "source-over";
-
-    // Alone soffuso intorno al cursore
-    if (mouse.x > 0 && mouse.y > 0) {
-      const mGrad = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 200);
-      mGrad.addColorStop(0, isDark ? "rgba(56, 189, 248, 0.12)" : "rgba(37, 99, 235, 0.08)");
-      mGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = mGrad;
-      ctx.beginPath();
-      ctx.arc(mouse.x, mouse.y, 200, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    for (let i = 0; i < orbs.length; i++) {
-      const orb = orbs[i];
-
-      if (!reduceMotion) {
-        orb.y += orb.vy;
-        orb.x += Math.sin(t * orb.swaySpeed + orb.phase) * orb.swayAmp;
-
-        // Spinta morbida quando passa il cursore
-        if (mouse.x > 0 && mouse.y > 0) {
-          const dx = orb.x - mouse.x;
-          const dy = orb.y - mouse.y;
-          const dist = Math.hypot(dx, dy);
-          const limit = 160 + orb.r * 0.5;
-          if (dist < limit && dist > 1) {
-            const push = (1 - dist / limit) * 1.1;
-            orb.x += (dx / dist) * push;
-            orb.y += (dy / dist) * push;
-          }
-        }
-
-        if (orb.y < -orb.r - 20) {
-          orb.y = height + orb.r + 20;
-          orb.x = Math.random() * width;
-        }
-        if (orb.x < -orb.r - 20) orb.x = width + orb.r + 20;
-        if (orb.x > width + orb.r + 20) orb.x = -orb.r - 20;
-      }
-
-      const rgb = palette[orb.colorIdx];
-      const pulse = 0.85 + 0.15 * Math.sin(t * 0.02 + orb.phase);
-      const alpha = orb.baseAlpha * pulse * (isDark ? 1 : 0.72);
-
-      const grad = ctx.createRadialGradient(orb.x, orb.y, orb.r * 0.08, orb.x, orb.y, orb.r);
-      if (orb.softOnly) {
-        grad.addColorStop(0, `rgba(${rgb}, ${alpha * 0.85})`);
-        grad.addColorStop(0.55, `rgba(${rgb}, ${alpha * 0.35})`);
-        grad.addColorStop(1, `rgba(${rgb}, 0)`);
-      } else {
-        // Anello morbido tipico dell'effetto bokeh fotografico
-        grad.addColorStop(0, `rgba(${rgb}, ${alpha * 0.42})`);
-        grad.addColorStop(0.68, `rgba(${rgb}, ${alpha * 0.28})`);
-        grad.addColorStop(0.86, `rgba(${rgb}, ${alpha * 0.78})`);
-        grad.addColorStop(1, `rgba(${rgb}, 0)`);
-      }
-
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(orb.x, orb.y, orb.r, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    ctx.restore();
-
-    if (!reduceMotion) {
-      requestAnimationFrame(draw);
-    }
-  }
-
-  resize();
-  window.addEventListener("resize", resize);
-  draw();
-}
 
 function formatItalianDateTime(iso) {
   if (!iso) return "";
@@ -197,12 +36,6 @@ function formatDayLabel(dateStr) {
   return new Intl.DateTimeFormat("it-IT", {
     weekday: "long", day: "2-digit", month: "long", year: "numeric",
   }).format(dt);
-}
-
-function getYesterdayStr() {
-  const d = new Date();
-  d.setDate(d.getDate() - 1);
-  return d.toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
 }
 
 async function fetchJson(path) {
@@ -436,8 +269,6 @@ function updateThemeUI(theme) {
 }
 
 async function init() {
-  initAmbientParticles();
-
   const sentinel = document.createElement("div");
   sentinel.id = "scroll-sentinel";
   sentinel.className = "scroll-sentinel";
@@ -458,9 +289,6 @@ async function init() {
       els.sourceFilter.value = "Tutte";
       els.archiveSelect.value = "";
 
-      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => {
-        b.classList.toggle("active", b.dataset.mode === "latest");
-      });
       els.categoryPills.querySelectorAll(".pill").forEach((p) => {
         p.classList.toggle("active", p.dataset.category === "Tutte");
       });
@@ -481,16 +309,6 @@ async function init() {
     const datesData = await fetchJson("data/dates.json");
     state.dates = datesData.dates || [];
 
-    const yesterdayStr = getYesterdayStr();
-    const hasYesterday = state.dates.some((d) => d.date === yesterdayStr);
-    if (hasYesterday) {
-      els.btnYesterday.disabled = false;
-      els.btnYesterday.dataset.date = yesterdayStr;
-    } else if (state.dates.length > 1) {
-      els.btnYesterday.disabled = false;
-      els.btnYesterday.dataset.date = state.dates[1].date;
-    }
-
     state.dates.forEach((d) => {
       const opt = document.createElement("option");
       opt.value = d.date;
@@ -501,24 +319,13 @@ async function init() {
     console.warn("Archivio date non ancora disponibile:", e);
   }
 
-  els.dateTabs.querySelectorAll(".tab-btn").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      els.archiveSelect.value = "";
-      if (btn.dataset.mode === "latest") {
-        await loadLatest();
-      } else if (btn.dataset.date) {
-        await loadArchiveDate(btn.dataset.date);
-      }
-    });
-  });
-
   els.archiveSelect.addEventListener("change", async (e) => {
     const dateVal = e.target.value;
-    if (!dateVal) return;
-    els.dateTabs.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-    await loadArchiveDate(dateVal);
+    if (!dateVal) {
+      await loadLatest();
+    } else {
+      await loadArchiveDate(dateVal);
+    }
   });
 
   els.categoryPills.querySelectorAll(".pill").forEach((pill) => {
