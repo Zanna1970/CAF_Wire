@@ -1,7 +1,194 @@
 {
-  "updated_at": "2026-12-04T18:00:03.413938+01:00",
+  "updated_at": "2026-12-05T02:04:17.659097+01:00",
   "count": 100,
   "articles": [
+    {
+      "id": "235a9e64bacb72e8",
+      "title": "Indennità di disoccupazione percepita in Italia lavorando in Francia: oltre 100 casi scoperti grazie allo scambio di dati tra INPS e France Travail",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.24.indennit-di-disoccupazione-percepita-in-italia-lav_52831.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.702062+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "f6ef55f3ac12de68",
+      "title": "Osservatorio sulle Politiche Occupazionali e del Lavoro: Nel 2025 supera i 2,3 milioni il numero medio di lavoratori beneficiari di politiche attive, poco più di 2 milioni i trattamenti di NASpI",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.25.osservatorio-sulle-politiche-occupazionali-e-del-l_52850.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701778+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "8a4d14a1b4329729",
+      "title": "INPS Lombardia e Milano, presentati i Rendiconti sociali 2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.26.inps-lombardia-e-milano-presentati-i-rendiconti-so_52887.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701601+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "36da409c4c4daa42",
+      "title": "INPS-ANCI, RADDOPPIATI GLI SPORTELLI TELEMATICI NEI COMUNI DELLE AREE INTERNE",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.26.inps-anci-raddoppiati-gli-sportelli-telematici-nei_52884.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701527+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "593232f4f09ceb49",
+      "title": "INPS: gli impegni istituzionali dal 30 novembre al 5 dicembre",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.27.inps-gli-impegni-istituzionali-dal-30-novembre-al_52895.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701360+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "f9e13665e812bbd4",
+      "title": "Welfare innovativo: INPS e Comuni insieme su casa, prestazioni sociali e riforma della disabilità.",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.11.27.welfare-innovativo-inps-e-comuni-insieme-su-casa-p_52891.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701282+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "3a9a7db8a6c21b7a",
+      "title": "INPS, Rendiconto sociale Friuli-Venezia Giulia. Vittimberga: “Una regione che lavora e un Istituto vicino a chi è più fragile”. Occupazione al 69,4%, sette punti sopra la media nazionale. Disoccupazione al...",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.01.inps-rendiconto-sociale-friuli-venezia-giulia-vitt_52931.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701192+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "4789fe507163709c",
+      "title": "INPS, sostenibilità: oltre 600 colleghi in media a ogni incontro del ciclo “Sensibilizzazione e Azione”",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.02.inps-sostenibilit-oltre-600-colleghi-in-media-a-og_52942.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.701080+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "c29f26fe720b2eb0",
+      "title": "INPS, AL VIA LA CAMPAGNA DI COMUNICAZIONE SULLA NUOVA APP",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.03.inps-al-via-la-campagna-di-comunicazione-sulla-nuo_52967.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.700874+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "014da0338df87c08",
+      "title": "INPS: indicazioni operative sui versamenti F24 di fine anno per Libretto Famiglia e Prestazioni Occasionali",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.03.inps-indicazioni-operative-sui-versamenti-f24-di-f_52961.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.700772+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "d144fca6bfcb377d",
+      "title": "INPS: gli impegni istituzionali dal 7 al 12 dicembre",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.04.inps-gli-impegni-istituzionali-dal-7-al-12-dicembr_52986.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.700637+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "a974adbd9d0f08f6",
+      "title": "INPS: gli avvisi di restituzione delle somme non dovute arrivano su SEND",
+      "url": "https://www.inps.it/it/it/inps-comunica/ufficio-stampa/comunicati-stampa/dettaglio.comunicati-stampa.2026.12.04.inps-gli-avvisi-di-restituzione-delle-somme-non-do_52976.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · Comunicati",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-05T02:04:23.700487+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "f8b990eb4fd02572",
+      "title": "Taglio alle deduzioni e stangata per i frontalieri, M5S all’attacco: “Servono più tutele”",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzk2VFl4a3RXZW5nNHZENGVTYWF2RWowTm1HeV9KZmVwcHZKa0FfdnI0ZFVqS2hrMFVrS0VNVzBpM2lJVkh1TmYyQXU4ekFtSWk3ZUo5dFpGYkhRc0pEU2plcWFnYnA0cHBmdzRSU2ZEQmpjZDFncms5OUZ4Qm5QZjJMZElHSU16Z2VoNFZhd01VeUtmQ1ZyYzhtQQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Il Giorno",
+      "category": "Frontalieri",
+      "published_at": "2026-12-05T02:00:00+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "14779a35429111ab",
+      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkZLb2cwSmdlVmN1VXk3SnNhUXNlWVZURDJDb2VBZ0xJNTYxUnpvMlN1V0J1WEo4YXdQeml1cHptNlZtc1F5cmZPMDd0dkxYX19MRlNYS2NTd0ZoSWpOdjQySEhJMlhHOGI2cjRIMEhGSi1OZFhuWi02a1NpY3laSkE3cnhQMGFobGtpcmt1aXXSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ticino politica",
+      "category": "Frontalieri",
+      "published_at": "2026-12-05T00:00:38+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "8142216d5eaa64b9",
+      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajZSZTFBcUdiQ3BZSTRWMDl4RGo5MzlQN0ZUYmUyYmU0LXg3UmFwaENNakdIdzcySEd4aUJCODV4bEhRWkVuWDA1RkMwQU5JcnkxNUxsSHFJNzEzdlo4MlJsS0xBM2hjbHRucVNaLVMxNUV5NVlBa2tDaGwzaV9CcDl3a21SeXp1VkxqczlBN3NzcVoyWkh1aW5QS0Q3eEHSAZ8BQVVfeXFMT2o2UmUxQXFHYkNwWUk0VjA5eERqOTM5UDdGVGJlMmJlNC14N1JhcGhDTWpHSHc3MkhHeGlCQjg1eGxIUVpFblgwNUZDMEFOSXJ5MTVMbEhxSTcxM3ZaODJSbEtMQTNoY2x0bnFTWi1TMTVFeTVZQWtrQ2hsM2lfQnA5d2ttUnl6dVZManM5QTdzc3FaMlpIdWluUEtEN3hB?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ticino politica",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T23:59:45+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "eb062db0bfa1825f",
+      "title": "Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHdLMHAyV0UxYlZjOVZkeW05UGdCNHBqalB1MlBscUtZN1liYVZmZlpXVlFjNWNvcVFqX2RzNnVKaWxTWWxyZXR0dkl2b0loSU9CVzAwRHBQcjlRWDQ0X2txeEdQanVrSVJ3aDhGTU9uZ3hDQ1VKenhGY3plREpPUDNVWURuTFhRc2RPV3NBc25NNlplRFpXRUNkM3VqNV85dHB0Q05kdUk2XzRiaFI0NnlTamNCeTNVSEx0Z2h3cmlmUHYzVTlwUWJGV2NHRl9JdlVZOXhmZWZzOS1ESjR6OE03TU9ubTFH?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T18:13:27+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "b9eafbba14b4ea71",
+      "title": "Varese - Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera - - Varese News",
+      "url": "https://www.varesenews.it/2026/12/frontalieri-con-figli-dal-2027-buste-paga-piu-leggere-massarenti-udc-chiede-un-confronto-tra-italia-e-svizzera/2760493/",
+      "summary": "La modifica fiscale approvata dal Gran Consiglio ticinese elimina alcune deduzioni per i figli a carico dalle imposte cantonali e comunali. Il delegato al Welfare dell'UDC varesina: \"Non sottovalutiamo le conseguenze sul nostro territorio\"",
+      "image": "https://www.varesenews.it/photogallery_new/images/2024/03/tassa-tassa-frontalieri-denaro-1610091.610x431.jpg",
+      "source": "VareseNews · Frontalieri",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T18:11:13+01:00",
+      "date": "2026-12-04"
+    },
     {
       "id": "bdfe940573d5a4ac",
       "title": "Calderone: \"Il salario giusto passa dalla buona contrattazione e dal welfare\"",
@@ -538,7 +725,7 @@
       "image": "",
       "source": "La Prealpina",
       "category": "Frontalieri",
-      "published_at": "2026-12-04T17:54:43+01:00",
+      "published_at": "2026-12-04T17:54:44+01:00",
       "date": "2026-12-04"
     },
     {
@@ -660,6 +847,17 @@
       "source": "Radio TSN",
       "category": "Frontalieri",
       "published_at": "2026-12-04T16:35:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "1e1559370bf90e84",
+      "title": "Frontalieri, Regione Lombardia incontra delegazione Canton Ticino",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oenpnaExBSGZFeEF3R0hPYmVNOEZCajVTM3k4WFpuQ0FIZG00MnZ0ckpYNWlyQXpOWlZVdnRRSVVWbXRNSTR4YlAyNmdaa291T1BvblU2M0xKYVN3TlJacDRxaEtRNDNqVVl6SThBaw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Lombardia Notizie Online",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T16:33:51+01:00",
       "date": "2026-12-04"
     },
     {
@@ -903,204 +1101,6 @@
       "category": "Agenzia Entrate",
       "published_at": "2026-12-03T01:00:00+01:00",
       "date": "2026-12-03"
-    },
-    {
-      "id": "717a18376db24d6c",
-      "title": "Interpello: Trattamento ai fini dell'imposta di bollo e di registro di un accordo di collaborazione concluso tra una Commissione di un Ministero e l'ASL. Articoli 8 del d.P.R. 26 ottobre 1972, n. 642 e 16...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+238_2026/49df749d-ed7a-a42b-1c28-c1694a96f8fc",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "a70aa61cd3e521a4",
-      "title": "Interpello: Spettanza del credito d'imposta per l'acquisto della ''prima casa'' in caso di alienazione temporalmente frazionata dell'immobile agevolato. Nota II–bis all'articolo 1 della tariffa, parte I,...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+237_2026/5f4c9ea5-e0fd-7969-4ede-aa915bb21651",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "f27d865ec07209e1",
-      "title": "Bonus fiscale INPS, occhio alla nuova scadenza del 9 dicembre: ecco cosa sapere",
-      "url": "https://www.lavoroediritti.com/soldi-e-diritti/bonus-fiscale-inps-2026",
-      "summary": "Novità in arrivo per chi nel corso del 2026 ha percepito la NASpI, la disoccupazione agricola o la cassa integrazione. L’INPS ha prorogato al 9 dicembre 2026 il termine per rinunciare al bonus fiscale, denominato ufficialmente “somma aggiuntiva non...",
-      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/12/bonus-fiscale-inps-2026-scadenza-9-dicembre-1-300x169.jpg",
-      "source": "Lavoro e Diritti",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-02T18:30:44+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "1b5e54f45e199bcf",
-      "title": "Famiglie con figli, più aiuti nel 2027: tutti i bonus confermati e le nuove misure in arrivo",
-      "url": "https://www.lavoroediritti.com/soldi-e-diritti/bonus-figli-famiglie-2027",
-      "summary": "Dal sostegno economico per la nascita di un figlio alle agevolazioni per l’asilo nido, passando per i contributi destinati alle mamme lavoratrici e le nuove tutele per i genitori: il 2027 potrebbe portare diverse novità per le famiglie italiane. La Legge...",
-      "image": "https://www.lavoroediritti.com/www.lavoroediritti.com/wp-content/uploads/2026/12/bonus-figli-famiglie-2027-1-300x169.jpg",
-      "source": "Lavoro e Diritti",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-02T16:38:46+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "2f8e00424e9018b2",
-      "title": "Batosta per i frontalieri, dal 2027 tagliate le deduzioni per i figli: chi perde e quanto",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEY0eDNGTG80MnQ1a0RiT0xiSEhkS0tKYmVpckkwWG1uM2xEa1J2aXl2NW1ZNC1rNjU1RHNsd0ZsQ3p5SlJfMTlDSUctVjJyU2daVnhOX0FVa0ROTy1sSG55QzFaWlE1d1RXazBiRm82SFZTSDRaQUJtakM3WW9oamNYY052czJEOEVsQVZB?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "QuiComo",
-      "category": "Frontalieri",
-      "published_at": "2026-12-02T15:03:23+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "8a34fb77d8a78e9c",
-      "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOWQ2UDg0MVBLZmk2N1NhYXFTMTNKekN6dWR3QUpheWhnMFJkeWFQQ1hUWDlRdnlsZW9nYVQ4WW9BQl9KaFhaRHBjT0o1RFM2X0Q0Wml4el82WS0yX2d1QWJCOGRZbm5LSjMwQXBCRzJscTJPdHltSlFxSTE5MTJoVm1PMjNvWTRIQ2k0NUZiUk1fTW1MczNvMEZpdFlkS3A0OElKQXp0ZTVGWVVudFFVVm0za0NWMmVNZWtJakFNRQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinolibero",
-      "category": "Frontalieri",
-      "published_at": "2026-12-02T11:54:00+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "bccc224f9f0f0aa2",
-      "title": "Stangata fiscale per i frontalieri, dal 2027 taglio alle deduzioni per i figli: chi ci perde e cosa cambia in busta paga",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0ZIOTlZSUJMMHRpV2hjN1NfUE95X000YjkxUGFqOUNxVGstUktPNHkybENxcE45bm1tY1ptTjhTSHcyaVo1VGVpcEl5b05SXzV0NTNmblllN1E0ZzBMM3FtU25VX2I1cHhwWlNuSjJlZi1JT18yVFF6alRkR3NWLWROSENwMEcyYlFTdjJENE5Idw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ComoZero",
-      "category": "Frontalieri",
-      "published_at": "2026-12-02T11:16:34+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "72755c29f6d412f0",
-      "title": "Frontalieri, addio alle deduzioni per i figli: «Una misura scorretta»",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUxiZElLbWwzRU80a3VqZHRJWVNhRUhsNmZoQ2tpTGFwUnFIbk5RYXNmbVM5VDg0dkJvcEdpZWhiM1Z0bDJSczZkSGZmZ21MdF9EU093M3J1UVdkM2h3TlNSVzhST1lKTExjUkFHcnotYnEzcW1UUHMwOE5PX3FreUY2YzZZNE5yd09oRW84cnAyLUl5aXc2el9MSWtVN0ptMnVzeUo0VXRDWnZz?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-02T10:08:23+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "3df467c0dd2da95e",
-      "title": "Gestori crisi qual la scadenza per aggiornamento biennale",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4885-gestori-crisi-aggiornamento-biennale-dalla-data-di-iscrizione.html",
-      "summary": "Il CNDCEC chiarisce che il biennio formativo dei Gestori della crisi da sovraindebitamento decorre dalla data individuale di iscrizione, non dall'anno solare",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-02T01:00:00+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "e7f13b7cba23e5b6",
-      "title": "Funzionari arrestati a Tivoli. L’Agenzia delle entrate ha collaborato con gli inquirenti (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/funzionari-arrestati-a-tivoli.-l-agenzia-delle-entrate-ha-collaborato-con-gli-inquirenti",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · News",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-02T01:00:00+01:00",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "e2fae45d3192a68d",
-      "title": "Frontalieri con figli, dal 2027 saltano le deduzioni cantonali e comunali: 9 milioni in più per Cantone e Comuni",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemVZb2lacFNCcHBaUHJrbm5kSVlNMTZrV0YwLWxUOXFGYk9STDFSQVRDVXdFYmlJV29GdGxLaXdXRHBDVGhtdU4zd3pENXZsamppTmxGbFFCZEdVRmZibWlJYi1wUm11MXBHZGFHT1RUaWpGSG5ZZ09ieEQxd0V3dS1mT2JxbzlmR0E?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "MoneyMag.ch",
-      "category": "Frontalieri",
-      "published_at": "2026-12-01T19:23:00+01:00",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "82f19276eccbc95b",
-      "title": "Dal 2027 i frontalieri con figli a carico pagheranno più tasse in Ticino: cosa cambia davvero",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREt4eTVWNzIzQ29DdTZncGx3aVl5Q1BVRVBsbmpqdDRLTjVZanhRTHBlN28wX09KaHppcGdQZ25zY1lGTE4yM2FpTThGVWtTTTk3dWVCME12WE1BOXdjYVVZQVN1MGd6US1YM2xQT1N4NENoUDNLLTVqNXo5TzhwdklhYkhVQ0ZhSXEwSUFkc3VmZVRuVGszVFNLMDg4LUE5WTNvYVVGSFJPOVNY0gGyAUFVX3lxTE9HNHNoandfeGQ4OGFreF83N0ZMcjdTdVJWZW01S2JWblN2ZVBLTHNTUXJuc19MRVltRHdfNDNsX3RWYlhWRURxbVR3VUU0MFJhY2ctWG4wVjF2YWJzMnVlRjRteUdMaVRPVlIxNWRuNGE3MHhCV2l1MjNHRVZ5OXRna0M2WnFFSnd2cTFwWVFYR3ROTC1sLUhlQnRVN0o1Yzgzam5GOTlCYjdxbk5BMGdibXc?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-01T16:23:02+01:00",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "ac57a52fb505e3c0",
-      "title": "Torna il Natale solidale dell’Agenzia delle entrate. In tutta Italia dipendenti impegnati in iniziative a beneficio dei più fragili (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/torna-il-natale-solidale-dell-agenzia-delle-entrate.-in-tutta-italia-dipendenti-impegnati-in-iniziative-a-beneficio-dei-pi%C3%B9-fragili",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · News",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-01T01:00:00+01:00",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "76d35f23a08577e1",
-      "title": "ZES Unica, intesa tra Dipartimento per il Sud e Agenzia delle entrate. Scambio di informazioni e monitoraggio per rafforzare l’assistenza alle imprese (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/zes-unica-intesa-tra-dipartimento-per-il-sud-e-agenzia-delle-entrate.-scambio-di-informazioni-e-monitoraggio-per-rafforzare-l-assistenza-alle-imprese",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-01T01:00:00+01:00",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "c78815576656f97f",
-      "title": "Interpello: Regime di esenzione delle plusvalenze derivanti dalla cessione di partecipazioni in start up innovative previsto dall'articolo 14 del d.l. n. 73 del 2021 – portata del rinvio agli investimenti...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+236_2026/279fd6d2-d92c-4cf1-1d98-34609ec0d098",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-01T01:00:00+01:00",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "fa85516a52d63545",
-      "title": "Ristorni frontalieri, a Verbania un milione di euro in meno",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHpkN1ZONml0Y0lmSkt6ZzVPd2tBNnVBS29id3dYcjlDMXQ5ZEZrR1BsaWRxeE55QWF4c2JFRmVZbE52OFVRVFlKNGZKeHhNZU5Scl9MTFlZU1d6bFlsdVRkSlVPeDhyck1FRUlxZ2N5NENhRE1RS25ZcjhKU2FZWnFPQ04zeFZ5T0FEVXU1Y05Wd1lDMVRvR0E0VjZ0ZzlrR2tyNNIBpgFBVV95cUxPSHdGLXo4RmxPdkpKcDVyb2RqNUw3V1ZpSjh1eXNpMTdWamxlZWFGYnpab2JYZFd6VnBuazZjSWZUS3VESDhYcmpCX3FvWUxuYnVYSmk2SndEVGVEa3dOSVlSb0VGVTREa0FiYW96MUNPNjVKcGFQeWhQVGZoREJCWWw0aThFRXo4UTVHYkRGSVRFZWhPUnBiUTU1a19JUlJTelZyWV9B?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Verbania Notizie",
-      "category": "Frontalieri",
-      "published_at": "2026-11-30T08:01:00+01:00",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "4c0618ee26b41fb2",
-      "title": "Frontalieri, con i nuovi calcoli Verbania perde oltre un milione di euro di ristorni",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWlTVFdwa0pvTlg3QUVLQWFDOGxKNk9jZ0ZDRThyanMycWxwZHBJWWx3T1M2dDEzV0ZuSWNvQm1oLXJoUExKYVVOMXR4VktTZEcyZ0xtaWN0YnJTVEVQc1hvWDJCeHJwbGp0ZHB3WlhkVEVDZ1ZIQUNuWE5MMlN6eEhTclJMcGlIOEd1dVk1TWJCZFRmV0ZHQUhHTzQtZWxWWkxBQnZRMk5YVExSM2xLX3lQMA?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "La Stampa",
-      "category": "Frontalieri",
-      "published_at": "2026-11-29T05:00:00+01:00",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "7980a7128fc5a3f9",
-      "title": "Commercialisti, esordio da tutto esaurito per l’Anc Varese: riflettori sul fisco dei frontalieri",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeTJoOGgwUmk4MEctUkpTcVRDOFF0OEUtcGc3ZHpKNDdpWWFwM2RDUUplSW1jSUhSdTZLZHVFVDdzaTBhZHp1RENpVE5lbFdfSTdoZFNNYlVnX2VvUk9TdzJvTGFNVWJMcTVTNjdtdWE0X1oxanRhWVF1a0NkdkxxVzVjWTRtdVRnYmpsRXZ4ODl2R3Jwc1NuQWFudTh0MTVnMkNRNExzM2RvNnZCZXdZbGR1N0pxNFJSbUtqTGc0NXZ4ZDNfWjZJcU5JbHVFMlFpYlNyczNSRlhoQQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "La Prealpina",
-      "category": "Frontalieri",
-      "published_at": "2026-11-28T13:31:00+01:00",
-      "date": "2026-11-28"
     }
   ]
 }
