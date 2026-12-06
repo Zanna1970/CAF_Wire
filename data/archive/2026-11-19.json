@@ -1,8 +1,19 @@
 {
   "date": "2026-11-19",
-  "updated_at": "2026-12-06T16:49:53.648649+01:00",
-  "count": 1,
+  "updated_at": "2026-12-06T21:53:33.564979+01:00",
+  "count": 2,
   "articles": [
+    {
+      "id": "c051503f06cd8f28",
+      "title": "Ristorni, la Lombardia ripartisce 95,5 milioni di euro malgrado il blocco ticinese: 43,8 milioni al Varesotto",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVRQNVZlTWtEWlJ2TTdGbHhYMU9SRHBuS19NOWtVSWlwc1pzSVNYNWhkd0VBZ2dVdGY5SFAzc3F3VjduMEFPbEMzSkxmRlVvaEVVM1BBX0hVWE9ZNDFZejdveDR1ajBVSEswSklWU3RKS0JGQW96QTNzZmE3U3JSM2ZZUURsUTlybzZNRVNaNA?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "MoneyMag.ch",
+      "category": "Frontalieri",
+      "published_at": "2026-11-19T18:21:00+01:00",
+      "date": "2026-11-19"
+    },
     {
       "id": "6fb10fab2353137b",
       "title": "Nuova campagna di phishing per rubare i dati degli utenti. Online un falso sito dell’Agenzia delle entrate: ecco come difendersi (comunicato stampa)",
