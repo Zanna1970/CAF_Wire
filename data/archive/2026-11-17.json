@@ -1,7 +1,7 @@
 {
   "date": "2026-11-17",
-  "updated_at": "2026-12-05T21:51:11.833520+01:00",
-  "count": 3,
+  "updated_at": "2026-12-06T01:14:33.339331+01:00",
+  "count": 4,
   "articles": [
     {
       "id": "1b0d5edc8bde6612",
@@ -32,6 +32,17 @@
       "summary": "",
       "image": "",
       "source": "CiaoComo",
+      "category": "Frontalieri",
+      "published_at": "2026-11-17T09:00:00+01:00",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "7e6ea401e14c8ee4",
+      "title": "Ristorni dei frontalieri, più di 6 milioni per il territorio comasco",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSFdtMmM1OVZwU2I2UzhLb2JELTQtcDMxMFM0R2tYb2k5TkJQamQ0cnRId2txUWJ4cEhpcnFpNTVyNHlhTkVISDRVaERCR2hJQkl6d2VJV2hIbTlTc3g4dG1BMDVrT2c0QU15SWt0QkY3V21FQmJEMTd2TXpxVzRWa1ktOVpSWnV2RXRDckJmLXhGNjFqcTAxOFFUWjNlamU2cmF1TUxna2w3cFlVYlowNVQwR1hSM2xIUzhaTU42MWxMcjZGelB6SG9IbEVQZjZIOWc?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "La Provincia di Como",
       "category": "Frontalieri",
       "published_at": "2026-11-17T09:00:00+01:00",
       "date": "2026-11-17"

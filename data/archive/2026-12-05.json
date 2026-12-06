@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T21:51:11.833520+01:00",
-  "count": 69,
+  "updated_at": "2026-12-06T01:14:33.339331+01:00",
+  "count": 70,
   "articles": [
     {
       "id": "3df467c0dd2da95e",
@@ -595,6 +595,17 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-05T21:51:17.474283+01:00",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "d669465b922e47fd",
+      "title": "Frontalieri con figli a carico, «il Ticino vuole togliere le deduzioni». Dal M5S un’interrogazione in Regione",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1BNm9zV29uN29yLS1jbTltYWdFYXI4T2VMZGVtdjJGcUZlbU5GLXRFTk41ZzEwcGs0bnRmQkp4eHFJZTQwTV8wTjVQZ1k5MHNDZVROLV85cHhMOUFQY1lVZGMwM3NKWkFyM3FCNl8xTGZHdDg3WklSdGozdzRDSE45U1hDUlphekQ5VU9TR3Bwdk5fTmY2Y2lBd2hzS1JUM1pqQ0NjREx3Zi1IZWY0UHR6UlR6MmZWRHV6bW5FVFpuWW41eVk2NEl1UzF3QU9HeFJ5aml3MWZJclF4LWdIeW9sZTI?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Luino Notizie",
+      "category": "Frontalieri",
+      "published_at": "2026-12-05T08:47:43+01:00",
       "date": "2026-12-05"
     },
     {

@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-05T21:51:11.833520+01:00",
+  "updated_at": "2026-12-06T01:14:33.339331+01:00",
   "count": 100,
   "articles": [
+    {
+      "id": "d669465b922e47fd",
+      "title": "Frontalieri con figli a carico, «il Ticino vuole togliere le deduzioni». Dal M5S un’interrogazione in Regione",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1BNm9zV29uN29yLS1jbTltYWdFYXI4T2VMZGVtdjJGcUZlbU5GLXRFTk41ZzEwcGs0bnRmQkp4eHFJZTQwTV8wTjVQZ1k5MHNDZVROLV85cHhMOUFQY1lVZGMwM3NKWkFyM3FCNl8xTGZHdDg3WklSdGozdzRDSE45U1hDUlphekQ5VU9TR3Bwdk5fTmY2Y2lBd2hzS1JUM1pqQ0NjREx3Zi1IZWY0UHR6UlR6MmZWRHV6bW5FVFpuWW41eVk2NEl1UzF3QU9HeFJ5aml3MWZJclF4LWdIeW9sZTI?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Luino Notizie",
+      "category": "Frontalieri",
+      "published_at": "2026-12-05T08:47:43+01:00",
+      "date": "2026-12-05"
+    },
     {
       "id": "235a9e64bacb72e8",
       "title": "Indennità di disoccupazione percepita in Italia lavorando in Francia: oltre 100 casi scoperti grazie allo scambio di dati tra INPS e France Travail",
@@ -740,6 +751,17 @@
       "date": "2026-12-04"
     },
     {
+      "id": "3df467c0dd2da95e",
+      "title": "Gestori crisi qual la scadenza per aggiornamento biennale",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4885-gestori-crisi-aggiornamento-biennale-dalla-data-di-iscrizione.html",
+      "summary": "Il CNDCEC chiarisce che il biennio formativo dei Gestori della crisi da sovraindebitamento decorre dalla data individuale di iscrizione, non dall'anno solare",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-04T17:46:21.185492+01:00",
+      "date": "2026-12-04"
+    },
+    {
       "id": "20e2d68d191c26cc",
       "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
       "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
@@ -1077,28 +1099,6 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "865545dc513a474c",
-      "title": "Compravendite immobiliari: online i report Omi del III trimestre 2026. In crescita gli acquisti con le agevolazioni “prima casa” (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/compravendite-immobiliari-online-i-report-omi-del-iii-trimestre-2026.-in-crescita-gli-acquisti-con-le-agevolazioni-prima-casa-1",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · News",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "65dae7b1c7a15af0",
-      "title": "La partita Iva si apre online. Al via il nuovo servizio per chi avvia un’attività artistica o professionale (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/la-partita-iva-si-apre-online.-al-via-il-nuovo-servizio-per-chi-avvia-un-attivit%C3%A0-artistica-o-professionale",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · News",
-      "category": "Agenzia Entrate",
       "published_at": "2026-12-03T01:00:00+01:00",
       "date": "2026-12-03"
     }
