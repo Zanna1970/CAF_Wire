@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T21:53:33.564979+01:00",
-  "count": 56,
+  "updated_at": "2026-12-07T01:22:37.547462+01:00",
+  "count": 57,
   "articles": [
     {
       "id": "3d8f8dfa8eff2589",
@@ -595,6 +595,17 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-06T21:53:39.373601+01:00",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "b6f8bff52c24bccd",
+      "title": "Imposta alla fonte, dal 2027 niente deduzioni per figli ai nuovi frontalieri: 9 milioni in più per Cantone e Comuni",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZGEzX05tZ3NMVlRDZ2t2U3lCdHhtcEowUEZMd0VIUk9Ga2hqYjhobDFmU045dmlvQzJIcXNwMklRYWxERXlSSXduTXVMNU5OM1lBRUltNEJiQVRFeVUxVnZwYzF3NUlaUmtIYXBUR29naGV5dERWZ0FNVktuQQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "MoneyMag.ch",
+      "category": "Frontalieri",
+      "published_at": "2026-12-06T14:37:00+01:00",
       "date": "2026-12-06"
     },
     {
