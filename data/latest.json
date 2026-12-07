@@ -1,7 +1,150 @@
 {
-  "updated_at": "2026-12-07T01:22:37.547462+01:00",
+  "updated_at": "2026-12-07T20:57:09.806177+01:00",
   "count": 100,
   "articles": [
+    {
+      "id": "9646a2595c02fbd2",
+      "title": "Catasto Docfa e Pregeo diventano servizi web dal 2027",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4898-catasto-docfa-e-pregeo-diventano-servizi-web-dal-2027.html",
+      "summary": "Aggiornamenti catastali: Docfa web e Pregeo web sostituiranno gradualmente i software installati sul computer, l'agenzia informa i professionisti",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T20:57:17.250314+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "9d76b52ef2f83be9",
+      "title": "7302026 a chi lAgenzia delle Entrate chiede i documenti prima del rimborso",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4904-7302026-a-chi-lagenzia-delle-entrate-chiede-i-documenti-prima-del-rimborso.html",
+      "summary": "Rimborsi IRPEF e controlli preventivi: quali contribuenti possono ricevere una richiesta di documentazione e quali sono i termini per l'erogazione delle somme spettanti",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T20:57:17.248500+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "6526854f45434ba7",
+      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-07T20:57:15.125853+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "0b27d264d2737ce0",
+      "title": "Mutui ipotecari: la graduatoria di novembre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.mutui-ipotecari-la-graduatoria-di-novembre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-07T20:57:15.125745+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "3a180857e6c12a95",
+      "title": "Rimborsi 730, finalmente ci siamo: in arrivo i bonifici dell’Agenzia delle Entrate",
+      "url": "https://www.lavoroediritti.com/fisco-tasse/rimborsi-730-dicembre-2026-agenzia-entrate",
+      "summary": "Dicembre è finalmente arrivato e per molti contribuenti potrebbe portare una buona notizia sul conto corrente. Si tratta del rimborso IRPEF del modello 730/2026 senza sostituto d’imposta, atteso da chi nei mesi scorsi ha presentato la dichiarazione dei...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/rimborsi-730-dicembre-2026-agenzia-entrate-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T17:11:36+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "bb05e3cc789cd12d",
+      "title": "Frontalieri: la Lombardia e il Canton Ticino preparano una lettera di intenti sui ristorni",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZkRzMTB5N19YQzc5XzhGakdnS0lVaWdCZkRwRklnb2JHNDlHVEdRY1dUdVlOWE1rUHF1U2RJemNhdURmNGRVSm9vNl85YWVsVXNfb29VZlhDUUhJODhpM2J2MVVBbGQ4cElqOXRlSVpGUkpFajA5c2Jac19ucDhZZW5NZ2wwVXBVUHB3aTVDbktweF9LZ1k3Q0FFQ0VKR2FHdjBBY1pCZEVuR3JZdjFwcUR6MF9sdmdqLTdJSll1cnY?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Aise.it - Agenzia Internazionale Stampa Estero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-07T16:35:00+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "6d2c9d33a3702f28",
+      "title": "Codice tributario: il Governo accorpa controlli, sanzioni e diritti del contribuente",
+      "url": "https://www.pmi.it/impresa/normativa/505306/codice-tributario.html",
+      "summary": "Il Codice tributario riunisce Statuto del contribuente, controlli, riscossione e sanzioni: le singole imposte restano nei testi unici applicati dal 2027.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T11:45:17+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "8740c5044a43ed40",
+      "title": "Data pensione per i nati negli anni ’60, ’70 e ’80: le nuove tabelle",
+      "url": "https://www.pmi.it/economia/lavoro/484838/data-pensione-per-i-nati-negli-anni-60-70-80.html",
+      "summary": "Gli scatti dei requisiti dal 2027 e le proiezioni della Ragioneria dello Stato: età di uscita per mese di nascita e date della pensione anticipata.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T11:41:34+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "df29195ddeafd626",
+      "title": "Rivalutazione assegno sociale 2027: nuovi importi e requisiti INPS",
+      "url": "https://www.pmi.it/economia/lavoro/499384/rivalutazione-assegno-sociale-importo-requisiti.html",
+      "summary": "Da gennaio aumenta la pensione sociale e sale l'età di accesso: nuovi limiti di reddito, importi dopo i 70 anni e calendario delle domande per data di nascita.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T11:38:49+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "cd8ed870325a3302",
+      "title": "Quattordicesima pensione non ricevuta a dicembre: domanda e arretrati",
+      "url": "https://www.pmi.it/economia/lavoro/276254/quattordicesima-pensione-con-la-ricostituzione-reddituale.html",
+      "summary": "Dopo gli accrediti INPS di dicembre 2026, i pensionati che non hanno ricevuto la quattordicesima spettante possono richiederla con gli eventuali arretrati.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T11:27:12+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "52d4701e4cc444dd",
+      "title": "Aste FER X per le rinnovabili: offerte al via fino al 17 dicembre",
+      "url": "https://www.pmi.it/economia/green-economy/498764/calendario-aste-fer-x-qualifica-preliminare.html",
+      "summary": "In gara oltre 5 GW per fotovoltaico ed eolico, perdita del 30% della cauzione per chi omette l'offerta e nuove scadenze per partecipare alle aste di marzo.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T11:16:50+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "1dc23e3c189da4a5",
+      "title": "Libretto Famiglia, ricariche F24 di dicembre a rischio ritardo: l’INPS indica pagoPA",
+      "url": "https://www.pmi.it/economia/lavoro/483244/libretto-famiglia-ricarica-f24-dicembre.html",
+      "summary": "Libretto Famiglia e PrestO: per pagare le prestazioni di dicembre l'INPS consiglia pagoPA, perché nessuna data mette al riparo le ricariche con F24",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T10:51:11+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "e605ce44b86fcc37",
+      "title": "Contributi agricoli 2027: rilevazione dei salari entro il 10 febbraio",
+      "url": "https://www.pmi.it/economia/lavoro/482890/retribuzioni-contributi-agricoli-tabelle-inps.html",
+      "summary": "L’INPS avvia la rilevazione delle retribuzioni provinciali degli operai agricoli per determinare le basi di calcolo dei contributi previdenziali 2027.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-07T10:41:29+01:00",
+      "date": "2026-12-07"
+    },
     {
       "id": "c38fd981e388da4a",
       "title": "Rimborsi 7302026 a chi lAgenzia delle Entrate chiede i documenti prima del pagamento",
@@ -958,149 +1101,6 @@
       "category": "Frontalieri",
       "published_at": "2026-12-04T16:35:00+01:00",
       "date": "2026-12-04"
-    },
-    {
-      "id": "1e1559370bf90e84",
-      "title": "Frontalieri Canton Ticino, Regione incontra delegazione elvetica",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oenpnaExBSGZFeEF3R0hPYmVNOEZCajVTM3k4WFpuQ0FIZG00MnZ0ckpYNWlyQXpOWlZVdnRRSVVWbXRNSTR4YlAyNmdaa291T1BvblU2M0xKYVN3TlJacDRxaEtRNDNqVVl6SThBaw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Lombardia Notizie Online",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:33:51+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "a2681849cbdaa1a8",
-      "title": "Aprire partita IVA online con SPID: attivo il servizio per professionisti e artisti",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/61617/aprire-partita-iva-come-ditta-individuale-o-lavoratore-autonomo.html",
-      "summary": "Apertura partita IVA online gratuita per professionisti e artisti con SPID, CIE o CNS: numero dopo i controlli automatici, chi è escluso e costi di gestione",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T16:15:32+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "5da0bb079c94e8e5",
-      "title": "- Frattini occupato a Varese, si accende il dibattito tra i movimenti giovanili dei partiti - - Varese News",
-      "url": "https://www.varesenews.it/2026/12/frattini-occupato-a-varese-si-accende-il-dibattito-tra-i-movimenti-giovanili-dei-partiti/2759710/",
-      "summary": "Sul caso dell'occupazione al liceo artistico Frattini di Varese intervengono Giovani Democratici, Forza Italia Giovani e Niccolò Minonzio per AVS, tra difesa della protesta, richieste sulle scuole e appelli al rientro alle lezioni. Il confronto si allarga...",
-      "image": "https://www.varesenews.it/photogallery_new/images/2026/11/occupazione-liceo-frattini-2219629.610x431.jpg",
-      "source": "VareseNews · Frontalieri",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T12:37:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "cf119cba4209ae8e",
-      "title": "Iperammortamento, aggiornamento costi via PEC al GSE entro il 31 dicembre",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/505212/iperammortamento-rettifica-costi-pec-completamento.html",
-      "summary": "Iperammortamento 2026: il GSE accetta via PEC le rettifiche di leasing e fatture bloccate in piattaforma. Chi completa entro dicembre deduce in Redditi 2027",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T11:58:42+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "61c95e02f073d2c7",
-      "title": "Pensione con contributi da enti internazionali: nuova domanda INPS",
-      "url": "https://www.pmi.it/economia/lavoro/449618/pensione-anticipata-con-il-cumulo-dei-contributi-esteri-novita-inps.html",
-      "summary": "L’INPS aggiorna le domande di pensione in cumulo per chi ha lavorato presso organizzazioni internazionali: dichiarazioni obbligatorie e procedura online.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T10:35:05+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "15e24672356981ab",
-      "title": "Manovra 2027: il Governo presenta 20 emendamenti, bocciato il rimborso IRPEF",
-      "url": "https://www.pmi.it/impresa/normativa/504322/emendamenti-legge-di-bilancio.html",
-      "summary": "Le prime modifiche alla Legge di Bilancio riguardano pensioni e credito alle PMI. Attese altre proposte su pace fiscale, rottamazione e Superbonus.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T09:28:27+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "ef9111e45c36b28d",
-      "title": "Invalidità piena con 40 anni di contributi compresi malattia, NASpI e maggiorazione",
-      "url": "https://www.pmi.it/economia/lavoro/esperto/504996/trattenuta-aoi-soglia-40-anni-contributi-utili.html",
-      "summary": "Sono stato riconosciuto invalido civile al 75% nel 2008. Lavoro dal 25/03/2009 e dal 2011 percepisco l’assegno ordinario di invalidita (AOI) con trattenuta per incumulabilità in busta paga. Ho letto che al raggiungimento dei 40 anni di contribuzione la...",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T09:24:34+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "ede8afff25d58dfc",
-      "title": "APE Sociale 2027: il Governo apre ai contributivi puri con soglia minima",
-      "url": "https://www.pmi.it/economia/lavoro/504057/ape-sociale-contributivi-puri.html",
-      "summary": "Emendamento alla Manovra per ammettere all’APE Sociale chi versa contributi dal 1996, con una soglia minima di pensione maturata e fondi sottratti ai precoci.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T09:06:44+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "946d222edc5223b2",
-      "title": "Pagamento saldo IMU 2026: F24 o bollettino postale entro il 16 dicembre",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/319794/saldo-imu-con-f24-o-bollettino-entro-il-16-dicembre.html",
-      "summary": "Seconda rata IMU in scadenza: modalità di versamento per privati e partite IVA, compensazione dei crediti fiscali e pagamento per immobili in più Comuni.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T08:42:35+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "6db4922a75f5b677",
-      "title": "Migliori carte di pagamento di dicembre 2026: offerte e nuovi bonus",
-      "url": "https://www.pmi.it/card/migliori-carte-di-pagamento-scelta",
-      "summary": "Carte prepagate, di credito e debito: nuovi bonus per giovani, cashback in scadenza e confronto dei costi per viaggi, famiglie, acquisti online e imprese.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T08:33:14+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "585cbe721da44d4f",
-      "title": "Credito dimposta prima casa vale anche per la nuda propriet",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4899-credito-dimposta-prima-casa-vale-anche-per-la-nuda-proprieta.html",
-      "summary": "L'Agenzia delle Entrate riconosce il credito d'imposta a chi riacquista solo la nuda proprietà, ma lo dimezza se la vecchia casa è stata ceduta in due momenti lontani nel tempo.",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-04T01:00:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "28190c425182e486",
-      "title": "Frontalieri con figli, dal 2027 scende il netto in busta paga. Chi pagherà davvero di più?",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQU5MTTcwbUhEcERRbjJVQUpfTHI4TFlJbGZNUW9xbzZmVUw0ZGQ3VnVnRjRUZFg3SFZ4Tmcxa3RfRjZtTzFRMWR4Q0JWWnhUbjhOMlYzTjVkTnI2NlFLdWMtT19BZDQ5b2gtWDlmX0VGejBUQlFLVko1NEdGaVZuR1BfeTlmQWNoT0JST1JzU0YzbWZRSEs3cFV2N2dCTndHZTNHRXRtUEU0UQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-03T14:30:26+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "8c8bfb767215af38",
-      "title": "Stangata in vista per i frontalieri: da gennaio il Canton Ticino cancella le deduzioni per i figli",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPamRzNGw2NmFGc1FraFBIcWJ6dmM3MUotT1lBOEhUU0xQVEVJY3k1ZHRTM2JJS0pvaEVSMk11ZkZObzc1aGdQQS0tZTdKQ2gzcDVFR1duVG9YLVhQd2RMX2tGMVZBYlg1a0tpWmxwM3lTTVlqM3ZWanNGMGdXZmNuSE16WEppY28?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Il Giorno",
-      "category": "Frontalieri",
-      "published_at": "2026-12-03T02:01:00+01:00",
-      "date": "2026-12-03"
     }
   ]
 }
