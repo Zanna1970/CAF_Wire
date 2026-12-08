@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08T19:50:21.206963+01:00",
-  "count": 66,
+  "updated_at": "2026-12-09T00:45:08.958241+01:00",
+  "count": 67,
   "articles": [
     {
       "id": "1ad2962c67cc3ae9",
@@ -672,6 +672,17 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-08T10:07:05+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2858f117b725a4e3",
+      "title": "Frontalieri, meno soldi per famiglie con figli. Massarenti: «Non sottovalutiamo le conseguenze sul nostro territorio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN2kwV3pBXzNrZ3ZLTFRYejR6d1ZCWldKeTJmZDlweDBJd2hRLVlpUVZaUTA5bHZScG9qRl9EVi1qSmRRQjdsSTR6VVNwWmlmM1M1cVptaS16RGY5M2pSYW5NcHlFNkNPRDc5ZEhmVVJRckh0a01ZVlpHNER5OWM4OV9QcTM2Q1NIUlhvX1Z2X3NpWVBHMklfOUtBWnBGYmV1R01LcGxRSHNWZXZSN3pNMFZCRER4OW9kZEpacXdwczVhUWRBN1p3b3ZGTHRTajNzMVpYczhnejhkRTQyejFLTFV1dUhaMk1KY25XQ2hqYw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Luino Notizie",
+      "category": "Frontalieri",
+      "published_at": "2026-12-08T10:06:31+01:00",
       "date": "2026-12-08"
     },
     {
