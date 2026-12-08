@@ -1,12 +1,23 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-08T07:08:30.424187+01:00",
-  "count": 79,
+  "updated_at": "2026-12-08T19:50:21.206963+01:00",
+  "count": 80,
   "articles": [
     {
       "id": "8142216d5eaa64b9",
       "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajZSZTFBcUdiQ3BZSTRWMDl4RGo5MzlQN0ZUYmUyYmU0LXg3UmFwaENNakdIdzcySEd4aUJCODV4bEhRWkVuWDA1RkMwQU5JcnkxNUxsSHFJNzEzdlo4MlJsS0xBM2hjbHRucVNaLVMxNUV5NVlBa2tDaGwzaV9CcDl3a21SeXp1VkxqczlBN3NzcVoyWkh1aW5QS0Q3eEHSAZ8BQVVfeXFMT2o2UmUxQXFHYkNwWUk0VjA5eERqOTM5UDdGVGJlMmJlNC14N1JhcGhDTWpHSHc3MkhHeGlCQjg1eGxIUVpFblgwNUZDMEFOSXJ5MTVMbEhxSTcxM3ZaODJSbEtMQTNoY2x0bnFTWi1TMTVFeTVZQWtrQ2hsM2lfQnA5d2ttUnl6dVZManM5QTdzc3FaMlpIdWluUEtEN3hB?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ticino politica",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T23:59:45+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "62d7625d77864d02",
+      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFFycHliWHJHVUd1enQtN1V0UE5DMDFzb2tKZk1tWXVLb2FqbGVTVTJWSFh2cEZDaGd4VG5nTnE4RE9PeVRsQzFQLTVBQTJ1QnJSZE5aOGdlZE9iekY5NkxYWFA2SGJ5bzhrTElKbHFSWUJ5MlhrWGpVV2tsM2l2ZTYzaDhUd3lSdmZkWndGNmQtOGhhc2haVURR0gGfAUFVX3lxTE9qNlJlMUFxR2JDcFlJNFYwOXhEajkzOVA3RlRiZTJiZTQteDdSYXBoQ01qR0h3NzJIR3hpQkI4NXhsSFFaRW5YMDVGQzBBTklyeTE1TGxIcUk3MTN2WjgyUmxLTEEzaGNsdG5xU1otUzE1RXk1WUFra0NobDNpX0JwOXdrbVJ5enVWTGpzOUE3c3NxWjJaSHVpblBLRDd4QQ?oc=5",
       "summary": "",
       "image": "",
       "source": "ticino politica",
@@ -572,7 +583,7 @@
       "image": "",
       "source": "La Prealpina",
       "category": "Frontalieri",
-      "published_at": "2026-12-04T17:54:43+01:00",
+      "published_at": "2026-12-04T17:54:44+01:00",
       "date": "2026-12-04"
     },
     {

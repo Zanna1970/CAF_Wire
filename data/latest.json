@@ -1,7 +1,128 @@
 {
-  "updated_at": "2026-12-08T07:08:30.424187+01:00",
-  "count": 98,
+  "updated_at": "2026-12-08T19:50:21.206963+01:00",
+  "count": 100,
   "articles": [
+    {
+      "id": "299206dae2cb07c0",
+      "title": "Condono edilizio 2027 contributo straordinario Salva Milano e stop alle case fantasma",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4896-condono-edilizio-2027-contributo-straordinariosalva-milano-e-stop-alle-case-fantasma.html",
+      "summary": "Manovra 2027: le ultime novità dell'emendamento per sbloccare le vecchie pratiche di condono edilizio e sanare gli interventi con SCIA inefficace",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T19:50:27.493188+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "ef8fe2e8a21c0507",
+      "title": "Rimborsi per il 7302026 a chi lAgenzia delle Entrate chiede i documenti",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4904-rimborsi-per-il-7302026-a-chi-lagenzia-delle-entrate-chiede-i-documenti.html",
+      "summary": "Rimborsi IRPEF e controlli preventivi: quali contribuenti possono ricevere una richiesta di documentazione e quali sono i termini per l'erogazione delle somme spettanti",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T19:50:27.491742+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "1a34fc8fe679ef6d",
+      "title": "Mensa e scuolabus nella precompilata 2027 i dati arriveranno dai Comuni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4906-mensa-e-scuolabus-nella-precompilata-2027-i-dati-arriveranno-dai-comuni.html",
+      "summary": "Un decreto MEF chiede agli enti locali di comunicare all'Agenzia le spese per mensa, trasporto, pre e post scuola: invio facoltativo per il 2026, obbligatorio dal 2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T19:50:27.491184+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "271da641963c921c",
+      "title": "Interessi in cartella dopo lavviso bonario basta indicare le norme",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4907-interessi-in-cartella-dopo-lavviso-bonario-basta-indicare-le-norme.html",
+      "summary": "Per la Cassazione, se la cartella segue una comunicazione di irregolarità già nota al contribuente, non serve spiegare tassi e calcoli degli interessi: bastano atto presupposto, im",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T19:50:27.490988+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "c6d4ddefe4c6f25b",
+      "title": "Assegno di Inclusione 2027: come si calcolano reddito familiare e importo",
+      "url": "https://www.pmi.it/impresa/normativa/419092/calcolo-assegno-di-inclusione-come-rileva-il-reddito-familiare.html",
+      "summary": "Reddito familiare dell'Assegno di Inclusione: l'Assegno unico è escluso e la soglia cresce con la scala ADI. Tabella per tipo di nucleo e due casi di calcolo con affitto",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T17:36:20+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "2feb1505ff3d0dec",
+      "title": "Startup innovative, plusvalenze esenti anche dopo cessioni parziali",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/505206/startup-innovative-esenzione-plusvalenze-cessione-quote.html",
+      "summary": "L’Agenzia delle Entrate salva l’esenzione fiscale sulle quote detenute per almeno tre anni: tassazione delle cessioni anticipate e recupero delle detrazioni.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T11:59:28+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "f32c110b174f36f5",
+      "title": "Reverse charge IVA, proroga UE al 2030: in Italia serve una nuova norma",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/386563/reverse-charge-iva-proroga.html",
+      "summary": "Via libera europeo alla proroga dell'inversione contabile: per le imprese italiane di elettronica ed energia serve adeguare il nuovo Testo Unico IVA.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T10:55:16+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "b3cb9fbed641a3c2",
+      "title": "Cosa vuole l’INPS dai giovani?",
+      "url": "https://www.lavoroediritti.com/lavoro-e-concorsi/inps-carte-siisl-giovani-futuro-lavoro",
+      "summary": "Confesso che, quando ho visto la nuova iniziativa dell’INPS sui social, per un attimo ho pensato di aver sbagliato pagina. Carte collezionabili, punti esperienza, missioni da completare, abilità da sbloccare, ricompense ed equilibrio cosmico. Sembrava la...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/inps-giovani-carte-siisl-futuro-lavoro-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T10:22:04+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "e3b91da9376a45f1",
+      "title": "Migliori offerte gas di dicembre 2026: le tariffe per risparmiare",
+      "url": "https://www.pmi.it/card/migliori-offerte-gas-mercato-libero",
+      "summary": "Prezzi fissi e indicizzati al PSV, quote commerciali, sconti e scadenze: confronto delle offerte gas per consumi di 200, 700 e 1.400 Smc annui.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T10:07:05+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "1660d450ac9894b3",
+      "title": "Flat tax sugli aumenti contrattuali: agevolati anche i nuovi assunti",
+      "url": "https://www.pmi.it/economia/lavoro/505280/flat-tax-aumenti-contrattuali-nuovi-assunti.html",
+      "summary": "L’Agenzia delle Entrate chiarisce l’applicazione dell’imposta al 5% sugli aumenti da rinnovo CCNL in caso di nuove assunzioni, riclassificazione e arretrati.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-08T09:02:26+01:00",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "83fdac63e18b01fb",
+      "title": "Lavorare da casa? Non se sei frontaliere",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUlZc2pDNmpUWEt6ck9IbWIwazdZZTNNOGxZcnA1UkFHRi1fS2hDeWI4V25QdmhXMC0xdjZYWUhMeVNFbEJXa0dONXczbDdnTFZHaDdPUzJCT01VV0N1dTVpQ3VaQVFqS2d4VGFXUGVqd2N5cGJEeEtqTDZmZGJ0QkNDRkV0ZjBqd1lpakl5SEkxVkpW?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "La Prealpina",
+      "category": "Frontalieri",
+      "published_at": "2026-12-08T08:34:00+01:00",
+      "date": "2026-12-08"
+    },
     {
       "id": "9646a2595c02fbd2",
       "title": "Catasto Docfa e Pregeo diventano servizi web dal 2027",
@@ -960,6 +1081,17 @@
       "date": "2026-12-04"
     },
     {
+      "id": "62d7625d77864d02",
+      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFFycHliWHJHVUd1enQtN1V0UE5DMDFzb2tKZk1tWXVLb2FqbGVTVTJWSFh2cEZDaGd4VG5nTnE4RE9PeVRsQzFQLTVBQTJ1QnJSZE5aOGdlZE9iekY5NkxYWFA2SGJ5bzhrTElKbHFSWUJ5MlhrWGpVV2tsM2l2ZTYzaDhUd3lSdmZkWndGNmQtOGhhc2haVURR0gGfAUFVX3lxTE9qNlJlMUFxR2JDcFlJNFYwOXhEajkzOVA3RlRiZTJiZTQteDdSYXBoQ01qR0h3NzJIR3hpQkI4NXhsSFFaRW5YMDVGQzBBTklyeTE1TGxIcUk3MTN2WjgyUmxLTEEzaGNsdG5xU1otUzE1RXk1WUFra0NobDNpX0JwOXdrbVJ5enVWTGpzOUE3c3NxWjJaSHVpblBLRDd4QQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ticino politica",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T23:59:45+01:00",
+      "date": "2026-12-04"
+    },
+    {
       "id": "eb062db0bfa1825f",
       "title": "Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWHdLMHAyV0UxYlZjOVZkeW05UGdCNHBqalB1MlBscUtZN1liYVZmZlpXVlFjNWNvcVFqX2RzNnVKaWxTWWxyZXR0dkl2b0loSU9CVzAwRHBQcjlRWDQ0X2txeEdQanVrSVJ3aDhGTU9uZ3hDQ1VKenhGY3plREpPUDNVWURuTFhRc2RPV3NBc25NNlplRFpXRUNkM3VqNV85dHB0Q05kdUk2XzRiaFI0NnlTamNCeTNVSEx0Z2h3cmlmUHYzVTlwUWJGV2NHRl9JdlVZOXhmZWZzOS1ESjR6OE03TU9ubTFH?oc=5",
@@ -968,116 +1100,6 @@
       "source": "VareseNews",
       "category": "Frontalieri",
       "published_at": "2026-12-04T18:13:27+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "b9eafbba14b4ea71",
-      "title": "Varese - Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera - - Varese News",
-      "url": "https://www.varesenews.it/2026/12/frontalieri-con-figli-dal-2027-buste-paga-piu-leggere-massarenti-udc-chiede-un-confronto-tra-italia-e-svizzera/2760493/",
-      "summary": "La modifica fiscale approvata dal Gran Consiglio ticinese elimina alcune deduzioni per i figli a carico dalle imposte cantonali e comunali. Il delegato al Welfare dell'UDC varesina: \"Non sottovalutiamo le conseguenze sul nostro territorio\"",
-      "image": "https://www.varesenews.it/photogallery_new/images/2024/03/tassa-tassa-frontalieri-denaro-1610091.610x431.jpg",
-      "source": "VareseNews · Frontalieri",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T18:11:13+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "5ea986cdfbbad20b",
-      "title": "Buste paga più leggere per i frontalieri con figli, Massarenti (Udc): «Regione e Governo aprano un confronto con la Svizzera",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVDNkSDBiVkRBNUM5OG5jMHM3b01BckUwd21rR3FzM1QwV0RobEdHMl9pT19qN2REczVpS3lHcE9QenFNY3NwQzV1dVF2SzlyN3NuT2FFdXRreFg1MlZyblh2Q2ZuSGJZNEhNZ2RvelotbzdEYmJQSHVuSVJWVmlJbEhEVHNCMFh0ZmJGdU1oS0psaXRzcHFIY3dTUFA3S3liaXVGN0c4UkthQmJOeUpnMEo5RmE1VkVpcGVacW8ySHFqN25wSERSZzV5dDM0d0p4VXYyNWpxbF95djNFT2pMMHJvTVV6a2tKbjlsSVZGNUdwdHY1WC1WR0owLU4xc1k?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "La Prealpina",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T17:54:43+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "8d1a985bd51f7651",
-      "title": "Frontalieri, Regione Lombardia incontra il Canton Ticino. «Soluzione per i ristorni»",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45aDdBekNNNk1KV0FxajVKX1RmUTNIZjJQVUFDVEYxdlVWQTZpVWY2c3RmbTFJd1ZROW9PQXVIbGhZM09LMTg0WXU1Z205MVlCaUJNbVZoWk5BaGwyLU1zN3NXbU15UmJqdjYzcWJXcXJkZw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "malpensa24",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T17:16:37+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "f806a32250599cdf",
-      "title": "Ristorni ai frontalieri, Fontana incontra delegazione ticinese",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeUstM0dvTFBMNnVsVXhZb3NaLWU0NkJvenJGUzlDc0lfQTVDN1VtOVE3blNFa0dBMkZYNTJ3SEJpVFRhWi1sUnZFMUM2WC0yZGpycHF6dGlrcG5XbXVTZlBRQ2xhby1QWG1fclJRY19CUk9rZWFjVzQtVkRwTTBWdkdPZjRVZGF1TGltaGQ1WnEwSWE1NWFiZ1ZoaUI0cnhuRFg5cFVFVVVTSDNTVXhZdkdWRTlZdEJqTlhDRy00M2FqczFJR3NYRUVwM0VaNnFFMTlrMURFYTBJTENtWl9GZzlwZUZvdWJGSGZpaEVDd3FucTBxcDZ1SFpWRTYzY1l3SmfSAYcCQVVfeXFMUDBLY1VDSndUOTFlVE1wRjEzWk5UQk1YMXB0R0hkSE1WZGs4dVZKVk5qSjBadUgwX2FrYnZEdm1JSGhRLTJ4dk55cTlkdXk4azB2dTVFWnJLek8ySnk1S1ltRlE4SUNZbmdqeWl5OEpGSFZOMDZkMUVQMkR2WG1Mel9pR055ZjJPYVpmdVlVd3daZVZHczg2Y0VHSmZNQ29XcTFQRVNVRDZaQ0V5dC1vcC1GQXc0RGpVcVRhWlVUVDZtOG1yRWlUQ0FYbmlaRVF4Rk5LcXFybEdScEFLQ2dMZVExakdPMW5aZ2M0UlRSQ2NoQ2ZnUkxHOFAwakRhY3VqRUppZTZzbXc?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ANSA",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T17:16:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "8a87871f77982de2",
-      "title": "Frontalieri, il Governo ticinese incontra la Regione Lombardia",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejg0TW5GNDJONkp5NGl0a2hkVG56RWFRZV9wTFJmVzhnOG5veklLdDJJeUNtTHZSNmJ5NHNEMTFQY0Y0aVpfdzFxS3NTbF93bFplWmZZUXJOZ0l0YjljVHlwdWN2emFVZGFyRndPeUpNdER2QmtpNFkxekVQU2MxLS03UE5xUFVJLXFaNWtfRFNqcFlONk9SSVNn?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Corriere del Ticino",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:41:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "4985a483e7e3ff31",
-      "title": "Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDNTUHlSLTByYXRkX3dIdWNJTEJJWlFQd0V6ZEZidWpiRDlqZFNObVpiZHhKUnpiR1NQV3V4a1dlQnJqSVBDWlFlQ212RTJXWE52UksyQ3Q4c3hPS2VJTmx3NFBxRmVicktrU3NUZm9JYXJYSVJnRm1XWXhwNWRmZVg5ZmZFeDBKa09CQ0V3a2dvdTBVdTI5Qi0tcFdMc0tEcjN5YnJvZkthc25POVlLbjNJYzA1SF9NQXEySnRUTVBIcnowak9SNzR4c1VTM2VLLTNBeS12cUtqaXJOeEFR?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "VareseNews",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:40:55+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "77e7396d5d0ba78e",
-      "title": "Milano - Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti - - Varese News",
-      "url": "https://www.varesenews.it/2026/12/regione-lombardia-e-canton-ticino-al-lavoro-sui-ristorni-drei-frontalieri-presto-una-lettera-di-intenti/2760271/",
-      "summary": "Nuovo confronto tra il presidente Attilio Fontana, l'assessore Massimo Sertori e la delegazione ticinese per affrontare le questioni ancora aperte. I risultati saranno sottoposti ai rispettivi Governi nazionali",
-      "image": "https://www.varesenews.it/photogallery_new/images/2026/12/generico-30-nov-2026-2223364.610x431.jpg",
-      "source": "VareseNews · Frontalieri",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:39:25+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "cf39032f34da346f",
-      "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:37:06+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "f54b2dbb3296325e",
-      "title": "Frontalieri, presidente Fontana e assessore Sertori incontrano delegazione del Canton Ticino. Condiviso l'impegno ad affrontare le problematiche aperte sul tema ristorni",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNb2xjcVBZTE4zd0t2VGJoeHluS2RjNjBjT3dzZkxwUk53ZnJjcy1WaWZLa2cwNTlrTTF4bExfQmtrVDF4TkYxR2x6SkU2T2hISG80dE83QzkyY1dneFJETHJGaDVWNVJJWDhNUTlPUVN2VW44T2JBQllRRHR6TEM4Yi1ieEZKX1huUXhHd0ZGd280b2dkNjVaY05BdnJoZ1lISzBuc3FHNFF0VGQxSFRGZHh6cm1pT0w2a3MzVzFNWGFPSDZvNTNoTTA3TE5ITlg2QS1NZkxXTVM0czV0eXhpOXJWS0dlblBJM1daUFYwSGpLOTB1bjc1X1dDUGRKSTdIQ0Jrcjlha1p6QXdvdGtLbFBTLUpBSkltMXZuR1hUenVNSU9VQTU0TjlCTGZHajBDcG1EQg?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Radio TSN",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:35:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "1e1559370bf90e84",
-      "title": "Frontalieri Canton Ticino, Regione incontra delegazione elvetica",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oenpnaExBSGZFeEF3R0hPYmVNOEZCajVTM3k4WFpuQ0FIZG00MnZ0ckpYNWlyQXpOWlZVdnRRSVVWbXRNSTR4YlAyNmdaa291T1BvblU2M0xKYVN3TlJacDRxaEtRNDNqVVl6SThBaw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Lombardia Notizie Online",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:33:51+01:00",
       "date": "2026-12-04"
     }
   ]
