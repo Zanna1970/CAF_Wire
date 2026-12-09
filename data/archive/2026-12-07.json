@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-09T00:45:08.958241+01:00",
-  "count": 67,
+  "updated_at": "2026-12-09T04:49:39.861780+01:00",
+  "count": 68,
   "articles": [
     {
       "id": "3d8f8dfa8eff2589",
@@ -705,6 +705,17 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-07T10:41:29+01:00",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "768671e3ad0e9a3f",
+      "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYktnTGlHS1VBa1NFMUYzTXU2am9WWmQwTnRrNTMtNVhqRWQySUdQWURrNzZIY1AyZHoxREY5Z1dxY2lvUnFVSjhydmxDczV4ckdvOEtGaWF0UXo5Zi0xOUQ5YlRIcnpGbnp1NV9vYUp6ZGJfbGdXTi1OWDJVVHVqc2dJcjNUVzRwbnJkOW5HX195ZjZXVnhwbGNRVklzclRQbjNRLVlzRUlKVUhYRWhIXzBILThROTFhYmRCY2lJTnI2NTQxM0E?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Libera TV",
+      "category": "Frontalieri",
+      "published_at": "2026-12-07T03:16:32+01:00",
       "date": "2026-12-07"
     },
     {
