@@ -1,8 +1,129 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T08:42:21.762605+01:00",
-  "count": 56,
+  "updated_at": "2026-12-11T00:11:57.100002+01:00",
+  "count": 67,
   "articles": [
+    {
+      "id": "9140c3b44a0002e5",
+      "title": "Contributi figurativi maternità anche senza lavoro: nuova domanda INPS gratuita",
+      "url": "https://www.pmi.it/economia/lavoro/295263/accredito-maternita-riscatto-pensione.html",
+      "summary": "Contributi figurativi maternità gratuiti per la pensione con la domanda unica online: requisiti, riscatto e perché un parto prima del 1996 cambia il calcolo",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T17:07:30+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "c67ee7eb8aa8113e",
+      "title": "Riforma della disabilità e Legge 104, addio alla vecchia domanda INPS: ecco cosa cambia",
+      "url": "https://www.lavoroediritti.com/leggi-e-prassi/invalidita-civile-legge-104-nuove-regole-2027",
+      "summary": "Dal 1° gennaio 2027 cambia in tutta Italia la procedura per il riconoscimento della condizione di disabilità. Dopo due anni di sperimentazione, la riforma introdotta dal decreto legislativo n. 62/2024 entra definitivamente a regime, con l’obiettivo di...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/invalidita-civile-legge-104-nuove-regole-inps-2027-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T16:52:01+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "84e21ad42ab163ba",
+      "title": "Assegno ordinario di invalidità e redditi da lavoro: per il taglio l’INPS somma le trattenute allo stipendio",
+      "url": "https://www.pmi.it/economia/lavoro/esperto/263390/assegno-ordinario-invalidita-con-lavoro-occasionale.html",
+      "summary": "Sono titolare di assegno ordinario di invalidità, mi è stata offerta l’opportunità di fornire una prestazione di lavoro autonomo occasionale per un importo lordo non superiore a € 5000 (con il 20% di ritenuta di acconto). Tale prestazione ha incidenza...",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T16:47:38+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0a94707b1bc08166",
+      "title": "Dal 2027 il certificato medico sostituisce la domanda INPS per invalidità civile e Legge 104",
+      "url": "https://www.pmi.it/economia/lavoro/474390/riconoscimento-invalidita-cambia-il-certificato-medico-per-la-domanda.html",
+      "summary": "Per la domanda di invalidità civile, nelle 47 province fuori dalla sperimentazione il vecchio certificato va abbinato entro il 31 dicembre 2026, poi non vale più",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T16:38:19+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "1e775f9d4c777fb2",
+      "title": "Revoca trattenuta sindacale INPS online su pensione e NASpI: domanda e tempi",
+      "url": "https://www.pmi.it/economia/lavoro/271845/naspi-come-disdire-la-ritenuta-sindacale.html",
+      "summary": "La procedura per disdire la trattenuta sindacale sulla pensione o sulla NASpI, verificare gli importi, revocare la delega INPS e controllare i pagamenti.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T12:58:34+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "f3dde69a0b6921b8",
+      "title": "Buoni postali prescritti, niente rimborso anche senza foglio informativo",
+      "url": "https://www.pmi.it/finanza/risparmio/505239/buoni-postali-prescritti-foglio-informativo.html",
+      "summary": "Buoni postali prescritti: l'ABF di Milano segue la Cassazione e nega il rimborso a chi non ha ricevuto il foglio informativo o non trova la scadenza sul titolo",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T11:27:27+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "1af4770b67e4ade1",
+      "title": "Sister Agenzia Entrate: proroga delle credenziali per il profilo B",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/76541/sister-agenzia-entrate.html",
+      "summary": "Professionisti e imprese hanno più tempo per adeguare i sistemi di consultazione catastale e ipotecaria: il calendario delle scadenze e le modalità di accesso.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T10:13:29+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "8e844844a12e0b8b",
+      "title": "CA Vita Pensione Smart: il nuovo PIP con tariffa agevolata per i giovani",
+      "url": "https://www.pmi.it/finanza/risparmio/505056/ca-vita-pensione-smart.html",
+      "summary": "Il piano individuale pensionistico di Crédit Agricole combina gestione separata e fondi Amundi, con investimenti modulabili per età e coperture assicurative.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T09:54:44+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "06f475f8867a99a3",
+      "title": "Rendita catastale aggiornata dopo il Superbonus: saldo IMU a conguaglio",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/esperto/505224/variazione-rendita-catastale-saldo-imu.html",
+      "summary": "A ottobre è stata aggiornata la rendita catastale del mio immobile come conseguenza del passaggio dalla 4^ alla 5^ classe e da 5 a 6 vani per aver beneficiato del Superbonus al 110%. Avendo pagato l’acconto di giugno con la vecchia rendita catastale, come...",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T09:33:25+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "9bfc8fb312579625",
+      "title": "Cartelle esattoriali: nuovo modello e regole per i ricorsi dal 2027",
+      "url": "https://www.pmi.it/impresa/normativa/433957/cartella-esattoriale-nuove-avvertenze-per-i-ruoli-notificati.html",
+      "summary": "Dal 1° gennaio scatta il nuovo modello delle cartelle di pagamento: aggiornati interessi di mora, riferimenti normativi e avvertenze sui ricorsi tributari.",
+      "image": "https://www.pmi.it/app/uploads/2024/02/cartella-esattoriale-2027-frontespizio.png",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T09:31:25+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "5a25de0d910c996d",
+      "title": "Sconti in bolletta 2027: tetto al gas e nuovo decreto da 2,5 miliardi",
+      "url": "https://www.pmi.it/impresa/normativa/505508/decreto-bollette-2027.html",
+      "summary": "Sconti bollette 2027: quanto si risparmia sulla luce con il tetto al gas, chi ha lo sconto ISEE fino a 60 euro e quali tariffe di rete vuole tagliare il Governo",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:57:58+01:00",
+      "date": "2026-12-10"
+    },
     {
       "id": "ef8fe2e8a21c0507",
       "title": "Rimborsi per il 7302026 a chi lAgenzia delle Entrate chiede i documenti",

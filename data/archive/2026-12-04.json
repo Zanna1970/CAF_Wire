@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-10T08:42:21.762605+01:00",
-  "count": 80,
+  "updated_at": "2026-12-11T00:11:57.100002+01:00",
+  "count": 81,
   "articles": [
     {
       "id": "8142216d5eaa64b9",
@@ -583,7 +583,7 @@
       "image": "",
       "source": "La Prealpina",
       "category": "Frontalieri",
-      "published_at": "2026-12-04T17:54:44+01:00",
+      "published_at": "2026-12-04T17:54:43+01:00",
       "date": "2026-12-04"
     },
     {
@@ -683,6 +683,17 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-04T17:45:54.468244+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "042ee264a4385027",
+      "title": "Ristorni, Ticino e Lombardia verso la firma di una lettera d'intenti",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajhodUg1OWR5cmZUd0lVaHFBY05PUGJVZnVmTVdiclphTVlBUHJWbDhzZ1E5QzhMQXRmSHNfcVpITUZWWkFXYVhDOUV3UWhnWF9OYUdzZmZlWW14N2l4NHZzTXNYMmZqT1QwVlRkUk1GaWxrUmIzbHlLTThsRWxTaU9DNmVDQWgxX3JvVmk2Rm9xcHdxdUoxNWh3eEtHWC02TnBWbEJDdXdfb2xQSjdSdlpFbEE2Y2lQZHIwSmJ1MnM?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "blue News",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T17:28:00+01:00",
       "date": "2026-12-04"
     },
     {
