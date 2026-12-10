@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:35:19.955815+01:00",
+  "updated_at": "2026-12-10T08:42:21.762605+01:00",
   "count": 100,
   "articles": [
     {
@@ -10,7 +10,29 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657279+01:00",
+      "published_at": "2026-12-10T08:42:27.139890+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0aee8c878c2d1ed8",
+      "title": "Conguagli contributivi INPS di fine anno: adempimenti per le aziende",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/289478/conguagli-contributivi-fine-anno-busta-paga.html",
+      "summary": "Ricalcolo degli imponibili previdenziali, massimali, recupero dei contributi, fringe benefit, Fondo di Tesoreria e compilazione delle denunce UniEmens.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T07:55:35+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "8ba5d9579ef9e7fa",
+      "title": "Conguaglio IRPEF in busta paga: calcolo rimborsi e trattenute sullo stipendio",
+      "url": "https://www.pmi.it/economia/lavoro/348063/conguaglio-fine-anno-busta-paga-regole-scadenze.html",
+      "summary": "Le nuove aliquote IRPEF e il ricalcolo dei bonus fiscali incidono sullo stipendio netto di fine anno: esempi di calcolo e voci del cedolino da verificare.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T07:28:04+01:00",
       "date": "2026-12-10"
     },
     {
@@ -1078,28 +1100,6 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-07T11:41:34+01:00",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "df29195ddeafd626",
-      "title": "Rivalutazione assegno sociale 2027: nuovi importi e requisiti INPS",
-      "url": "https://www.pmi.it/economia/lavoro/499384/rivalutazione-assegno-sociale-importo-requisiti.html",
-      "summary": "Da gennaio aumenta la pensione sociale e sale l'età di accesso: nuovi limiti di reddito, importi dopo i 70 anni e calendario delle domande per data di nascita.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-07T11:38:49+01:00",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "cd8ed870325a3302",
-      "title": "Quattordicesima pensione non ricevuta a dicembre: domanda e arretrati",
-      "url": "https://www.pmi.it/economia/lavoro/276254/quattordicesima-pensione-con-la-ricostituzione-reddituale.html",
-      "summary": "Dopo gli accrediti INPS di dicembre 2026, i pensionati che non hanno ricevuto la quattordicesima spettante possono richiederla con gli eventuali arretrati.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-07T11:27:12+01:00",
       "date": "2026-12-07"
     }
   ]

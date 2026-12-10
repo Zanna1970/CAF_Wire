@@ -1,19 +1,8 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T04:35:19.955815+01:00",
-  "count": 54,
+  "updated_at": "2026-12-10T08:42:21.762605+01:00",
+  "count": 56,
   "articles": [
-    {
-      "id": "0a720aa1469f3d41",
-      "title": "Ferie non godute entro il 31 dicembre cosa controllare quali sono le sanzioni",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17559-ferie-non-godute-entro-il-31-dicembre-2026-controlli-e-sanzioni.html",
-      "summary": "Entro fine anno i dipendenti devono aver goduto almeno due settimane delle ferie maturate nel 2026. Scadenze, regole su maturazione, contributi e sanzioni per i datori di lavoro",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.029564+01:00",
-      "date": "2026-12-10"
-    },
     {
       "id": "ef8fe2e8a21c0507",
       "title": "Rimborsi per il 7302026 a chi lAgenzia delle Entrate chiede i documenti",
@@ -22,7 +11,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.028308+01:00",
+      "published_at": "2026-12-10T08:42:28.698793+01:00",
       "date": "2026-12-10"
     },
     {
@@ -33,7 +22,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.026729+01:00",
+      "published_at": "2026-12-10T08:42:28.698341+01:00",
       "date": "2026-12-10"
     },
     {
@@ -44,7 +33,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.026412+01:00",
+      "published_at": "2026-12-10T08:42:28.698224+01:00",
       "date": "2026-12-10"
     },
     {
@@ -55,7 +44,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.025860+01:00",
+      "published_at": "2026-12-10T08:42:28.697949+01:00",
       "date": "2026-12-10"
     },
     {
@@ -66,7 +55,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T04:35:29.025483+01:00",
+      "published_at": "2026-12-10T08:42:28.697732+01:00",
       "date": "2026-12-10"
     },
     {
@@ -77,7 +66,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:28.620980+01:00",
+      "published_at": "2026-12-10T08:42:28.327057+01:00",
       "date": "2026-12-10"
     },
     {
@@ -88,7 +77,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:28.620698+01:00",
+      "published_at": "2026-12-10T08:42:28.326930+01:00",
       "date": "2026-12-10"
     },
     {
@@ -99,7 +88,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:28.619871+01:00",
+      "published_at": "2026-12-10T08:42:28.326507+01:00",
       "date": "2026-12-10"
     },
     {
@@ -110,7 +99,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.659373+01:00",
+      "published_at": "2026-12-10T08:42:27.140844+01:00",
       "date": "2026-12-10"
     },
     {
@@ -121,7 +110,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.659224+01:00",
+      "published_at": "2026-12-10T08:42:27.140775+01:00",
       "date": "2026-12-10"
     },
     {
@@ -132,7 +121,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.659086+01:00",
+      "published_at": "2026-12-10T08:42:27.140714+01:00",
       "date": "2026-12-10"
     },
     {
@@ -143,7 +132,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658935+01:00",
+      "published_at": "2026-12-10T08:42:27.140648+01:00",
       "date": "2026-12-10"
     },
     {
@@ -154,7 +143,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658764+01:00",
+      "published_at": "2026-12-10T08:42:27.140579+01:00",
       "date": "2026-12-10"
     },
     {
@@ -165,7 +154,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658621+01:00",
+      "published_at": "2026-12-10T08:42:27.140515+01:00",
       "date": "2026-12-10"
     },
     {
@@ -176,7 +165,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658457+01:00",
+      "published_at": "2026-12-10T08:42:27.140426+01:00",
       "date": "2026-12-10"
     },
     {
@@ -187,7 +176,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658301+01:00",
+      "published_at": "2026-12-10T08:42:27.140356+01:00",
       "date": "2026-12-10"
     },
     {
@@ -198,7 +187,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.658149+01:00",
+      "published_at": "2026-12-10T08:42:27.140285+01:00",
       "date": "2026-12-10"
     },
     {
@@ -209,7 +198,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657986+01:00",
+      "published_at": "2026-12-10T08:42:27.140212+01:00",
       "date": "2026-12-10"
     },
     {
@@ -220,7 +209,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657796+01:00",
+      "published_at": "2026-12-10T08:42:27.140135+01:00",
       "date": "2026-12-10"
     },
     {
@@ -231,7 +220,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657629+01:00",
+      "published_at": "2026-12-10T08:42:27.140056+01:00",
       "date": "2026-12-10"
     },
     {
@@ -242,7 +231,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657450+01:00",
+      "published_at": "2026-12-10T08:42:27.139974+01:00",
       "date": "2026-12-10"
     },
     {
@@ -253,7 +242,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657279+01:00",
+      "published_at": "2026-12-10T08:42:27.139890+01:00",
       "date": "2026-12-10"
     },
     {
@@ -264,7 +253,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.657086+01:00",
+      "published_at": "2026-12-10T08:42:27.139736+01:00",
       "date": "2026-12-10"
     },
     {
@@ -275,7 +264,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.475670+01:00",
+      "published_at": "2026-12-10T08:42:26.610202+01:00",
       "date": "2026-12-10"
     },
     {
@@ -286,7 +275,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.475499+01:00",
+      "published_at": "2026-12-10T08:42:26.610124+01:00",
       "date": "2026-12-10"
     },
     {
@@ -297,7 +286,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.475335+01:00",
+      "published_at": "2026-12-10T08:42:26.610057+01:00",
       "date": "2026-12-10"
     },
     {
@@ -308,7 +297,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.475177+01:00",
+      "published_at": "2026-12-10T08:42:26.609988+01:00",
       "date": "2026-12-10"
     },
     {
@@ -319,7 +308,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.475016+01:00",
+      "published_at": "2026-12-10T08:42:26.609917+01:00",
       "date": "2026-12-10"
     },
     {
@@ -330,7 +319,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.474837+01:00",
+      "published_at": "2026-12-10T08:42:26.609846+01:00",
       "date": "2026-12-10"
     },
     {
@@ -341,7 +330,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.474664+01:00",
+      "published_at": "2026-12-10T08:42:26.609770+01:00",
       "date": "2026-12-10"
     },
     {
@@ -352,7 +341,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.474486+01:00",
+      "published_at": "2026-12-10T08:42:26.609688+01:00",
       "date": "2026-12-10"
     },
     {
@@ -363,7 +352,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.474321+01:00",
+      "published_at": "2026-12-10T08:42:26.609617+01:00",
       "date": "2026-12-10"
     },
     {
@@ -374,7 +363,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.474155+01:00",
+      "published_at": "2026-12-10T08:42:26.609545+01:00",
       "date": "2026-12-10"
     },
     {
@@ -385,7 +374,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.473981+01:00",
+      "published_at": "2026-12-10T08:42:26.609465+01:00",
       "date": "2026-12-10"
     },
     {
@@ -396,7 +385,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.473787+01:00",
+      "published_at": "2026-12-10T08:42:26.609371+01:00",
       "date": "2026-12-10"
     },
     {
@@ -407,7 +396,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.473611+01:00",
+      "published_at": "2026-12-10T08:42:26.609291+01:00",
       "date": "2026-12-10"
     },
     {
@@ -418,7 +407,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.473407+01:00",
+      "published_at": "2026-12-10T08:42:26.609192+01:00",
       "date": "2026-12-10"
     },
     {
@@ -429,7 +418,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:26.473171+01:00",
+      "published_at": "2026-12-10T08:42:26.609042+01:00",
       "date": "2026-12-10"
     },
     {
@@ -440,7 +429,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.843087+01:00",
+      "published_at": "2026-12-10T08:42:26.544210+01:00",
       "date": "2026-12-10"
     },
     {
@@ -451,7 +440,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.843019+01:00",
+      "published_at": "2026-12-10T08:42:26.544183+01:00",
       "date": "2026-12-10"
     },
     {
@@ -462,7 +451,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842947+01:00",
+      "published_at": "2026-12-10T08:42:26.544155+01:00",
       "date": "2026-12-10"
     },
     {
@@ -473,7 +462,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842858+01:00",
+      "published_at": "2026-12-10T08:42:26.544126+01:00",
       "date": "2026-12-10"
     },
     {
@@ -484,7 +473,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842786+01:00",
+      "published_at": "2026-12-10T08:42:26.544095+01:00",
       "date": "2026-12-10"
     },
     {
@@ -495,7 +484,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842715+01:00",
+      "published_at": "2026-12-10T08:42:26.544064+01:00",
       "date": "2026-12-10"
     },
     {
@@ -506,7 +495,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842641+01:00",
+      "published_at": "2026-12-10T08:42:26.544032+01:00",
       "date": "2026-12-10"
     },
     {
@@ -517,7 +506,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842574+01:00",
+      "published_at": "2026-12-10T08:42:26.544004+01:00",
       "date": "2026-12-10"
     },
     {
@@ -528,7 +517,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842505+01:00",
+      "published_at": "2026-12-10T08:42:26.543975+01:00",
       "date": "2026-12-10"
     },
     {
@@ -539,7 +528,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842431+01:00",
+      "published_at": "2026-12-10T08:42:26.543942+01:00",
       "date": "2026-12-10"
     },
     {
@@ -550,7 +539,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842359+01:00",
+      "published_at": "2026-12-10T08:42:26.543911+01:00",
       "date": "2026-12-10"
     },
     {
@@ -561,7 +550,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842285+01:00",
+      "published_at": "2026-12-10T08:42:26.543878+01:00",
       "date": "2026-12-10"
     },
     {
@@ -572,7 +561,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842196+01:00",
+      "published_at": "2026-12-10T08:42:26.543830+01:00",
       "date": "2026-12-10"
     },
     {
@@ -583,7 +572,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842115+01:00",
+      "published_at": "2026-12-10T08:42:26.543789+01:00",
       "date": "2026-12-10"
     },
     {
@@ -594,7 +583,40 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-10T04:35:25.842017+01:00",
+      "published_at": "2026-12-10T08:42:26.543705+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0aee8c878c2d1ed8",
+      "title": "Conguagli contributivi INPS di fine anno: adempimenti per le aziende",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/289478/conguagli-contributivi-fine-anno-busta-paga.html",
+      "summary": "Ricalcolo degli imponibili previdenziali, massimali, recupero dei contributi, fringe benefit, Fondo di Tesoreria e compilazione delle denunce UniEmens.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T07:55:35+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "8ba5d9579ef9e7fa",
+      "title": "Conguaglio IRPEF in busta paga: calcolo rimborsi e trattenute sullo stipendio",
+      "url": "https://www.pmi.it/economia/lavoro/348063/conguaglio-fine-anno-busta-paga-regole-scadenze.html",
+      "summary": "Le nuove aliquote IRPEF e il ricalcolo dei bonus fiscali incidono sullo stipendio netto di fine anno: esempi di calcolo e voci del cedolino da verificare.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T07:28:04+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0a720aa1469f3d41",
+      "title": "Ferie non godute entro il 31 dicembre cosa controllare quali sono le sanzioni",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17559-ferie-non-godute-entro-il-31-dicembre-2026-controlli-e-sanzioni.html",
+      "summary": "Entro fine anno i dipendenti devono aver goduto almeno due settimane delle ferie maturate nel 2026. Scadenze, regole su maturazione, contributi e sanzioni per i datori di lavoro",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T04:35:29.029564+01:00",
       "date": "2026-12-10"
     }
   ]
