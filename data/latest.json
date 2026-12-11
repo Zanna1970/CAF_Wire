@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:11:57.100002+01:00",
+  "updated_at": "2026-12-11T07:07:59.888454+01:00",
   "count": 100,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T00:12:04.118800+01:00",
+      "published_at": "2026-12-11T07:08:06.276279+01:00",
       "date": "2026-12-11"
     },
     {
@@ -21,7 +21,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T00:12:04.118612+01:00",
+      "published_at": "2026-12-11T07:08:06.276100+01:00",
       "date": "2026-12-11"
     },
     {
@@ -32,7 +32,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T00:12:04.118382+01:00",
+      "published_at": "2026-12-11T07:08:06.275897+01:00",
       "date": "2026-12-11"
     },
     {
@@ -43,7 +43,40 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T00:12:04.118186+01:00",
+      "published_at": "2026-12-11T07:08:06.275682+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "670c1c3395b4a328",
+      "title": "Messaggio numero 4123 del 10-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4123-del-10-12-2026_16437.html",
+      "summary": "Articolo 1, comma 4, del decreto-legge 16 ottobre 2026, n. 185. Trattamento di integrazione al reddito. Rapporti con i trattamenti di integrazione salariale di cui al decreto legislativo 14 settembre 2015, n. 148. Integrazioni alla circolare n. 111 del 16...",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-11T07:08:04.850150+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "d055245e66506aef",
+      "title": "Osservatorio sugli stranieri: pubblicati i dati 2016-2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-11T07:08:04.739937+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "ec3a09e80053a9f1",
+      "title": "Trattamento di integrazione al reddito: chiarimenti",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.trattamento-di-integrazione-al-reddito-chiarimenti.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-11T07:08:04.739881+01:00",
       "date": "2026-12-11"
     },
     {
@@ -54,7 +87,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T00:12:01.563698+01:00",
+      "published_at": "2026-12-11T07:08:04.739818+01:00",
       "date": "2026-12-11"
     },
     {
@@ -65,7 +98,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T00:12:01.563630+01:00",
+      "published_at": "2026-12-11T07:08:04.739737+01:00",
       "date": "2026-12-11"
     },
     {
@@ -76,7 +109,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T00:12:01.563506+01:00",
+      "published_at": "2026-12-11T07:08:04.739629+01:00",
       "date": "2026-12-11"
     },
     {
@@ -1067,39 +1100,6 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-08T19:50:25.923049+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "20e2d68d191c26cc",
-      "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.923003+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "e59d91168d82f916",
-      "title": "VisitINPS Fellowship: pubblicata la graduatoria degli assegnatari",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.visitinps-fellowship-pubblicata-la-graduatoria-degli-assegnatari.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.922961+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "844f38526328466a",
-      "title": "JOB&Orienta 2026: l’Istituto incontra i giovani",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.job-orienta-2026-l-istituto-incontra-i-giovani.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.922912+01:00",
       "date": "2026-12-08"
     }
   ]
