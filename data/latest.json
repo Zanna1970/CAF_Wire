@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:07:59.888454+01:00",
+  "updated_at": "2026-12-11T10:17:52.622101+01:00",
   "count": 100,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T07:08:06.276279+01:00",
+      "published_at": "2026-12-11T10:17:57.543820+01:00",
       "date": "2026-12-11"
     },
     {
@@ -21,7 +21,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T07:08:06.276100+01:00",
+      "published_at": "2026-12-11T10:17:57.543605+01:00",
       "date": "2026-12-11"
     },
     {
@@ -32,7 +32,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T07:08:06.275897+01:00",
+      "published_at": "2026-12-11T10:17:57.543365+01:00",
       "date": "2026-12-11"
     },
     {
@@ -43,7 +43,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-11T07:08:06.275682+01:00",
+      "published_at": "2026-12-11T10:17:57.543135+01:00",
       "date": "2026-12-11"
     },
     {
@@ -54,7 +54,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.850150+01:00",
+      "published_at": "2026-12-11T10:17:56.253509+01:00",
       "date": "2026-12-11"
     },
     {
@@ -65,7 +65,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.739937+01:00",
+      "published_at": "2026-12-11T10:17:56.194884+01:00",
       "date": "2026-12-11"
     },
     {
@@ -76,7 +76,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.739881+01:00",
+      "published_at": "2026-12-11T10:17:56.194802+01:00",
       "date": "2026-12-11"
     },
     {
@@ -87,7 +87,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.739818+01:00",
+      "published_at": "2026-12-11T10:17:56.194722+01:00",
       "date": "2026-12-11"
     },
     {
@@ -98,7 +98,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.739737+01:00",
+      "published_at": "2026-12-11T10:17:56.194644+01:00",
       "date": "2026-12-11"
     },
     {
@@ -109,7 +109,51 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-11T07:08:04.739629+01:00",
+      "published_at": "2026-12-11T10:17:56.194566+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "b4fabaf2c9a12c53",
+      "title": "“INPS Talk”: green jobs",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-talk-green-jobs.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-11T10:17:56.194453+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "53fb6ad5d2b3cbee",
+      "title": "Affitto cointestato under 36: come si applica la cedolare secca all’1%",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/esperto/505392/cedolare-secca-1-affitto-cointestato-under-36.html",
+      "summary": "In caso di contratto di affitto a canone concordato cointestato a due persone, di cui solo una con età inferiore a 36 anni al momento della stipula, la riduzione della cedolare all’1% compete per intero o va applicata in modo diverso, e in che modo? Se...",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T09:31:08+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "a9257e4cb27e4504",
+      "title": "Scontrino software e lotteria istantanea: allarme frodi e rischi fiscali",
+      "url": "https://www.pmi.it/tecnologia/prodotti-e-servizi-ict/505294/scontrino-software-lotteria-istantanea-frodi.html",
+      "summary": "Scontrino software e premi istantanei della Manovra 2027: due pareri per Comufficio vedono furti di codici e accertamenti a carico dei commercianti onesti",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T09:01:06+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "18287a1331f577b1",
+      "title": "E-mail dei dipendenti, azienda multata per 27mila euro: quando leggere la posta è illegittimo",
+      "url": "https://www.lavoroediritti.com/leggi-e-prassi/email-dipendenti-datore-lavoro-privacy",
+      "summary": "Cosa succede alla casella di posta elettronica aziendale quando un dipendente si dimette, viene licenziato oppure va in pensione? Il datore di lavoro può mantenerla attiva, leggere i messaggi in arrivo o inoltrarli automaticamente a un altro indirizzo...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/email-dipendenti-datore-lavoro-privacy-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T08:07:07+01:00",
       "date": "2026-12-11"
     },
     {
@@ -1056,50 +1100,6 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-08T19:50:25.923233+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "922ef30f424d8ffc",
-      "title": "SIISL, piattaforma che facilita l’incontro domanda-offerta di lavoro",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.siisl-piattaforma-che-facilita-l-incontro-domanda-offerta-di-lavoro.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.923192+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "42e73a50a7297b0f",
-      "title": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.923146+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "50ea3aa1da7945ae",
-      "title": "Lavoratori agricoli: rilevazione retribuzioni medie 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.923089+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "10b9c96ed2b265bb",
-      "title": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-08T19:50:25.923049+01:00",
       "date": "2026-12-08"
     }
   ]
