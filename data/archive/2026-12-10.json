@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-11T10:17:52.622101+01:00",
-  "count": 67,
+  "updated_at": "2026-12-12T00:45:42.001271+01:00",
+  "count": 68,
   "articles": [
     {
       "id": "9140c3b44a0002e5",
@@ -738,6 +738,17 @@
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-10T04:35:29.029564+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "03b96cfc77d8f893",
+      "title": "Interpello: Imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera erogata da United Nations Joint Staff Pension Fund (UNJSPF) – fondo pensione delle...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+244_2026/bac3341e-6b35-1395-e483-b523312e7623",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-10T01:00:00+01:00",
       "date": "2026-12-10"
     }
   ]

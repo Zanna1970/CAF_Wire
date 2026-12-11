@@ -1,8 +1,96 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T10:17:52.622101+01:00",
-  "count": 63,
+  "updated_at": "2026-12-12T00:45:42.001271+01:00",
+  "count": 74,
   "articles": [
+    {
+      "id": "d0d1c03bf4b416b7",
+      "title": "Rivalutazione pensioni 2027: nuove tabelle degli aumenti dal netto",
+      "url": "https://www.pmi.it/economia/lavoro/481281/rivalutazione-pensioni-stime-perequazione.html",
+      "summary": "Adeguamento ISTAT del 3,2%: nuove simulazioni degli aumenti per importo netto già percepito, tabelle degli assegni lordi e rivalutazione delle pensioni minime.",
+      "image": "https://www.pmi.it/app/uploads/2026/11/rivalutazione-pensioni-2027-infografica.png",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T18:16:40+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "72b04a9cf09700d7",
+      "title": "Ecobonus 2027 al 65%: nuova chance per infissi, cappotto e riscaldamento",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/503240/ecobonus-detrazioni-massimali.html",
+      "summary": "L'aumento delle detrazioni torna in discussione alla Camera: simulazioni del risparmio fiscale pagando i lavori entro dicembre oppure a gennaio.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T17:12:59+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "bf00fd6fbb7ad419",
+      "title": "Frontalieri, Licata: «Ristorni in fase di liquidazione. E il contributo sanitario non avrà carattere retroattivo»",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZ29ZeWt4OE5FUzRsTEZDcFFySlIwc0xNUndqUndVSUFmVmtOaElieUpBb09lYUhMc2lEYnpzQjhRcnJjSXJmSkZMUVBURXFXaHgtSUM4em5VWExkbUFBVTJfOXFtRzZrYTBIcWc2MUhPMTBGZ0RnTVR5dzJrR0ZCNUVWWTByUlhnbHl6aXo0WWY1aG1va2VsT0NDcFo3ODFUcGo3M3B5QlMxNEVjeklnbVZGdk81X2k2cVpTNHJXdEtHcXBMUnBFY1Zrc1JHNXhXMTlPWW8zVmhLbkZJWVlRUS1WVjlJUzBNeDR6dHlTWkRtQngzX2taNVM5ZjNiSWo2UklOUW9ia0JwN19XS1RZ0gGCAkFVX3lxTE9xY0lrWXBHaExiSThObHhrQUVOZzNQd0pidmZKMTVsM0hrUUVxTkxCeDdnS3hRVnhxUmg2ZGQ2dTU3SmtxdHRPc2RxVHVnX2tNTlJJb3kwWDBqUjFxb0hFVng4aUhIUGhXbXIwMnR1MHJlT2JGVmgtVjRxQmVyb2JNVDdUVHdhMWlldUdOY1FkR0FTUTBJdmJGYWtUYnlGRVlHUE55ZU9UNkRGYlpNempEQVRIbXc5bm5uOHY3S1ZPejZvaWxOQzg3V2ZyZ0F2QlJzVE9mcGtuc0FqRzVIYTJ3SzhnYWpuQVNUQXNwME9QbnozcndvYTNOUUFGNlFoWEtsUQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNoi",
+      "category": "Frontalieri",
+      "published_at": "2026-12-11T16:40:00+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "c3b994891c00269a",
+      "title": "Migliori mutui dicembre 2026: tassi in calo e offerte a confronto",
+      "url": "https://www.pmi.it/card/migliori-mutui-confronto-offerte",
+      "summary": "In attesa delle decisioni BCE del 17 dicembre, il confronto tra offerte su rata e costo del mutuo per prima e seconda casa, giovani, surroga, mutui green, ristrutturazione e liquidità.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T12:05:24+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "d982c3d50b51f999",
+      "title": "Assegno ordinario di invalidità, occhio alle trattenute in busta paga: ecco chi rischia il doppio taglio",
+      "url": "https://www.lavoroediritti.com/pensioni-oggi/assegno-ordinario-invalidita-trattenute-busta-paga",
+      "summary": "Chi percepisce l’assegno ordinario di invalidità (AOI) e continua a lavorare come dipendente può subire una riduzione della prestazione previdenziale e, in alcuni casi, anche una trattenuta direttamente in busta paga. Ma quando si applicano entrambe le...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/assegno-ordinario-invalidita-inps-trattenute-busta-paga-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T11:20:37+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "9724c541c7a9bd43",
+      "title": "IMU precompilata dal 2027 con calcolo automatico e pagamenti digitali",
+      "url": "https://www.pmi.it/pubblica-amministrazione/servizi-online/490472/imu-precompilata-app-io-f24-pagopa.html",
+      "summary": "Il MEF presenta la piattaforma per l’IMU precompilata: sperimentazione volontaria in 2.000 Comuni, esenzioni e aliquote online, estensione nazionale dal 2028.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T10:56:16+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "c7cf602bcdc2ee58",
+      "title": "Fringe benefit auto aziendali 2027, più tasse sulle auto oltre i 5 anni",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/473701/auto-aziendali-tassazione-sui-fringe-benefit.html",
+      "summary": "Il correttivo Omnibus alza del 50% il valore tassato oltre il quinto anno dall'immatricolazione, da gennaio anche per le auto del 2021: costo per scaglione IRPEF",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T10:38:09+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "98fd9bc78c8efaa1",
+      "title": "Rottamazione con rata scaduta: tutte le opzioni per i decaduti",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/505168/decadenza-rottamazione-cartelle-mancato-pagamento.html",
+      "summary": "Dalla ripresa della riscossione al ricalcolo del debito residuo: le possibilità di recuperare le agevolazioni o ottenere una nuova dilazione nel 2027.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-11T10:33:32+01:00",
+      "date": "2026-12-11"
+    },
     {
       "id": "1a34fc8fe679ef6d",
       "title": "Mensa e scuolabus nella precompilata 2027 i dati arriveranno dai Comuni",
@@ -661,6 +749,39 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-11T07:08:04.740493+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "3d3f21fc2563986c",
+      "title": "Determinazione della percentuale del credito d’imposta fruibile per gli investimenti nella Zona economica speciale per il Mezzogiorno – ZES unica, in favore delle imprese attive nel settore della produzione...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10554324/AGEDC001_423016_2026_3103.pdf+Provvedimento+11+dicembre+2026+Percentuale+ZES+Agricola/c10fb582-2db8-9765-713d-d51f28d07bed",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-11T01:00:00+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2a0c1eb998465e7b",
+      "title": "Interpello: Applicazione della ritenuta alla fonte, da parte del sostituto d'imposta italiano, su una pensione di reversibilità erogata alla vedova di un ex lavoratore dipendente (risposta n. 245)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+245_2026/95f5cc4d-e25e-0090-2d12-716525341842",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-11T01:00:00+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "6418a24662aa5f53",
+      "title": "Consulenza giuridica: Applicazione delle Convenzioni contro le doppie imposizioni stipulate dall'Italia in presenza di flussi reddituali pagati da società italiane in favore di stabili organizzazioni estere...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506776/Risposta+n.+11_2026/d00e4da6-c368-0c29-142a-2f49900c2995",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-11T01:00:00+01:00",
       "date": "2026-12-11"
     },
     {
