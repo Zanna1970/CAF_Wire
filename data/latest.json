@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:07:04.982299+01:00",
+  "updated_at": "2026-12-12T10:45:22.329119+01:00",
   "count": 100,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T07:07:11.702787+01:00",
+      "published_at": "2026-12-12T10:45:28.432066+01:00",
       "date": "2026-12-12"
     },
     {
@@ -21,7 +21,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T07:07:11.702379+01:00",
+      "published_at": "2026-12-12T10:45:28.431632+01:00",
       "date": "2026-12-12"
     },
     {
@@ -32,7 +32,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T07:07:11.702059+01:00",
+      "published_at": "2026-12-12T10:45:28.431325+01:00",
       "date": "2026-12-12"
     },
     {
@@ -43,7 +43,18 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T07:07:11.701898+01:00",
+      "published_at": "2026-12-12T10:45:28.431205+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "6e085af87a7e5866",
+      "title": "Cartelle a rate dal 1 gennaio 2027 fino a 96 rate mensili",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4934-cartelle-a-rate-dal-1-gennaio-2027-fino-a-96-rate-mensili.html",
+      "summary": "Dal 1° gennaio 2027 la rateizzazione a semplice richiesta delle cartelle fino a 120.000 euro sale a 96 rate mensili: le soglie, i casi da documentare e le regole che restano invari",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-12T10:45:28.431066+01:00",
       "date": "2026-12-12"
     },
     {
@@ -54,7 +65,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.839016+01:00",
+      "published_at": "2026-12-12T10:45:26.594149+01:00",
       "date": "2026-12-12"
     },
     {
@@ -65,7 +76,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.838912+01:00",
+      "published_at": "2026-12-12T10:45:26.594059+01:00",
       "date": "2026-12-12"
     },
     {
@@ -76,7 +87,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.838757+01:00",
+      "published_at": "2026-12-12T10:45:26.593907+01:00",
       "date": "2026-12-12"
     },
     {
@@ -87,7 +98,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.629067+01:00",
+      "published_at": "2026-12-12T10:45:26.559075+01:00",
       "date": "2026-12-12"
     },
     {
@@ -98,7 +109,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.628989+01:00",
+      "published_at": "2026-12-12T10:45:26.559004+01:00",
       "date": "2026-12-12"
     },
     {
@@ -109,7 +120,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.628942+01:00",
+      "published_at": "2026-12-12T10:45:26.558963+01:00",
       "date": "2026-12-12"
     },
     {
@@ -120,7 +131,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T07:07:09.628868+01:00",
+      "published_at": "2026-12-12T10:45:26.558877+01:00",
       "date": "2026-12-12"
     },
     {
@@ -1089,17 +1100,6 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-09T22:25:56.136702+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "42e73a50a7297b0f",
-      "title": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136626+01:00",
       "date": "2026-12-09"
     }
   ]
