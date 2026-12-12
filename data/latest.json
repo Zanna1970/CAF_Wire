@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:45:42.001271+01:00",
+  "updated_at": "2026-12-12T07:07:04.982299+01:00",
   "count": 100,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.019864+01:00",
+      "published_at": "2026-12-12T07:07:11.702787+01:00",
       "date": "2026-12-12"
     },
     {
@@ -21,7 +21,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.019289+01:00",
+      "published_at": "2026-12-12T07:07:11.702379+01:00",
       "date": "2026-12-12"
     },
     {
@@ -32,7 +32,40 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.018908+01:00",
+      "published_at": "2026-12-12T07:07:11.702059+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "4d3c443c5a0e3207",
+      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
+      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-12T07:07:11.701898+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "326a2e474deff5ba",
+      "title": "Circolare numero 123 del 11-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-123-del-11-12-2026_16440.html",
+      "summary": "Convenzione tra l’INPS e l’Associazione Italpmi Federazione Delle Piccole E Medie Imprese (ITALPMI) per la riscossione dei contributi per assistenza contrattuale stabiliti dai contratti di lavoro, ai sensi dell’articolo unico della legge 4 giugno 1973, n....",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839016+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "8517ca06d935fa40",
+      "title": "Circolare numero 122 del 11-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-122-del-11-12-2026_16439.html",
+      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale F.I.A.L.S. Federazione Italiana Autonomie Locali Sanità, per la riscossione dei contributi associativi sull'indennità ordinaria di disoccupazione e di trattamento speciale di disoccupazione di cui sono...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.838912+01:00",
       "date": "2026-12-12"
     },
     {
@@ -43,29 +76,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.451892+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "dd8d72c478a28847",
-      "title": "Osservatorio sugli enti che occupano dipendenti pubblici: i dati 2025",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-enti-che-occupano-dipendenti-pubblici-i-dati-2025.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402263+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "63421759084e19b1",
-      "title": "Osservatorio sui lavoratori pubblici: i dati del 2025",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sui-lavoratori-pubblici-i-dati-del-2025.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402214+01:00",
+      "published_at": "2026-12-12T07:07:09.838757+01:00",
       "date": "2026-12-12"
     },
     {
@@ -76,7 +87,29 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402162+01:00",
+      "published_at": "2026-12-12T07:07:09.629067+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dd8d72c478a28847",
+      "title": "Osservatorio sugli enti che occupano dipendenti pubblici: i dati 2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-enti-che-occupano-dipendenti-pubblici-i-dati-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.628989+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "63421759084e19b1",
+      "title": "Osservatorio sui lavoratori pubblici: i dati del 2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sui-lavoratori-pubblici-i-dati-del-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.628942+01:00",
       "date": "2026-12-12"
     },
     {
@@ -87,7 +120,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402068+01:00",
+      "published_at": "2026-12-12T07:07:09.628868+01:00",
       "date": "2026-12-12"
     },
     {
@@ -1067,39 +1100,6 @@
       "source": "INPS · News",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-09T22:25:56.136626+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "50ea3aa1da7945ae",
-      "title": "Lavoratori agricoli: rilevazione retribuzioni medie 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136558+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "10b9c96ed2b265bb",
-      "title": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136487+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "20e2d68d191c26cc",
-      "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136408+01:00",
       "date": "2026-12-09"
     }
   ]

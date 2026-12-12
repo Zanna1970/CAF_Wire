@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T00:45:42.001271+01:00",
-  "count": 55,
+  "updated_at": "2026-12-12T07:07:04.982299+01:00",
+  "count": 58,
   "articles": [
     {
       "id": "1e1fcab6206362a5",
@@ -11,7 +11,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.020785+01:00",
+      "published_at": "2026-12-12T07:07:11.703575+01:00",
       "date": "2026-12-12"
     },
     {
@@ -22,7 +22,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.020643+01:00",
+      "published_at": "2026-12-12T07:07:11.703456+01:00",
       "date": "2026-12-12"
     },
     {
@@ -33,7 +33,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.020486+01:00",
+      "published_at": "2026-12-12T07:07:11.703328+01:00",
       "date": "2026-12-12"
     },
     {
@@ -44,7 +44,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.020374+01:00",
+      "published_at": "2026-12-12T07:07:11.703229+01:00",
       "date": "2026-12-12"
     },
     {
@@ -55,7 +55,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.019864+01:00",
+      "published_at": "2026-12-12T07:07:11.702787+01:00",
       "date": "2026-12-12"
     },
     {
@@ -66,7 +66,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.019289+01:00",
+      "published_at": "2026-12-12T07:07:11.702379+01:00",
       "date": "2026-12-12"
     },
     {
@@ -77,7 +77,18 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T00:45:48.018908+01:00",
+      "published_at": "2026-12-12T07:07:11.702059+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "4d3c443c5a0e3207",
+      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
+      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-12T07:07:11.701898+01:00",
       "date": "2026-12-12"
     },
     {
@@ -88,7 +99,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:47.712762+01:00",
+      "published_at": "2026-12-12T07:07:11.322956+01:00",
       "date": "2026-12-12"
     },
     {
@@ -99,7 +110,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:47.712565+01:00",
+      "published_at": "2026-12-12T07:07:11.322799+01:00",
       "date": "2026-12-12"
     },
     {
@@ -110,7 +121,7 @@
       "image": "",
       "source": "Ministero del Lavoro",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:47.712001+01:00",
+      "published_at": "2026-12-12T07:07:11.322310+01:00",
       "date": "2026-12-12"
     },
     {
@@ -121,7 +132,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493593+01:00",
+      "published_at": "2026-12-12T07:07:10.044873+01:00",
       "date": "2026-12-12"
     },
     {
@@ -132,7 +143,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493501+01:00",
+      "published_at": "2026-12-12T07:07:10.044795+01:00",
       "date": "2026-12-12"
     },
     {
@@ -143,7 +154,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493411+01:00",
+      "published_at": "2026-12-12T07:07:10.044714+01:00",
       "date": "2026-12-12"
     },
     {
@@ -154,7 +165,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493311+01:00",
+      "published_at": "2026-12-12T07:07:10.044630+01:00",
       "date": "2026-12-12"
     },
     {
@@ -165,7 +176,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493225+01:00",
+      "published_at": "2026-12-12T07:07:10.044555+01:00",
       "date": "2026-12-12"
     },
     {
@@ -176,7 +187,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493113+01:00",
+      "published_at": "2026-12-12T07:07:10.044466+01:00",
       "date": "2026-12-12"
     },
     {
@@ -187,7 +198,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.493011+01:00",
+      "published_at": "2026-12-12T07:07:10.044381+01:00",
       "date": "2026-12-12"
     },
     {
@@ -198,7 +209,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492914+01:00",
+      "published_at": "2026-12-12T07:07:10.044292+01:00",
       "date": "2026-12-12"
     },
     {
@@ -209,7 +220,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492814+01:00",
+      "published_at": "2026-12-12T07:07:10.044203+01:00",
       "date": "2026-12-12"
     },
     {
@@ -220,7 +231,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492704+01:00",
+      "published_at": "2026-12-12T07:07:10.044099+01:00",
       "date": "2026-12-12"
     },
     {
@@ -231,7 +242,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492592+01:00",
+      "published_at": "2026-12-12T07:07:10.044006+01:00",
       "date": "2026-12-12"
     },
     {
@@ -242,7 +253,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492464+01:00",
+      "published_at": "2026-12-12T07:07:10.043912+01:00",
       "date": "2026-12-12"
     },
     {
@@ -253,7 +264,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492354+01:00",
+      "published_at": "2026-12-12T07:07:10.043821+01:00",
       "date": "2026-12-12"
     },
     {
@@ -264,7 +275,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492232+01:00",
+      "published_at": "2026-12-12T07:07:10.043713+01:00",
       "date": "2026-12-12"
     },
     {
@@ -275,7 +286,337 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.492090+01:00",
+      "published_at": "2026-12-12T07:07:10.043592+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "7f84a2aa3d9e010d",
+      "title": "Circolare numero 109 del 02-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
+      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.840145+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "d4abed3dca3f88a9",
+      "title": "Circolare numero 110 del 05-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-110-del-05-11-2026_16408.html",
+      "summary": "Convenzione tra l'INPS e la Confederazione Italiana Professioni Imprese (C.I.P.I.) per la riscossione dei contributi associativi dovuti dagli iscritti ai sensi della legge 4 giugno 1973, n. 311. Istruzioni operative e contabili. Variazioni al piano dei conti",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.840061+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "865bd600d9700719",
+      "title": "Circolare numero 111 del 16-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-111-del-16-11-2026_16417.html",
+      "summary": "Articolo 1 del decreto-legge 16 ottobre 2026, n. 185, recante “Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio”. Integrazione al reddito per i lavoratori dipendenti delle imprese...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839975+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "cead851d886f6cc9",
+      "title": "Circolare numero 112 del 17-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-112-del-17-11-2026_16418.html",
+      "summary": "Domande di costituzione della rendita vitalizia di cui all’articolo 13 della legge n. 1338/1962 inoltrate dal personale a contratto degli uffici all’estero del Ministero degli Affari esteri e della cooperazione internazionale, ai sensi dell’articolo 24,...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839883+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "303ff44d89dbfbf4",
+      "title": "Circolare numero 113 del 18-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-113-del-18-11-2026_16420.html",
+      "summary": "Convenzione fra l’INPS e l’Organizzazione Sindacale Federazione Italiana Aziende Agricole E Produzione Agroalimentare (FIAAPA) per la riscossione dei contributi sindacali sulle prestazioni pensionistiche ai sensi della legge 11 agosto 1972, n. 485....",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839792+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "e534f084703112d6",
+      "title": "Circolare numero 114 del 20-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-114-del-20-11-2026_16423.html",
+      "summary": "Convenzione fra l’INPS e l’Organizzazione Sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP) per la riscossione dei contributi sindacali sulle prestazioni pensionistiche ai sensi della legge 11 agosto 1972, n. 485. Istruzioni operative...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839704+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "257f50ab9a576435",
+      "title": "Circolare numero 115 del 24-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-115-del-24-11-2026_16424.html",
+      "summary": "Convenzione tra l’INPS e l’Associazione Lega Impresa (LEGA IMPRESA) per la riscossione dei contributi per assistenza contrattuale stabiliti dai contratti di lavoro, ai sensi dell’articolo unico della legge 4 giugno 1973, n. 311. Istruzioni operative e...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839616+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "3cbe9487759d4430",
+      "title": "Circolare numero 116 del 24-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-116-del-24-11-2026_16426.html",
+      "summary": "Convenzione fra l'INPS e l'Organizzazione sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP) per la riscossione dei contributi associativi dovuti dai propri iscritti sulle prestazioni temporanee ai sensi della legge 23 luglio 1991, n....",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839519+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "16bdd36cb827199a",
+      "title": "Circolare numero 117 del 26-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-117-del-26-11-2026_16427.html",
+      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP), per la riscossione dei contributi associativi sull'indennità ordinaria di disoccupazione e di trattamento speciale di disoccupazione di cui...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839429+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ecb1cca58c275179",
+      "title": "Circolare numero 118 del 27-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-118-del-27-11-2026_16431.html",
+      "summary": "Articolo 22 del decreto-legge 27 febbraio 2026, n. 25, recante “Interventi urgenti per fronteggiare l’emergenza provocata dagli eccezionali eventi meteorologici che, a partire dal giorno 18 gennaio 2026, hanno colpito il territorio della regione Calabria,...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839334+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "4e33c9a42eb27d73",
+      "title": "Circolare numero 119 del 02-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-119-del-02-12-2026_16433.html",
+      "summary": "Rilevazione delle retribuzioni contrattuali degli operai a tempo determinato (O.T.D.) e degli operai a tempo indeterminato (O.T.I.) del settore agricolo, in vigore alla data del 30 ottobre 2026, per la determinazione delle retribuzioni medie salariali",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839223+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "910106ff7a0df1cf",
+      "title": "Circolare numero 120 del 09-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-120-del-09-12-2026_16434.html",
+      "summary": "Presentazione telematica delle domande di accredito della contribuzione figurativa per il riconoscimento dei periodi corrispondenti al congedo di maternità/paternità verificatisi al di fuori del rapporto di lavoro di cui all’articolo 25, comma 2, del...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839112+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "326a2e474deff5ba",
+      "title": "Circolare numero 123 del 11-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-123-del-11-12-2026_16440.html",
+      "summary": "Convenzione tra l’INPS e l’Associazione Italpmi Federazione Delle Piccole E Medie Imprese (ITALPMI) per la riscossione dei contributi per assistenza contrattuale stabiliti dai contratti di lavoro, ai sensi dell’articolo unico della legge 4 giugno 1973, n....",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.839016+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "8517ca06d935fa40",
+      "title": "Circolare numero 122 del 11-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-122-del-11-12-2026_16439.html",
+      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale F.I.A.L.S. Federazione Italiana Autonomie Locali Sanità, per la riscossione dei contributi associativi sull'indennità ordinaria di disoccupazione e di trattamento speciale di disoccupazione di cui sono...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.838912+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "331f73dd53cbe555",
+      "title": "Circolare numero 121 del 11-12-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-121-del-11-12-2026_16438.html",
+      "summary": "Domanda di autorizzazione al versamento dei contributi volontari per i periodi di congedo di cui all’articolo 1, comma 1, della legge 18 luglio 2025, n. 106. Modalità applicative e istruzioni contabili",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.838757+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "20e2d68d191c26cc",
+      "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629468+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "86332215f2e60502",
+      "title": "SEND, recupero delle somme non dovute: nuove modalità di comunicazione",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.send-recupero-delle-somme-non-dovute-nuove-modalit-di-comunicazione.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629434+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "844f38526328466a",
+      "title": "JOB&Orienta 2026: l’Istituto incontra i giovani",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.job-orienta-2026-l-istituto-incontra-i-giovani.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629397+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "0b27d264d2737ce0",
+      "title": "Mutui ipotecari: la graduatoria di novembre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.mutui-ipotecari-la-graduatoria-di-novembre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629350+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "6526854f45434ba7",
+      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629316+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "ec3a09e80053a9f1",
+      "title": "Trattamento di integrazione al reddito: chiarimenti",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.trattamento-di-integrazione-al-reddito-chiarimenti.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629281+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "f706280f5f53f2b2",
+      "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629246+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "d055245e66506aef",
+      "title": "Osservatorio sugli stranieri: pubblicati i dati 2016-2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629200+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "a10c368685617a4a",
+      "title": "Assegno ordinario di invalidità: chiarimenti",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-chiarimenti.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629142+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "5a3187c573ce4e5c",
+      "title": "Accredito dei contributi figurativi per maternità: nuovo servizio",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.accredito-dei-contributi-figurativi-per-maternit-nuovo-servizio.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629106+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "135f3b22461c484d",
+      "title": "Gli impegni istituzionali dal 14 al 19 dicembre",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-14-al-19-dicembre.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629067+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "b4fabaf2c9a12c53",
+      "title": "“INPS Talk”: green jobs",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-talk-green-jobs.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.629027+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "dd8d72c478a28847",
+      "title": "Osservatorio sugli enti che occupano dipendenti pubblici: i dati 2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-enti-che-occupano-dipendenti-pubblici-i-dati-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.628989+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "63421759084e19b1",
+      "title": "Osservatorio sui lavoratori pubblici: i dati del 2025",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sui-lavoratori-pubblici-i-dati-del-2025.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.628942+01:00",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "d1d291b1a2dfb501",
+      "title": "La cultura come pilastro del welfare: l’impegno dell’Istituto",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.la-cultura-come-pilastro-del-welfare-l-impegno-dell-istituto.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-12T07:07:09.628868+01:00",
       "date": "2026-12-12"
     },
     {
@@ -298,314 +639,6 @@
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-12T00:45:46.453392+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "7f84a2aa3d9e010d",
-      "title": "Circolare numero 109 del 02-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
-      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.453299+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "d4abed3dca3f88a9",
-      "title": "Circolare numero 110 del 05-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-110-del-05-11-2026_16408.html",
-      "summary": "Convenzione tra l'INPS e la Confederazione Italiana Professioni Imprese (C.I.P.I.) per la riscossione dei contributi associativi dovuti dagli iscritti ai sensi della legge 4 giugno 1973, n. 311. Istruzioni operative e contabili. Variazioni al piano dei conti",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.453204+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "865bd600d9700719",
-      "title": "Circolare numero 111 del 16-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-111-del-16-11-2026_16417.html",
-      "summary": "Articolo 1 del decreto-legge 16 ottobre 2026, n. 185, recante “Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio”. Integrazione al reddito per i lavoratori dipendenti delle imprese...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.453106+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "cead851d886f6cc9",
-      "title": "Circolare numero 112 del 17-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-112-del-17-11-2026_16418.html",
-      "summary": "Domande di costituzione della rendita vitalizia di cui all’articolo 13 della legge n. 1338/1962 inoltrate dal personale a contratto degli uffici all’estero del Ministero degli Affari esteri e della cooperazione internazionale, ai sensi dell’articolo 24,...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.453000+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "303ff44d89dbfbf4",
-      "title": "Circolare numero 113 del 18-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-113-del-18-11-2026_16420.html",
-      "summary": "Convenzione fra l’INPS e l’Organizzazione Sindacale Federazione Italiana Aziende Agricole E Produzione Agroalimentare (FIAAPA) per la riscossione dei contributi sindacali sulle prestazioni pensionistiche ai sensi della legge 11 agosto 1972, n. 485....",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452891+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "e534f084703112d6",
-      "title": "Circolare numero 114 del 20-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-114-del-20-11-2026_16423.html",
-      "summary": "Convenzione fra l’INPS e l’Organizzazione Sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP) per la riscossione dei contributi sindacali sulle prestazioni pensionistiche ai sensi della legge 11 agosto 1972, n. 485. Istruzioni operative...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452784+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "257f50ab9a576435",
-      "title": "Circolare numero 115 del 24-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-115-del-24-11-2026_16424.html",
-      "summary": "Convenzione tra l’INPS e l’Associazione Lega Impresa (LEGA IMPRESA) per la riscossione dei contributi per assistenza contrattuale stabiliti dai contratti di lavoro, ai sensi dell’articolo unico della legge 4 giugno 1973, n. 311. Istruzioni operative e...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452685+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "3cbe9487759d4430",
-      "title": "Circolare numero 116 del 24-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-116-del-24-11-2026_16426.html",
-      "summary": "Convenzione fra l'INPS e l'Organizzazione sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP) per la riscossione dei contributi associativi dovuti dai propri iscritti sulle prestazioni temporanee ai sensi della legge 23 luglio 1991, n....",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452561+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "16bdd36cb827199a",
-      "title": "Circolare numero 117 del 26-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-117-del-26-11-2026_16427.html",
-      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale Confederazione Nazionale Lavoratori E Pensionati (CONFENALP), per la riscossione dei contributi associativi sull'indennità ordinaria di disoccupazione e di trattamento speciale di disoccupazione di cui...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452455+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "ecb1cca58c275179",
-      "title": "Circolare numero 118 del 27-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-118-del-27-11-2026_16431.html",
-      "summary": "Articolo 22 del decreto-legge 27 febbraio 2026, n. 25, recante “Interventi urgenti per fronteggiare l’emergenza provocata dagli eccezionali eventi meteorologici che, a partire dal giorno 18 gennaio 2026, hanno colpito il territorio della regione Calabria,...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452336+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "4e33c9a42eb27d73",
-      "title": "Circolare numero 119 del 02-12-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-119-del-02-12-2026_16433.html",
-      "summary": "Rilevazione delle retribuzioni contrattuali degli operai a tempo determinato (O.T.D.) e degli operai a tempo indeterminato (O.T.I.) del settore agricolo, in vigore alla data del 30 ottobre 2026, per la determinazione delle retribuzioni medie salariali",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452201+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "910106ff7a0df1cf",
-      "title": "Circolare numero 120 del 09-12-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-120-del-09-12-2026_16434.html",
-      "summary": "Presentazione telematica delle domande di accredito della contribuzione figurativa per il riconoscimento dei periodi corrispondenti al congedo di maternità/paternità verificatisi al di fuori del rapporto di lavoro di cui all’articolo 25, comma 2, del...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.452077+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "331f73dd53cbe555",
-      "title": "Circolare numero 121 del 11-12-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.circolare-numero-121-del-11-12-2026_16438.html",
-      "summary": "Domanda di autorizzazione al versamento dei contributi volontari per i periodi di congedo di cui all’articolo 1, comma 1, della legge 18 luglio 2025, n. 106. Modalità applicative e istruzioni contabili",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.451892+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "20e2d68d191c26cc",
-      "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402771+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "86332215f2e60502",
-      "title": "SEND, recupero delle somme non dovute: nuove modalità di comunicazione",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.send-recupero-delle-somme-non-dovute-nuove-modalit-di-comunicazione.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402731+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "844f38526328466a",
-      "title": "JOB&Orienta 2026: l’Istituto incontra i giovani",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.job-orienta-2026-l-istituto-incontra-i-giovani.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402687+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "0b27d264d2737ce0",
-      "title": "Mutui ipotecari: la graduatoria di novembre 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.mutui-ipotecari-la-graduatoria-di-novembre-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402630+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "6526854f45434ba7",
-      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402559+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "ec3a09e80053a9f1",
-      "title": "Trattamento di integrazione al reddito: chiarimenti",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.trattamento-di-integrazione-al-reddito-chiarimenti.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402520+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "f706280f5f53f2b2",
-      "title": "Riforma della disabilità: prime istruzioni operative per il 2027",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.riforma-della-disabilit-prime-istruzioni-operative-per-il-2027.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402480+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "d055245e66506aef",
-      "title": "Osservatorio sugli stranieri: pubblicati i dati 2016-2025",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-stranieri-pubblicati-i-dati-2016-2025.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402438+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "a10c368685617a4a",
-      "title": "Assegno ordinario di invalidità: chiarimenti",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-ordinario-di-invalidit-chiarimenti.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402395+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "5a3187c573ce4e5c",
-      "title": "Accredito dei contributi figurativi per maternità: nuovo servizio",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.accredito-dei-contributi-figurativi-per-maternit-nuovo-servizio.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402353+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "b4fabaf2c9a12c53",
-      "title": "“INPS Talk”: green jobs",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.inps-talk-green-jobs.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402307+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "dd8d72c478a28847",
-      "title": "Osservatorio sugli enti che occupano dipendenti pubblici: i dati 2025",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sugli-enti-che-occupano-dipendenti-pubblici-i-dati-2025.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402263+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "63421759084e19b1",
-      "title": "Osservatorio sui lavoratori pubblici: i dati del 2025",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.osservatorio-sui-lavoratori-pubblici-i-dati-del-2025.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402214+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "135f3b22461c484d",
-      "title": "Gli impegni istituzionali dal 14 al 19 dicembre",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-14-al-19-dicembre.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402162+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "d1d291b1a2dfb501",
-      "title": "La cultura come pilastro del welfare: l’impegno dell’Istituto",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.la-cultura-come-pilastro-del-welfare-l-impegno-dell-istituto.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.402068+01:00",
       "date": "2026-12-12"
     }
   ]
