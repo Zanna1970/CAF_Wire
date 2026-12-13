@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:30:34.325111+01:00",
+  "updated_at": "2026-12-13T05:52:38.560194+01:00",
   "count": 100,
   "articles": [
     {
@@ -531,6 +531,237 @@
       "date": "2026-12-10"
     },
     {
+      "id": "ef8fe2e8a21c0507",
+      "title": "Rimborsi per il 7302026 a chi lAgenzia delle Entrate chiede i documenti",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4904-rimborsi-per-il-7302026-a-chi-lagenzia-delle-entrate-chiede-i-documenti.html",
+      "summary": "Rimborsi IRPEF e controlli preventivi: quali contribuenti possono ricevere una richiesta di documentazione e quali sono i termini per l'erogazione delle somme spettanti",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:42:28.698793+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "1a34fc8fe679ef6d",
+      "title": "Mensa e scuolabus nella precompilata 2027 i dati arriveranno dai Comuni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4906-mensa-e-scuolabus-nella-precompilata-2027-i-dati-arriveranno-dai-comuni.html",
+      "summary": "Un decreto MEF chiede agli enti locali di comunicare all'Agenzia le spese per mensa, trasporto, pre e post scuola: invio facoltativo per il 2026, obbligatorio dal 2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:42:28.698341+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "271da641963c921c",
+      "title": "Interessi in cartella dopo lavviso bonario basta indicare le norme",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4907-interessi-in-cartella-dopo-lavviso-bonario-basta-indicare-le-norme.html",
+      "summary": "Per la Cassazione, se la cartella segue una comunicazione di irregolarità già nota al contribuente, non serve spiegare tassi e calcoli degli interessi: bastano atto presupposto",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:42:28.698224+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "d761dae170468062",
+      "title": "Fisco 2027 F24 e ISA direttamente nei gestionali cosa cambia per i professionisti",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4909-fisco-2027-f24-e-isa-nei-gestionali-cosa-cambia-per-i-professionisti.html",
+      "summary": "L’Agenzia delle Entrate prepara nuovi servizi per accedere ai dati fiscali senza passare ogni volta dal portale. Novità in arrivo anche per il modello 730/2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:42:28.697949+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "c8436d7095624eb5",
+      "title": "Eredit incassare laffitto vale come accettazione tacita",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
+      "summary": "Eredità, attenzione a incassare l’affitto del defunto: cosa si rischia. Incassare una sola mensilità per la Cassazione è accettazione tacita",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-10T08:42:28.697732+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "bdfe940573d5a4ac",
+      "title": "Calderone: \"Il salario giusto passa dalla buona contrattazione e dal welfare\"",
+      "url": "https://www.lavoro.gov.it/notizie/pagine/calderone-il-salario-giusto-passa-dalla-buona-contrattazione-e-dal-welfare",
+      "summary": "",
+      "image": "",
+      "source": "Ministero del Lavoro",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:28.327057+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "30ca02eed48edb00",
+      "title": "Emanata la Circolare n. 11 del 26 ottobre 2026",
+      "url": "https://www.lavoro.gov.it/notizie/pagine/emanata-la-circolare-n-11-del-26-ottobre-2026",
+      "summary": "",
+      "image": "",
+      "source": "Ministero del Lavoro",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:28.326930+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "7b2ed2065bd63e3d",
+      "title": "ENPAPI: proroga al 5 febbraio 2027 dell’incarico del Commissario ad acta",
+      "url": "https://www.lavoro.gov.it/notizie/pagine/enpapi-proroga-al-5-febbraio-2027-dell-incarico-del-commissario-ad-acta",
+      "summary": "",
+      "image": "",
+      "source": "Ministero del Lavoro",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:28.326507+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "c515aa31d34f94ae",
+      "title": "Messaggio numero 3694 del 12-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3694-del-12-11-2026_16414.html",
+      "summary": "Chiarimenti in materia di accesso all’APE sociale di cui all’articolo 1, commi da 179 a 186, della legge 11 dicembre 2016, n. 232",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140844+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "51506ac66652d23c",
+      "title": "Messaggio numero 3691 del 12-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3691-del-12-11-2026_16412.html",
+      "summary": "Contributi per i lavoratori domestici. Chiarimenti sulle modalità di pagamento",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140775+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "1af8baa8681d2f0d",
+      "title": "Messaggio numero 3697 del 12-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16413.html",
+      "summary": "Avvio Campagna RED ordinaria 2026 per l’anno reddito 2025 e Dichiarazioni di responsabilità (DICH. RESP.) ordinarie 2026",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140714+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "48e5ebc62da17772",
+      "title": "Messaggio numero 3706 del 13-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3706-del-13-11-2026_16415.html",
+      "summary": "Periodi di congedo di maternità e paternità alternativo, come modificati dal decreto legislativo 30 giugno 2022, n. 105. Ulteriori istruzioni per la compilazione del flusso Uniemens",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140648+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "e453d1d7c73f548f",
+      "title": "Messaggio numero 3709 del 13-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3709-del-13-11-2026_16416.html",
+      "summary": "Incarichi dirigenziali di livello non generale – Interpello per posti funzione centrali e territoriali.",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140579+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "498d6d5a6a39d65b",
+      "title": "Messaggio numero 3770 del 18-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3770-del-18-11-2026_16421.html",
+      "summary": "Conferma della riduzione, per l’anno 2027, della contribuzione ordinaria di finanziamento del Fondo di solidarietà bilaterale della Provincia autonoma di Bolzano–Alto Adige Sudtirol ai sensi del decreto interministeriale 22 agosto 2023. Deliberazione del...",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140515+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "b5878e2025dd6e29",
+      "title": "Messaggio numero 3768 del 18-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3768-del-18-11-2026_16419.html",
+      "summary": "Accordo tra la Repubblica italiana e la Repubblica di Turchia sulla previdenza sociale. Istruzioni sulle modalità di esposizione nel flusso Uniemens dei lavoratori dipendenti distaccati",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140426+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "6134b7af3277b1d1",
+      "title": "Messaggio numero 3801 del 19-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
+      "summary": "Estensione delle notifiche digitali tramite piattaforma SEND agli indebiti derivanti da prestazioni previdenziali, Assegno Sociale e Invalidità Civile.",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140356+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0b9f8df9e24f3fc7",
+      "title": "Messaggio numero 3859 del 24-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3859-del-24-11-2026_16425.html",
+      "summary": "Cumulo dei periodi assicurativi maturati presso le Organizzazioni internazionali di cui all’articolo 18 della legge 29 luglio 2015, n. 115. Aggiornamento della procedura di presentazione delle domande di pensione telematiche",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140285+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "5e17af3ad9a8c749",
+      "title": "Messaggio numero 3900 del 26-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3900-del-26-11-2026_16428.html",
+      "summary": "Ricongiunzione tra la Gestione separata di cui all’articolo 2, comma 26, della legge 8 agosto 1995, n. 335, e gli Enti privati di previdenza obbligatoria di cui ai decreti legislativi 30 giugno 1994, n. 509, e 10 febbraio 1996, n. 103. Domande presentate...",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140212+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "0d97df0f00d94385",
+      "title": "Messaggio numero 3922 del 27-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3922-del-27-11-2026_16429.html",
+      "summary": "Articolo 6, comma 1, del decreto-legge 30 dicembre 1997, n. 457, convertito, con modificazioni, dalla legge 27 febbraio 1998, n. 30. Modifica dell’articolo 119 del regio decreto 30 marzo 1942, n. 327 (Codice della navigazione). Ampliamento dell’ambito...",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140135+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2da5d2f0594d9bf6",
+      "title": "Messaggio numero 3927 del 27-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3927-del-27-11-2026_16432.html",
+      "summary": "Decreto-legge 16 ottobre 2026, n. 185, recante “Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio”. Articoli 1 e 2. Chiarimenti in merito alle modalità di iscrizione alla piattaforma SIISL,...",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.140056+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "9e0d11e97619b7b7",
+      "title": "Messaggio numero 3923 del 27-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html",
+      "summary": "Mensilità della pensione di dicembre e prestazioni accessorie per l’anno 2026. Pagamento della somma aggiuntiva (c.d. quattordicesima) a chi ha maturato il diritto nella seconda parte dell’anno e pagamento dell’importo aggiuntivo di 154,94 euro per l’anno 2026",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:27.139974+01:00",
+      "date": "2026-12-10"
+    },
+    {
       "id": "a8f85475670ade62",
       "title": "Messaggio numero 4115 del 09-12-2026",
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4115-del-09-12-2026_16436.html",
@@ -542,325 +773,6 @@
       "date": "2026-12-10"
     },
     {
-      "id": "0aee8c878c2d1ed8",
-      "title": "Conguagli contributivi INPS di fine anno: adempimenti per le aziende",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/289478/conguagli-contributivi-fine-anno-busta-paga.html",
-      "summary": "Ricalcolo degli imponibili previdenziali, massimali, recupero dei contributi, fringe benefit, Fondo di Tesoreria e compilazione delle denunce UniEmens.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T07:55:35+01:00",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "8ba5d9579ef9e7fa",
-      "title": "Conguaglio IRPEF in busta paga: calcolo rimborsi e trattenute sullo stipendio",
-      "url": "https://www.pmi.it/economia/lavoro/348063/conguaglio-fine-anno-busta-paga-regole-scadenze.html",
-      "summary": "Le nuove aliquote IRPEF e il ricalcolo dei bonus fiscali incidono sullo stipendio netto di fine anno: esempi di calcolo e voci del cedolino da verificare.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T07:28:04+01:00",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "03b96cfc77d8f893",
-      "title": "Interpello: Imposta sostitutiva dell'IRPEF, prevista per le persone fisiche titolari di redditi da pensione di fonte estera erogata da United Nations Joint Staff Pension Fund (UNJSPF) – fondo pensione delle...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+244_2026/bac3341e-6b35-1395-e483-b523312e7623",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-10T01:00:00+01:00",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "0a720aa1469f3d41",
-      "title": "Ferie non godute entro il 31 dicembre cosa controllare quali sono le sanzioni",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17559-ferie-non-godute-entro-il-31-dicembre-2026-controlli-e-sanzioni.html",
-      "summary": "Entro fine anno i dipendenti devono aver goduto almeno due settimane delle ferie maturate nel 2026. Scadenze, regole su maturazione, contributi e sanzioni per i datori di lavoro",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.960513+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "ef8fe2e8a21c0507",
-      "title": "Rimborsi per il 7302026 a chi lAgenzia delle Entrate chiede i documenti",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4904-rimborsi-per-il-7302026-a-chi-lagenzia-delle-entrate-chiede-i-documenti.html",
-      "summary": "Rimborsi IRPEF e controlli preventivi: quali contribuenti possono ricevere una richiesta di documentazione e quali sono i termini per l'erogazione delle somme spettanti",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.959212+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "1a34fc8fe679ef6d",
-      "title": "Mensa e scuolabus nella precompilata 2027 i dati arriveranno dai Comuni",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4906-mensa-e-scuolabus-nella-precompilata-2027-i-dati-arriveranno-dai-comuni.html",
-      "summary": "Un decreto MEF chiede agli enti locali di comunicare all'Agenzia le spese per mensa, trasporto, pre e post scuola: invio facoltativo per il 2026, obbligatorio dal 2027",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.958307+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "271da641963c921c",
-      "title": "Interessi in cartella dopo lavviso bonario basta indicare le norme",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4907-interessi-in-cartella-dopo-lavviso-bonario-basta-indicare-le-norme.html",
-      "summary": "Per la Cassazione, se la cartella segue una comunicazione di irregolarità già nota al contribuente, non serve spiegare tassi e calcoli degli interessi: bastano atto presupposto",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.958077+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "d761dae170468062",
-      "title": "Fisco 2027 F24 e ISA direttamente nei gestionali cosa cambia per i professionisti",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4909-fisco-2027-f24-e-isa-nei-gestionali-cosa-cambia-per-i-professionisti.html",
-      "summary": "L’Agenzia delle Entrate prepara nuovi servizi per accedere ai dati fiscali senza passare ogni volta dal portale. Novità in arrivo anche per il modello 730/2027",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.957543+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "c8436d7095624eb5",
-      "title": "Eredit incassare laffitto vale come accettazione tacita",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4911-eredita-incassare-laffitto-vale-come-accettazione-tacita.html",
-      "summary": "Eredità, attenzione a incassare l’affitto del defunto: cosa si rischia. Incassare una sola mensilità per la Cassazione è accettazione tacita",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-09T22:25:56.957126+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "3e257cce11f53b9f",
-      "title": "Al via la nuova edizione della \"Carta Dedicata a Te\"",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/al-la-nuova-edizione-della-carta-dedicata-te",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.663262+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "d98177dadd7a9944",
-      "title": "Assegno di inclusione: parte il nuovo ciclo di webinar formativi per gli operatori",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/assegno-di-inclusione-parte-il-nuovo-ciclo-di-webinar-formativi-per-gli-operatori",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.662710+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "3c5a617c2e5f625d",
-      "title": "Bonus assunzioni e SIISL, firmato il decreto attuativo",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/bonus-assunzioni-e-siisl-firmato-il-decreto-attuativo",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.662500+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "bdfe940573d5a4ac",
-      "title": "Calderone: \"Il salario giusto passa dalla buona contrattazione e dal welfare\"",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/calderone-il-salario-giusto-passa-dalla-buona-contrattazione-e-dal-welfare",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.661444+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "30ca02eed48edb00",
-      "title": "Emanata la Circolare n. 11 del 26 ottobre 2026",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/emanata-la-circolare-n-11-del-26-ottobre-2026",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.661148+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "7b2ed2065bd63e3d",
-      "title": "ENPAPI: proroga al 5 febbraio 2027 dell’incarico del Commissario ad acta",
-      "url": "https://www.lavoro.gov.it/notizie/pagine/enpapi-proroga-al-5-febbraio-2027-dell-incarico-del-commissario-ad-acta",
-      "summary": "",
-      "image": "",
-      "source": "Ministero del Lavoro",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.660297+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "b672ba5d6fefa58a",
-      "title": "Messaggio numero 3661 del 10-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3661-del-10-11-2026_16411.html",
-      "summary": "Articolo 14, commi da 1 a 4, del decreto-legge 31 ottobre 2025, n. 159, convertito, con modificazioni, dalla legge 29 dicembre 2025, n. 198. Pubblicazione delle posizioni lavorative sul Sistema Informativo per l’Inclusione Sociale e Lavorativa (SIISL) ai...",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.211415+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "c515aa31d34f94ae",
-      "title": "Messaggio numero 3694 del 12-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3694-del-12-11-2026_16414.html",
-      "summary": "Chiarimenti in materia di accesso all’APE sociale di cui all’articolo 1, commi da 179 a 186, della legge 11 dicembre 2016, n. 232",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.211233+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "51506ac66652d23c",
-      "title": "Messaggio numero 3691 del 12-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3691-del-12-11-2026_16412.html",
-      "summary": "Contributi per i lavoratori domestici. Chiarimenti sulle modalità di pagamento",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.211057+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "1af8baa8681d2f0d",
-      "title": "Messaggio numero 3697 del 12-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16413.html",
-      "summary": "Avvio Campagna RED ordinaria 2026 per l’anno reddito 2025 e Dichiarazioni di responsabilità (DICH. RESP.) ordinarie 2026",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210900+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "48e5ebc62da17772",
-      "title": "Messaggio numero 3706 del 13-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3706-del-13-11-2026_16415.html",
-      "summary": "Periodi di congedo di maternità e paternità alternativo, come modificati dal decreto legislativo 30 giugno 2022, n. 105. Ulteriori istruzioni per la compilazione del flusso Uniemens",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210744+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "e453d1d7c73f548f",
-      "title": "Messaggio numero 3709 del 13-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3709-del-13-11-2026_16416.html",
-      "summary": "Incarichi dirigenziali di livello non generale – Interpello per posti funzione centrali e territoriali.",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210584+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "498d6d5a6a39d65b",
-      "title": "Messaggio numero 3770 del 18-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3770-del-18-11-2026_16421.html",
-      "summary": "Conferma della riduzione, per l’anno 2027, della contribuzione ordinaria di finanziamento del Fondo di solidarietà bilaterale della Provincia autonoma di Bolzano–Alto Adige Sudtirol ai sensi del decreto interministeriale 22 agosto 2023. Deliberazione del...",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210427+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "b5878e2025dd6e29",
-      "title": "Messaggio numero 3768 del 18-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3768-del-18-11-2026_16419.html",
-      "summary": "Accordo tra la Repubblica italiana e la Repubblica di Turchia sulla previdenza sociale. Istruzioni sulle modalità di esposizione nel flusso Uniemens dei lavoratori dipendenti distaccati",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210255+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "6134b7af3277b1d1",
-      "title": "Messaggio numero 3801 del 19-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
-      "summary": "Estensione delle notifiche digitali tramite piattaforma SEND agli indebiti derivanti da prestazioni previdenziali, Assegno Sociale e Invalidità Civile.",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.210076+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "0b9f8df9e24f3fc7",
-      "title": "Messaggio numero 3859 del 24-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3859-del-24-11-2026_16425.html",
-      "summary": "Cumulo dei periodi assicurativi maturati presso le Organizzazioni internazionali di cui all’articolo 18 della legge 29 luglio 2015, n. 115. Aggiornamento della procedura di presentazione delle domande di pensione telematiche",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.209917+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "5e17af3ad9a8c749",
-      "title": "Messaggio numero 3900 del 26-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3900-del-26-11-2026_16428.html",
-      "summary": "Ricongiunzione tra la Gestione separata di cui all’articolo 2, comma 26, della legge 8 agosto 1995, n. 335, e gli Enti privati di previdenza obbligatoria di cui ai decreti legislativi 30 giugno 1994, n. 509, e 10 febbraio 1996, n. 103. Domande presentate...",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.209748+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "2da5d2f0594d9bf6",
-      "title": "Messaggio numero 3927 del 27-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3927-del-27-11-2026_16432.html",
-      "summary": "Decreto-legge 16 ottobre 2026, n. 185, recante “Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio”. Articoli 1 e 2. Chiarimenti in merito alle modalità di iscrizione alla piattaforma SIISL,...",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.209568+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "9e0d11e97619b7b7",
-      "title": "Messaggio numero 3923 del 27-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html",
-      "summary": "Mensilità della pensione di dicembre e prestazioni accessorie per l’anno 2026. Pagamento della somma aggiuntiva (c.d. quattordicesima) a chi ha maturato il diritto nella seconda parte dell’anno e pagamento dell’importo aggiuntivo di 154,94 euro per l’anno 2026",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.209386+01:00",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "0d97df0f00d94385",
-      "title": "Messaggio numero 3922 del 27-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3922-del-27-11-2026_16429.html",
-      "summary": "Articolo 6, comma 1, del decreto-legge 30 dicembre 1997, n. 457, convertito, con modificazioni, dalla legge 27 febbraio 1998, n. 30. Modifica dell’articolo 119 del regio decreto 30 marzo 1942, n. 327 (Codice della navigazione). Ampliamento dell’ambito...",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.209199+01:00",
-      "date": "2026-12-09"
-    },
-    {
       "id": "92cbd10c2f715311",
       "title": "Messaggio numero 4111 del 09-12-2026",
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.12.messaggio-numero-4111-del-09-12-2026_16435.html",
@@ -868,8 +780,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.208956+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:27.139736+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "4db5cfc49778a4dc",
@@ -879,8 +791,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.174544+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.610202+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "c7268c847edf6d5c",
@@ -890,8 +802,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.174365+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.610124+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "f1a02dc9b5cc35c0",
@@ -901,8 +813,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.174182+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.610057+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "7f84a2aa3d9e010d",
@@ -912,8 +824,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.174022+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609988+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "d4abed3dca3f88a9",
@@ -923,8 +835,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.173860+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609917+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "865bd600d9700719",
@@ -934,8 +846,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.173695+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609846+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "cead851d886f6cc9",
@@ -945,8 +857,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.173511+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609770+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "303ff44d89dbfbf4",
@@ -956,8 +868,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.173322+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609688+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "e534f084703112d6",
@@ -967,8 +879,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.173132+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609617+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "257f50ab9a576435",
@@ -978,8 +890,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.172963+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609545+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "3cbe9487759d4430",
@@ -989,8 +901,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.172788+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609465+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "16bdd36cb827199a",
@@ -1000,8 +912,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.172611+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609371+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "ecb1cca58c275179",
@@ -1011,8 +923,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.172426+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609291+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "4e33c9a42eb27d73",
@@ -1022,8 +934,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.172212+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609192+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "910106ff7a0df1cf",
@@ -1033,8 +945,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.171961+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.609042+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "2a566d3648fb057a",
@@ -1044,8 +956,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.137062+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544210+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "11fe67ccc834ebc7",
@@ -1055,8 +967,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136991+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544183+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "bb274f6337cf4630",
@@ -1066,8 +978,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136921+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544155+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "cb16d80384e02ad2",
@@ -1077,8 +989,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136852+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544126+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "a1fc577d264e2cda",
@@ -1088,8 +1000,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136776+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544095+01:00",
+      "date": "2026-12-10"
     },
     {
       "id": "922ef30f424d8ffc",
@@ -1099,8 +1011,96 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-09T22:25:56.136702+01:00",
-      "date": "2026-12-09"
+      "published_at": "2026-12-10T08:42:26.544064+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "42e73a50a7297b0f",
+      "title": "Libretto famiglia e prestazioni occasionali: indicazioni operative",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.libretto-famiglia-e-prestazioni-occasionali-indicazioni-operative.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.544032+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "50ea3aa1da7945ae",
+      "title": "Lavoratori agricoli: rilevazione retribuzioni medie 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.lavoratori-agricoli-rilevazione-retribuzioni-medie-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.544004+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "10b9c96ed2b265bb",
+      "title": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543975+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "20e2d68d191c26cc",
+      "title": "Gli impegni istituzionali dal 7 al 12 dicembre",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.gli-impegni-istituzionali-dal-7-al-12-dicembre.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543942+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "e59d91168d82f916",
+      "title": "VisitINPS Fellowship: pubblicata la graduatoria degli assegnatari",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.visitinps-fellowship-pubblicata-la-graduatoria-degli-assegnatari.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543911+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "844f38526328466a",
+      "title": "JOB&Orienta 2026: l’Istituto incontra i giovani",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.job-orienta-2026-l-istituto-incontra-i-giovani.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543878+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "86332215f2e60502",
+      "title": "SEND, recupero delle somme non dovute: nuove modalità di comunicazione",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.send-recupero-delle-somme-non-dovute-nuove-modalit-di-comunicazione.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543830+01:00",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "6526854f45434ba7",
+      "title": "Al via la distribuzione della cartolina dedicata al SIISL",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.al-via-la-distribuzione-della-cartolina-dedicata-al-siisl.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-10T08:42:26.543789+01:00",
+      "date": "2026-12-10"
     }
   ]
 }
