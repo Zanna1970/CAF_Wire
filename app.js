@@ -1,3 +1,9 @@
+// Configura qui Web3Forms (gratuito) se vuoi ricevere le proposte via email senza login su GitHub
+const FEEDBACK_CONFIG = {
+  web3formsKey: "", // Incolla qui la tua Access Key gratuita di web3forms.com (oppure lascia vuoto per usare GitHub Issues)
+  githubRepo: "Zanna1970/CAF_Wire",
+};
+
 const FAV_KEY = "caf-wire-favorites";
 
 function loadFavoritesFromStorage() {
@@ -83,6 +89,93 @@ function toggleFavorite(art, btnEl) {
     btnEl.textContent = saved ? "\u2605 Salvata" : "\u2606 Salva";
     btnEl.setAttribute("aria-pressed", String(saved));
   }
+}
+
+function initFeedbackModal() {
+  const openBtn = document.getElementById("open-feedback");
+  const closeBtn = document.getElementById("close-feedback");
+  const modal = document.getElementById("feedback-modal");
+  const form = document.getElementById("feedback-form");
+  const statusEl = document.getElementById("fb-status");
+  const submitBtn = document.getElementById("fb-submit");
+
+  if (!openBtn || !modal || !form) return;
+
+  function openModal() {
+    statusEl.hidden = true;
+    statusEl.className = "form-feedback";
+    modal.hidden = false;
+    document.getElementById("fb-message")?.focus();
+  }
+
+  function closeModal() {
+    modal.hidden = true;
+  }
+
+  openBtn.addEventListener("click", openModal);
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const type = document.getElementById("fb-type").value;
+    const author = document.getElementById("fb-author").value.trim() || "Anonimo";
+    const message = document.getElementById("fb-message").value.trim();
+    if (!message) return;
+
+    // Se hai inserito la chiave Web3Forms, invia direttamente senza uscire dal sito
+    if (FEEDBACK_CONFIG.web3formsKey) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Invio...";
+      statusEl.hidden = true;
+
+      try {
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: FEEDBACK_CONFIG.web3formsKey,
+            subject: `[Caf Wire] ${type}`,
+            from_name: `Caf Wire (${author})`,
+            tipo: type,
+            autore: author,
+            message,
+          }),
+        });
+        const data = await res.json();
+        if (data.success) {
+          statusEl.textContent = "Grazie! La tua proposta \u00e8 stata inviata correttamente.";
+          statusEl.className = "form-feedback";
+          statusEl.hidden = false;
+          form.reset();
+        } else {
+          throw new Error(data.message || "Errore durante l'invio");
+        }
+      } catch (err) {
+        statusEl.textContent = "Errore nell'invio. Puoi riprovare o usare il link GitHub qui sotto.";
+        statusEl.className = "form-feedback error";
+        statusEl.hidden = false;
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Invia proposta";
+      }
+      return;
+    }
+
+    // Altrimenti apre GitHub Issues precompilato
+    const title = encodeURIComponent(`[${type}] Proposta da ${author}`);
+    const body = encodeURIComponent(`**Tipo:** ${type}\n**Autore:** ${author}\n\n**Dettagli / Link fonte:**\n${message}`);
+    const url = `https://github.com/${FEEDBACK_CONFIG.githubRepo}/issues/new?title=${title}&body=${body}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+    closeModal();
+  });
 }
 
 function formatItalianDateTime(iso) {
@@ -249,7 +342,7 @@ function renderArticles() {
       empty.className = "empty-state";
       empty.textContent =
         state.favorites.length === 0
-          ? "Non hai ancora salvato nessuna notizia. Premi «\u2606 Salva» su una notizia per aggiungerla ai tuoi preferiti."
+          ? "Non hai ancora salvato nessuna notizia. Premi \u00ab\u2606 Salva\u00bb su una notizia per aggiungerla ai tuoi preferiti."
           : "Nessun preferito trovato con i filtri selezionati.";
       els.grid.appendChild(empty);
     } else {
@@ -379,6 +472,8 @@ function updateThemeUI(theme) {
 }
 
 async function init() {
+  initFeedbackModal();
+
   const sentinel = document.createElement("div");
   sentinel.id = "scroll-sentinel";
   sentinel.className = "scroll-sentinel";
