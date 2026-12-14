@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-14T04:58:44.027831+01:00",
-  "count": 98,
+  "updated_at": "2026-12-14T09:02:10.871754+01:00",
+  "count": 100,
   "articles": [
+    {
+      "id": "8fb06a977c7da215",
+      "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
+      "summary": "Obbligo del contribuente di vigilare sull’operato del professionista incaricato degli adempimenti fiscali: non basta la denuncia penale per essere esonerati dalle sanzioni",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T09:02:16.018133+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "c28004196824280f",
+      "title": "Concorsi pubblici dicembre 2026: bandi aperti per diplomati e laureati",
+      "url": "https://www.pmi.it/pubblica-amministrazione/pubblico-impiego/451802/concorsi-pubblici-tutte-le-prossime-date-in-calendario.html",
+      "summary": "Concorsi pubblici di dicembre, oltre 3.700 posti: Guardia di Finanza, Polizia, Esercito, ispettori e infermieri, con scadenze e titolo richiesto per ogni bando",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T08:02:53+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "8820cf3a773dece1",
+      "title": "Ristorni sempre più bassi",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlp1Xzc0SHZ4aUZxYXpLak8ycVRWRUpXUGFxSDU5LTZBTEgzU0V1YnFDTGJyeGV4bU9zanluUjF6UjFldUc0bERhZTdXX1l2cldXUWlIWkFyandQZGYyZUgtWExyb2V4cU00QjVjalhjWHI4UVJlQVdjUkgyTlJtc0I5WXF3QQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Eco Risveglio",
+      "category": "Frontalieri",
+      "published_at": "2026-12-14T05:05:00+01:00",
+      "date": "2026-12-14"
+    },
     {
       "id": "bc3b4a7fcf0ffeaa",
       "title": "Legge di Bilancio 2027 nuovi incentivi alle imprese per 115 milioni di euro",
@@ -1068,17 +1101,6 @@
       "category": "Frontalieri",
       "published_at": "2026-12-05T00:00:38+01:00",
       "date": "2026-12-05"
-    },
-    {
-      "id": "8142216d5eaa64b9",
-      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajZSZTFBcUdiQ3BZSTRWMDl4RGo5MzlQN0ZUYmUyYmU0LXg3UmFwaENNakdIdzcySEd4aUJCODV4bEhRWkVuWDA1RkMwQU5JcnkxNUxsSHFJNzEzdlo4MlJsS0xBM2hjbHRucVNaLVMxNUV5NVlBa2tDaGwzaV9CcDl3a21SeXp1VkxqczlBN3NzcVoyWkh1aW5QS0Q3eEHSAZ8BQVVfeXFMT2o2UmUxQXFHYkNwWUk0VjA5eERqOTM5UDdGVGJlMmJlNC14N1JhcGhDTWpHSHc3MkhHeGlCQjg1eGxIUVpFblgwNUZDMEFOSXJ5MTVMbEhxSTcxM3ZaODJSbEtMQTNoY2x0bnFTWi1TMTVFeTVZQWtrQ2hsM2lfQnA5d2ttUnl6dVZManM5QTdzc3FaMlpIdWluUEtEN3hB?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T23:59:45+01:00",
-      "date": "2026-12-04"
     }
   ]
 }
