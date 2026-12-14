@@ -4,6 +4,28 @@ const FEEDBACK_CONFIG = {
   githubRepo: "Zanna1970/CAF_Wire",
 };
 
+const SOURCE_COLORS = {
+  "Ministero del Lavoro": 2,
+  "OCST \u00b7 Frontalieri": 7,
+  "VareseNews \u00b7 Frontalieri": 8,
+  "FISCOeTASSE": 9,
+  "Lavoro e Diritti": 10,
+  "PMI.it": 11,
+};
+
+function getSourceColorIndex(sourceName) {
+  if (sourceName.startsWith("Agenzia Entrate")) return 0; // Blu unico per tutta Agenzia Entrate
+  if (sourceName.startsWith("INPS")) return 3;            // Verde Smeraldo unico per tutto INPS
+  if (Object.prototype.hasOwnProperty.call(SOURCE_COLORS, sourceName)) {
+    return SOURCE_COLORS[sourceName];
+  }
+  let hash = 0;
+  for (let i = 0; i < sourceName.length; i++) {
+    hash = (hash * 31 + sourceName.charCodeAt(i)) >>> 0;
+  }
+  return hash % 12;
+}
+
 const FAV_KEY = "caf-wire-favorites";
 
 function loadFavoritesFromStorage() {
@@ -281,6 +303,7 @@ function createCardElement(art) {
   meta.className = "card-meta";
   const badge = document.createElement("span");
   badge.className = "source-badge";
+  badge.dataset.color = String(getSourceColorIndex(art.source));
   badge.textContent = art.source;
   const time = document.createElement("time");
   time.textContent = formatItalianDateTime(art.published_at);
