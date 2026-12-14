@@ -414,7 +414,7 @@ select:focus, input[type="search"]:focus, input[type="text"]:focus, textarea:foc
   color: var(--accent);
 }
 
-/* Finestra Modale Proposte stile Apple */
+/* Finestre Modali (About me & Proposte) */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -480,6 +480,19 @@ select:focus, input[type="search"]:focus, input[type="text"]:focus, textarea:foc
 .modal-close:hover {
   color: var(--text);
   border-color: var(--accent);
+}
+
+.about-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.about-modal-body strong {
+  color: var(--text);
 }
 
 .feedback-form {
