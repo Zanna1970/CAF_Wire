@@ -5,6 +5,7 @@
   --surface-hover: rgba(23, 33, 54, 0.88);
   --control-bg: rgba(17, 24, 39, 0.76);
   --menu-bg: rgba(24, 34, 53, 0.65);
+  --modal-bg: rgba(15, 22, 36, 0.94);
   --border: rgba(71, 98, 142, 0.42);
   --text: #f5f5f7;
   --text-muted: #a1a1a6;
@@ -21,6 +22,7 @@
   --surface-hover: rgba(255, 255, 255, 0.98);
   --control-bg: rgba(255, 255, 255, 0.88);
   --menu-bg: rgba(238, 242, 248, 0.8);
+  --modal-bg: rgba(255, 255, 255, 0.96);
   --border: rgba(176, 192, 216, 0.6);
   --text: #1d1d1f;
   --text-muted: #6e6e73;
@@ -102,7 +104,7 @@ body {
   flex-shrink: 0;
 }
 
-/* Titolo stile Apple: Caf bianco/nero + Wire azzurro pieno */
+/* Titolo stile Apple */
 .brand h1 {
   font-size: 2.05rem;
   font-weight: 700;
@@ -181,20 +183,11 @@ body {
   color: var(--accent);
 }
 
-/* Frase personale */
-.header-bio {
-  margin-top: 10px;
-  padding-top: 10px;
-  padding-left: 25px;
-  border-top: 1px solid var(--border);
-}
-
-.bio-line {
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: -0.008em;
-  line-height: 1.45;
-  color: var(--text-muted);
+.menu-sep {
+  width: 1px;
+  height: 16px;
+  background: var(--border);
+  flex-shrink: 0;
 }
 
 /* Contenuto principale */
@@ -259,7 +252,7 @@ main.container {
   flex-wrap: wrap;
 }
 
-select, input[type="search"] {
+select, input[type="search"], input[type="text"], textarea {
   background: var(--control-bg);
   border: 1px solid var(--border);
   color: var(--text);
@@ -277,7 +270,9 @@ input[type="search"] {
   min-width: 240px;
 }
 
-select:focus, input[type="search"]:focus { border-color: var(--accent); }
+select:focus, input[type="search"]:focus, input[type="text"]:focus, textarea:focus {
+  border-color: var(--accent);
+}
 
 .status-bar { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 16px; }
 
@@ -355,7 +350,6 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
 .card-actions a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .card-actions a:hover { text-decoration: underline; }
 
-/* Pulsante Preferito su ogni scheda */
 .fav-btn {
   appearance: none;
   background: transparent;
@@ -420,6 +414,152 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   color: var(--accent);
 }
 
+/* Finestra Modale Proposte stile Apple */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--modal-bg);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.modal-header h2 {
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin-bottom: 4px;
+}
+
+.modal-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.modal-close {
+  appearance: none;
+  background: var(--menu-bg);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.modal-close:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.field-label select,
+.field-label input,
+.field-label textarea {
+  width: 100%;
+}
+
+.field-label textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-feedback {
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.form-feedback.error {
+  background: rgba(239, 68, 68, 0.14);
+  color: #f87171;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.github-alt-link {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.github-alt-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.btn-primary {
+  appearance: none;
+  background: var(--accent);
+  border: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn-primary:hover { opacity: 0.9; }
+.btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+
 /* Footer */
 .site-footer {
   position: relative;
@@ -458,7 +598,6 @@ select:focus, input[type="search"]:focus { border-color: var(--accent); }
   .brand h1 { font-size: 1.65rem; }
   .subtitle { font-size: 0.94rem; }
   .header-right { width: 100%; justify-content: space-between; }
-  .header-bio { padding-left: 0; }
   main.container { padding: 28px 16px 48px; }
   .pill { padding: 8px 15px; font-size: 0.96rem; }
   .filters-row select, .filters-row input[type="search"] { width: 100%; }
