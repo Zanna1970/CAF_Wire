@@ -1,6 +1,6 @@
-// Configura qui Web3Forms (gratuito) se vuoi ricevere le proposte via email senza login su GitHub
+// Configurazione invio proposte via Web3Forms
 const FEEDBACK_CONFIG = {
-  web3formsKey: "72954fd7-1e39-4fbd-b3f9-a8331400e508", // Incolla qui la tua Access Key gratuita di web3forms.com (oppure lascia vuoto per usare GitHub Issues)
+  web3formsKey: "72954fd7-1e39-4fbd-b3f9-a8331400e508",
   githubRepo: "Zanna1970/CAF_Wire",
 };
 
@@ -91,6 +91,32 @@ function toggleFavorite(art, btnEl) {
   }
 }
 
+function initAboutModal() {
+  const openBtn = document.getElementById("open-about");
+  const closeBtn = document.getElementById("close-about");
+  const modal = document.getElementById("about-modal");
+
+  if (!openBtn || !modal) return;
+
+  openBtn.addEventListener("click", () => {
+    modal.hidden = false;
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener("click", () => {
+      modal.hidden = true;
+    });
+  }
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.hidden = true;
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) modal.hidden = true;
+  });
+}
+
 function initFeedbackModal() {
   const openBtn = document.getElementById("open-feedback");
   const closeBtn = document.getElementById("close-feedback");
@@ -130,7 +156,6 @@ function initFeedbackModal() {
     const message = document.getElementById("fb-message").value.trim();
     if (!message) return;
 
-    // Se hai inserito la chiave Web3Forms, invia direttamente senza uscire dal sito
     if (FEEDBACK_CONFIG.web3formsKey) {
       submitBtn.disabled = true;
       submitBtn.textContent = "Invio...";
@@ -169,7 +194,6 @@ function initFeedbackModal() {
       return;
     }
 
-    // Altrimenti apre GitHub Issues precompilato
     const title = encodeURIComponent(`[${type}] Proposta da ${author}`);
     const body = encodeURIComponent(`**Tipo:** ${type}\n**Autore:** ${author}\n\n**Dettagli / Link fonte:**\n${message}`);
     const url = `https://github.com/${FEEDBACK_CONFIG.githubRepo}/issues/new?title=${title}&body=${body}`;
@@ -472,6 +496,7 @@ function updateThemeUI(theme) {
 }
 
 async function init() {
+  initAboutModal();
   initFeedbackModal();
 
   const sentinel = document.createElement("div");
