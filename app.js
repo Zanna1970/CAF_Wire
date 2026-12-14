@@ -1,6 +1,6 @@
 // Configura qui Web3Forms (gratuito) se vuoi ricevere le proposte via email senza login su GitHub
 const FEEDBACK_CONFIG = {
-  web3formsKey: "", // Incolla qui la tua Access Key gratuita di web3forms.com (oppure lascia vuoto per usare GitHub Issues)
+  web3formsKey: "72954fd7-1e39-4fbd-b3f9-a8331400e508", // Incolla qui la tua Access Key gratuita di web3forms.com (oppure lascia vuoto per usare GitHub Issues)
   githubRepo: "Zanna1970/CAF_Wire",
 };
 
