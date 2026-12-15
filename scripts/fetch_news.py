@@ -132,7 +132,7 @@ REMOVED_SOURCES = {
     "Il Sole 24 Ore \u00b7 Norme e Tributi",
 }
 
-# Esclude bandi, gare, temi solo societari/aziendali e cronaca
+# Esclude bandi, gare, temi solo societari, telefonia/tariffe commerciali e cronaca
 STRICT_EXCLUDE = re.compile(
     r"\b(bando di gara|procedura aperta|procedura negoziata|affidamento del servizio|"
     r"brokeraggio assicurativo|elenco cig|appalto|soggiorni invernali|soggiorni estivi|"
@@ -140,20 +140,24 @@ STRICT_EXCLUDE = re.compile(
     r"cassa integrazione|cigo|cigs|fondo di solidariet\u00e0|fondi di solidariet\u00e0|"
     r"transfer pricing|consolidato fiscale|fusione societaria|scissione|dogane|accise|"
     r"marittimi|pescatori|aziende agricole|omicidio|omicidi|ergastolo|delitto|rapina|"
-    r"incidente stradale|calciomercato|allarme bomba|traffico in tilt|code al valico)\b",
+    r"incidente stradale|calciomercato|allarme bomba|traffico in tilt|code al valico|"
+    r"telefonia|tariffe|tariffa|giga|5g|sim dati|esim|iliad|vodafone|windtre|fastweb|"
+    r"postemobile|kena|very mobile|coopvoce|smartphone|smartwatch|fibra ottica|banda larga|"
+    r"pay tv|offerte mobile|offerte telefonia|migliori tariffe|a confronto|"
+    r"conto corrente|conti correnti|carta di credito|carte di credito|rc auto|bollo auto)\b",
     re.IGNORECASE,
 )
 
 # Acronimi CAF solo maiuscoli per evitare falsi positivi
 CAF_ACRONYMS = re.compile(r"\b(?:RED|CU|DSU|ISEE|IMU|TARI|ADI|SFL|RLI|SPID|CAF|NASPI)\b")
 
-# Tutti gli ambiti operativi CAF (730, Redditi, SAPI, Contenzioso, INPS, Casa, Famiglia, Frontalieri)
+# Tutti gli ambiti operativi CAF (730, Redditi, Forfettario, Contenzioso, INPS, Casa, Famiglia, Frontalieri)
 CAF_SERVICES_KEYWORDS = re.compile(
     r"\b(730|modello 730|modello redditi|redditi pf|dichiarazione dei redditi|precompilata|"
     r"certificazione unica|irpef|detrazione|detrazioni|deduzione|deduzioni|"
     r"familiari a carico|spese sanitarie|ristrutturazione|ecobonus|superbonus|sismabonus|"
     r"bonus mobili|barriere architettoniche|bonus casa|forfettario|regime forfettario|"
-    r"lavoratori autonomi|partite iva|partita iva|contenzioso tributario|cartella esattoriale|"
+    r"apertura partita iva|lavoratori autonomi|contenzioso tributario|cartella esattoriale|"
     r"cartelle esattoriali|rottamazione|definizione agevolata|avviso bonario|controllo formale|"
     r"f24|ravvedimento|visto di conformit\u00e0|isee|dsu|bonus sociali|bonus sociale|bonus bollette|"
     r"carta dedicata a te|assegno di inclusione|supporto per la formazione|campagna red|modello red|"
@@ -468,7 +472,6 @@ def main():
         if not arts:
             continue
 
-        # Pulizia retroattiva degli articoli non attinenti ai servizi CAF
         cleaned_arts = []
         changed = False
         for a in arts:
