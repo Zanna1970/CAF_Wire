@@ -1,19 +1,8 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-15T12:24:47.065343+01:00",
+  "updated_at": "2026-12-15T12:40:58.522299+01:00",
   "count": 4,
   "articles": [
-    {
-      "id": "2f8e00424e9018b2",
-      "title": "Batosta per i frontalieri, dal 2027 tagliate le deduzioni per i figli: chi perde e quanto",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEY0eDNGTG80MnQ1a0RiT0xiSEhkS0tKYmVpckkwWG1uM2xEa1J2aXl2NW1ZNC1rNjU1RHNsd0ZsQ3p5SlJfMTlDSUctVjJyU2daVnhOX0FVa0ROTy1sSG55QzFaWlE1d1RXazBiRm82SFZTSDRaQUJtakM3WW9oamNYY052czJEOEVsQVZB?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "QuiComo",
-      "category": "Frontalieri",
-      "published_at": "2026-12-02T15:03:23+01:00",
-      "date": "2026-12-02"
-    },
     {
       "id": "8a34fb77d8a78e9c",
       "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
@@ -45,6 +34,17 @@
       "source": "Ticinonline",
       "category": "Frontalieri",
       "published_at": "2026-12-02T10:08:23+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "2f8e00424e9018b2",
+      "title": "Batosta per i frontalieri, dal 2027 tagliate le deduzioni per i figli: chi perde e quanto",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEY0eDNGTG80MnQ1a0RiT0xiSEhkS0tKYmVpckkwWG1uM2xEa1J2aXl2NW1ZNC1rNjU1RHNsd0ZsQ3p5SlJfMTlDSUctVjJyU2daVnhOX0FVa0ROTy1sSG55QzFaWlE1d1RXazBiRm82SFZTSDRaQUJtakM3WW9oamNYY052czJEOEVsQVZB?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "QuiComo",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T09:00:00+01:00",
       "date": "2026-12-02"
     }
   ]

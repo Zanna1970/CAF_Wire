@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-15T12:32:50.102747+01:00",
-  "count": 15,
+  "updated_at": "2026-12-15T12:40:58.522299+01:00",
+  "count": 13,
   "articles": [
     {
       "id": "585cbe721da44d4f",
@@ -144,28 +144,6 @@
       "source": "Il Giorno",
       "category": "Frontalieri",
       "published_at": "2026-12-05T02:00:00+01:00",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "14779a35429111ab",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkZLb2cwSmdlVmN1VXk3SnNhUXNlWVZURDJDb2VBZ0xJNTYxUnpvMlN1V0J1WEo4YXdQeml1cHptNlZtc1F5cmZPMDd0dkxYX19MRlNYS2NTd0ZoSWpOdjQySEhJMlhHOGI2cjRIMEhGSi1OZFhuWi02a1NpY3laSkE3cnhQMGFobGtpcmt1aXXSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "0458ba2462e1bd94",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGJoN0F2STZJeWowM0JxZFJwSXpfeE1SVWhXLXpjcy01cktXSENzTXVpV3Y1VUo0a0lxZy00eFpBRURMRk5GaEFOV09SNll0U2NITG1QZU1NM0tRekd3TGUtd1dBdzRmOG9KeHNOelJQU2NGNTJEQ2RqdEthSWtCOHlUMExBdjhmMm9UWGFWN25FYk5EanfSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
       "date": "2026-12-05"
     }
   ]

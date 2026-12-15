@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-15T12:32:50.102747+01:00",
-  "count": 50,
+  "updated_at": "2026-12-15T12:40:58.522299+01:00",
+  "count": 49,
   "articles": [
+    {
+      "id": "6b1c59e8315834d7",
+      "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
+      "summary": "Dagli omessi o insufficienti versamenti alle omesse dichiarazioni: quadro normativo, decadenza per la notifica avvisi di accertamento e la possibilità di accertamenti integrativi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T12:41:04.884138+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "4d3c443c5a0e3207",
+      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
+      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T12:41:04.883530+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "8fb06a977c7da215",
+      "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
+      "summary": "Obbligo del contribuente di vigilare sull’operato del professionista incaricato degli adempimenti fiscali: non basta la denuncia penale per essere esonerati dalle sanzioni",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T12:41:04.882953+01:00",
+      "date": "2026-12-15"
+    },
     {
       "id": "98cd20065613e50e",
       "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
@@ -10,7 +43,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-15T12:32:58.454808+01:00",
+      "published_at": "2026-12-15T12:41:04.882579+01:00",
       "date": "2026-12-15"
     },
     {
@@ -21,7 +54,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.474351+01:00",
+      "published_at": "2026-12-15T12:41:03.388605+01:00",
       "date": "2026-12-15"
     },
     {
@@ -32,7 +65,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.474193+01:00",
+      "published_at": "2026-12-15T12:41:03.388426+01:00",
       "date": "2026-12-15"
     },
     {
@@ -43,7 +76,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.473588+01:00",
+      "published_at": "2026-12-15T12:41:03.387749+01:00",
       "date": "2026-12-15"
     },
     {
@@ -54,7 +87,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.473160+01:00",
+      "published_at": "2026-12-15T12:41:03.387282+01:00",
       "date": "2026-12-15"
     },
     {
@@ -65,7 +98,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.472447+01:00",
+      "published_at": "2026-12-15T12:41:03.386491+01:00",
       "date": "2026-12-15"
     },
     {
@@ -76,7 +109,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.471987+01:00",
+      "published_at": "2026-12-15T12:41:03.385952+01:00",
       "date": "2026-12-15"
     },
     {
@@ -87,7 +120,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.471049+01:00",
+      "published_at": "2026-12-15T12:41:03.384907+01:00",
       "date": "2026-12-15"
     },
     {
@@ -98,7 +131,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.470839+01:00",
+      "published_at": "2026-12-15T12:41:03.384682+01:00",
       "date": "2026-12-15"
     },
     {
@@ -109,7 +142,51 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:56.470055+01:00",
+      "published_at": "2026-12-15T12:41:03.383793+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "1af8baa8681d2f0d",
+      "title": "Messaggio numero 3697 del 12-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16413.html",
+      "summary": "Avvio Campagna RED ordinaria 2026 per l’anno reddito 2025 e Dichiarazioni di responsabilità (DICH. RESP.) ordinarie 2026",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.383381+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "6134b7af3277b1d1",
+      "title": "Messaggio numero 3801 del 19-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
+      "summary": "Estensione delle notifiche digitali tramite piattaforma SEND agli indebiti derivanti da prestazioni previdenziali, Assegno Sociale e Invalidità Civile.",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.382737+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "0b9f8df9e24f3fc7",
+      "title": "Messaggio numero 3859 del 24-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3859-del-24-11-2026_16425.html",
+      "summary": "Cumulo dei periodi assicurativi maturati presso le Organizzazioni internazionali di cui all’articolo 18 della legge 29 luglio 2015, n. 115. Aggiornamento della procedura di presentazione delle domande di pensione telematiche",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.382556+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "9e0d11e97619b7b7",
+      "title": "Messaggio numero 3923 del 27-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html",
+      "summary": "Mensilità della pensione di dicembre e prestazioni accessorie per l’anno 2026. Pagamento della somma aggiuntiva (c.d. quattordicesima) a chi ha maturato il diritto nella seconda parte dell’anno e pagamento dell’importo aggiuntivo di 154,94 euro per l’anno 2026",
+      "image": "",
+      "source": "INPS · Messaggi",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.381655+01:00",
       "date": "2026-12-15"
     },
     {
@@ -120,7 +197,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.797347+01:00",
+      "published_at": "2026-12-15T12:41:03.334337+01:00",
       "date": "2026-12-15"
     },
     {
@@ -131,7 +208,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.796955+01:00",
+      "published_at": "2026-12-15T12:41:03.333908+01:00",
       "date": "2026-12-15"
     },
     {
@@ -142,7 +219,29 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.794040+01:00",
+      "published_at": "2026-12-15T12:41:03.330621+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "c7268c847edf6d5c",
+      "title": "Circolare numero 107 del 20-10-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.10.circolare-numero-107-del-20-10-2026_16396.html",
+      "summary": "Pensione in regime di cumulo ai sensi della legge 24 dicembre 2012, n. 228, come modificata dalla legge 11 dicembre 2016, n. 232. Valutazione dei periodi assicurativi esteri",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.329328+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "7f84a2aa3d9e010d",
+      "title": "Circolare numero 109 del 02-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
+      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-15T12:41:03.328950+01:00",
       "date": "2026-12-15"
     },
     {
@@ -153,7 +252,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.590695+01:00",
+      "published_at": "2026-12-15T12:41:03.255050+01:00",
       "date": "2026-12-15"
     },
     {
@@ -164,7 +263,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.589932+01:00",
+      "published_at": "2026-12-15T12:41:03.254240+01:00",
       "date": "2026-12-15"
     },
     {
@@ -175,18 +274,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T12:32:55.589519+01:00",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "ade4074970ad641a",
-      "title": "L'intervista - Fabrizio Besnati, il varesino che scova i talenti del basket per i Los Angeles Clippers - Sport - Varese News",
-      "url": "https://www.varesenews.it/2026/12/fabrizio-besnati-il-varesino-che-scova-i-talenti-del-basket-per-i-los-angeles-clippers/2769400/",
-      "summary": "Dalle giovanili con la Pallacanestro Varese al ruolo di direttore dello scouting internazionale per la franchigia NBA: \"Ho base in Serbia dal 2003, ho preferito l'Europa agli USA. Le nuove regole del college hanno cambiato il lavoro\"",
-      "image": "https://www.varesenews.it/photogallery_new/images/2026/12/fabrizio-besnati-basket-2230240.610x431.jpg",
-      "source": "VareseNews · Frontalieri",
-      "category": "Frontalieri",
-      "published_at": "2026-12-15T08:34:10+01:00",
+      "published_at": "2026-12-15T12:41:03.253782+01:00",
       "date": "2026-12-15"
     },
     {
@@ -289,14 +377,14 @@
       "date": "2026-12-14"
     },
     {
-      "id": "8fb06a977c7da215",
-      "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
-      "summary": "Obbligo del contribuente di vigilare sull’operato del professionista incaricato degli adempimenti fiscali: non basta la denuncia penale per essere esonerati dalle sanzioni",
+      "id": "56bc68c77a872226",
+      "title": "Master con fondazione privata detrazione come universit statale",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4921-master-con-fondazione-privata-detrazione-come-universita-statale.html",
+      "summary": "L'Ade riconosce la detrazione del 19% sull'intera spesa per un master attivato da un ateneo statale, anche per la quota pagata alla fondazione privata che lo eroga",
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T09:02:16.018133+01:00",
+      "published_at": "2026-12-14T09:02:16.020198+01:00",
       "date": "2026-12-14"
     },
     {
@@ -322,105 +410,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "56bc68c77a872226",
-      "title": "Master con fondazione privata detrazione come universit statale",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4921-master-con-fondazione-privata-detrazione-come-universita-statale.html",
-      "summary": "L'Ade riconosce la detrazione del 19% sull'intera spesa per un master attivato da un ateneo statale, anche per la quota pagata alla fondazione privata che lo eroga",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T23:30:42.145374+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "6b1c59e8315834d7",
-      "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
-      "summary": "Dagli omessi o insufficienti versamenti alle omesse dichiarazioni: quadro normativo, decadenza per la notifica avvisi di accertamento e la possibilità di accertamenti integrativi",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T23:30:42.144176+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "4d3c443c5a0e3207",
-      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
-      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-12T23:30:42.143652+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "1af8baa8681d2f0d",
-      "title": "Messaggio numero 3697 del 12-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16413.html",
-      "summary": "Avvio Campagna RED ordinaria 2026 per l’anno reddito 2025 e Dichiarazioni di responsabilità (DICH. RESP.) ordinarie 2026",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T23:30:40.488707+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "6134b7af3277b1d1",
-      "title": "Messaggio numero 3801 del 19-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3801-del-19-11-2026_16422.html",
-      "summary": "Estensione delle notifiche digitali tramite piattaforma SEND agli indebiti derivanti da prestazioni previdenziali, Assegno Sociale e Invalidità Civile.",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T23:30:40.488253+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "0b9f8df9e24f3fc7",
-      "title": "Messaggio numero 3859 del 24-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3859-del-24-11-2026_16425.html",
-      "summary": "Cumulo dei periodi assicurativi maturati presso le Organizzazioni internazionali di cui all’articolo 18 della legge 29 luglio 2015, n. 115. Aggiornamento della procedura di presentazione delle domande di pensione telematiche",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T23:30:40.488161+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "9e0d11e97619b7b7",
-      "title": "Messaggio numero 3923 del 27-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3923-del-27-11-2026_16430.html",
-      "summary": "Mensilità della pensione di dicembre e prestazioni accessorie per l’anno 2026. Pagamento della somma aggiuntiva (c.d. quattordicesima) a chi ha maturato il diritto nella seconda parte dell’anno e pagamento dell’importo aggiuntivo di 154,94 euro per l’anno 2026",
-      "image": "",
-      "source": "INPS · Messaggi",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T23:30:40.487711+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "7f84a2aa3d9e010d",
-      "title": "Circolare numero 109 del 02-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
-      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T23:30:39.906486+01:00",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "c7268c847edf6d5c",
-      "title": "Circolare numero 107 del 20-10-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.10.circolare-numero-107-del-20-10-2026_16396.html",
-      "summary": "Pensione in regime di cumulo ai sensi della legge 24 dicembre 2012, n. 228, come modificata dalla legge 11 dicembre 2016, n. 232. Valutazione dei periodi assicurativi esteri",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-12T00:45:46.453485+01:00",
-      "date": "2026-12-12"
-    },
-    {
       "id": "bf00fd6fbb7ad419",
       "title": "Frontalieri, Licata: «Ristorni in fase di liquidazione. E il contributo sanitario non avrà carattere retroattivo»",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZ29ZeWt4OE5FUzRsTEZDcFFySlIwc0xNUndqUndVSUFmVmtOaElieUpBb09lYUhMc2lEYnpzQjhRcnJjSXJmSkZMUVBURXFXaHgtSUM4em5VWExkbUFBVTJfOXFtRzZrYTBIcWc2MUhPMTBGZ0RnTVR5dzJrR0ZCNUVWWTByUlhnbHl6aXo0WWY1aG1va2VsT0NDcFo3ODFUcGo3M3B5QlMxNEVjeklnbVZGdk81X2k2cVpTNHJXdEtHcXBMUnBFY1Zrc1JHNXhXMTlPWW8zVmhLbkZJWVlRUS1WVjlJUzBNeDR6dHlTWkRtQngzX2taNVM5ZjNiSWo2UklOUW9ia0JwN19XS1RZ0gGCAkFVX3lxTE9xY0lrWXBHaExiSThObHhrQUVOZzNQd0pidmZKMTVsM0hrUUVxTkxCeDdnS3hRVnhxUmg2ZGQ2dTU3SmtxdHRPc2RxVHVnX2tNTlJJb3kwWDBqUjFxb0hFVng4aUhIUGhXbXIwMnR1MHJlT2JGVmgtVjRxQmVyb2JNVDdUVHdhMWlldUdOY1FkR0FTUTBJdmJGYWtUYnlGRVlHUE55ZU9UNkRGYlpNempEQVRIbXc5bm5uOHY3S1ZPejZvaWxOQzg3V2ZyZ0F2QlJzVE9mcGtuc0FqRzVIYTJ3SzhnYWpuQVNUQXNwME9QbnozcndvYTNOUUFGNlFoWEtsUQ?oc=5",
@@ -430,39 +419,6 @@
       "category": "Frontalieri",
       "published_at": "2026-12-11T16:40:00+01:00",
       "date": "2026-12-11"
-    },
-    {
-      "id": "2858f117b725a4e3",
-      "title": "Frontalieri, meno soldi per famiglie con figli. Massarenti: «Non sottovalutiamo le conseguenze sul nostro territorio",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN2kwV3pBXzNrZ3ZLTFRYejR6d1ZCWldKeTJmZDlweDBJd2hRLVlpUVZaUTA5bHZScG9qRl9EVi1qSmRRQjdsSTR6VVNwWmlmM1M1cVptaS16RGY5M2pSYW5NcHlFNkNPRDc5ZEhmVVJRckh0a01ZVlpHNER5OWM4OV9QcTM2Q1NIUlhvX1Z2X3NpWVBHMklfOUtBWnBGYmV1R01LcGxRSHNWZXZSN3pNMFZCRER4OW9kZEpacXdwczVhUWRBN1p3b3ZGTHRTajNzMVpYczhnejhkRTQyejFLTFV1dUhaMk1KY25XQ2hqYw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Luino Notizie",
-      "category": "Frontalieri",
-      "published_at": "2026-12-08T10:06:31+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "83fdac63e18b01fb",
-      "title": "Lavorare da casa? Non se sei frontaliere",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUlZc2pDNmpUWEt6ck9IbWIwazdZZTNNOGxZcnA1UkFHRi1fS2hDeWI4V25QdmhXMC0xdjZYWUhMeVNFbEJXa0dONXczbDdnTFZHaDdPUzJCT01VV0N1dTVpQ3VaQVFqS2d4VGFXUGVqd2N5cGJEeEtqTDZmZGJ0QkNDRkV0ZjBqd1lpakl5SEkxVkpW?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "La Prealpina",
-      "category": "Frontalieri",
-      "published_at": "2026-12-08T08:34:00+01:00",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "bb05e3cc789cd12d",
-      "title": "Frontalieri: la Lombardia e il Canton Ticino preparano una lettera di intenti sui ristorni",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZkRzMTB5N19YQzc5XzhGakdnS0lVaWdCZkRwRklnb2JHNDlHVEdRY1dUdVlOWE1rUHF1U2RJemNhdURmNGRVSm9vNl85YWVsVXNfb29VZlhDUUhJODhpM2J2MVVBbGQ4cElqOXRlSVpGUkpFajA5c2Jac19ucDhZZW5NZ2wwVXBVUHB3aTVDbktweF9LZ1k3Q0FFQ0VKR2FHdjBBY1pCZEVuR3JZdjFwcUR6MF9sdmdqLTdJSll1cnY?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Aise.it - Agenzia Internazionale Stampa Estero",
-      "category": "Frontalieri",
-      "published_at": "2026-12-07T16:35:00+01:00",
-      "date": "2026-12-07"
     },
     {
       "id": "3624589ef2628f06",
@@ -531,26 +487,59 @@
       "date": "2026-12-05"
     },
     {
-      "id": "14779a35429111ab",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkZLb2cwSmdlVmN1VXk3SnNhUXNlWVZURDJDb2VBZ0xJNTYxUnpvMlN1V0J1WEo4YXdQeml1cHptNlZtc1F5cmZPMDd0dkxYX19MRlNYS2NTd0ZoSWpOdjQySEhJMlhHOGI2cjRIMEhGSi1OZFhuWi02a1NpY3laSkE3cnhQMGFobGtpcmt1aXXSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
+      "id": "62d7625d77864d02",
+      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFFycHliWHJHVUd1enQtN1V0UE5DMDFzb2tKZk1tWXVLb2FqbGVTVTJWSFh2cEZDaGd4VG5nTnE4RE9PeVRsQzFQLTVBQTJ1QnJSZE5aOGdlZE9iekY5NkxYWFA2SGJ5bzhrTElKbHFSWUJ5MlhrWGpVV2tsM2l2ZTYzaDhUd3lSdmZkWndGNmQtOGhhc2haVURR0gGfAUFVX3lxTE9qNlJlMUFxR2JDcFlJNFYwOXhEajkzOVA3RlRiZTJiZTQteDdSYXBoQ01qR0h3NzJIR3hpQkI4NXhsSFFaRW5YMDVGQzBBTklyeTE1TGxIcUk3MTN2WjgyUmxLTEEzaGNsdG5xU1otUzE1RXk1WUFra0NobDNpX0JwOXdrbVJ5enVWTGpzOUE3c3NxWjJaSHVpblBLRDd4QQ?oc=5",
       "summary": "",
       "image": "",
       "source": "ticino politica",
       "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
-      "date": "2026-12-05"
+      "published_at": "2026-12-04T23:59:45+01:00",
+      "date": "2026-12-04"
     },
     {
-      "id": "0458ba2462e1bd94",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGJoN0F2STZJeWowM0JxZFJwSXpfeE1SVWhXLXpjcy01cktXSENzTXVpV3Y1VUo0a0lxZy00eFpBRURMRk5GaEFOV09SNll0U2NITG1QZU1NM0tRekd3TGUtd1dBdzRmOG9KeHNOelJQU2NGNTJEQ2RqdEthSWtCOHlUMExBdjhmMm9UWGFWN25FYk5EanfSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
+      "id": "b9eafbba14b4ea71",
+      "title": "Varese - Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera - - Varese News",
+      "url": "https://www.varesenews.it/2026/12/frontalieri-con-figli-dal-2027-buste-paga-piu-leggere-massarenti-udc-chiede-un-confronto-tra-italia-e-svizzera/2760493/",
+      "summary": "La modifica fiscale approvata dal Gran Consiglio ticinese elimina alcune deduzioni per i figli a carico dalle imposte cantonali e comunali. Il delegato al Welfare dell'UDC varesina: \"Non sottovalutiamo le conseguenze sul nostro territorio\"",
+      "image": "https://www.varesenews.it/photogallery_new/images/2024/03/tassa-tassa-frontalieri-denaro-1610091.610x431.jpg",
+      "source": "VareseNews · Frontalieri",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T18:11:13+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "042ee264a4385027",
+      "title": "Ristorni, Ticino e Lombardia verso la firma di una lettera d'intenti",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajhodUg1OWR5cmZUd0lVaHFBY05PUGJVZnVmTVdiclphTVlBUHJWbDhzZ1E5QzhMQXRmSHNfcVpITUZWWkFXYVhDOUV3UWhnWF9OYUdzZmZlWW14N2l4NHZzTXNYMmZqT1QwVlRkUk1GaWxrUmIzbHlLTThsRWxTaU9DNmVDQWgxX3JvVmk2Rm9xcHdxdUoxNWh3eEtHWC02TnBWbEJDdXdfb2xQSjdSdlpFbEE2Y2lQZHIwSmJ1MnM?oc=5",
       "summary": "",
       "image": "",
-      "source": "ticino politica",
+      "source": "blue News",
       "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
-      "date": "2026-12-05"
+      "published_at": "2026-12-04T17:28:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "8d1a985bd51f7651",
+      "title": "Frontalieri, Regione Lombardia incontra il Canton Ticino. «Soluzione per i ristorni»",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45aDdBekNNNk1KV0FxajVKX1RmUTNIZjJQVUFDVEYxdlVWQTZpVWY2c3RmbTFJd1ZROW9PQXVIbGhZM09LMTg0WXU1Z205MVlCaUJNbVZoWk5BaGwyLU1zN3NXbU15UmJqdjYzcWJXcXJkZw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "malpensa24",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T17:16:11+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "4985a483e7e3ff31",
+      "title": "Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDNTUHlSLTByYXRkX3dIdWNJTEJJWlFQd0V6ZEZidWpiRDlqZFNObVpiZHhKUnpiR1NQV3V4a1dlQnJqSVBDWlFlQ212RTJXWE52UksyQ3Q4c3hPS2VJTmx3NFBxRmVicktrU3NUZm9JYXJYSVJnRm1XWXhwNWRmZVg5ZmZFeDBKa09CQ0V3a2dvdTBVdTI5Qi0tcFdMc0tEcjN5YnJvZkthc25POVlLbjNJYzA1SF9NQXEySnRUTVBIcnowak9SNzR4c1VTM2VLLTNBeS12cUtqaXJOeEFR?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T16:40:55+01:00",
+      "date": "2026-12-04"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-15T12:32:50.102747+01:00",
+  "updated_at": "2026-12-15T12:40:58.522299+01:00",
   "count": 6,
   "articles": [
     {
@@ -12,17 +12,6 @@
       "source": "Lavoro e Diritti",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-03T14:41:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "28190c425182e486",
-      "title": "Frontalieri con figli, dal 2027 scende il netto in busta paga. Chi pagherà davvero di più?",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQU5MTTcwbUhEcERRbjJVQUpfTHI4TFlJbGZNUW9xbzZmVUw0ZGQ3VnVnRjRUZFg3SFZ4Tmcxa3RfRjZtTzFRMWR4Q0JWWnhUbjhOMlYzTjVkTnI2NlFLdWMtT19BZDQ5b2gtWDlmX0VGejBUQlFLVko1NEdGaVZuR1BfeTlmQWNoT0JST1JzU0YzbWZRSEs3cFV2N2dCTndHZTNHRXRtUEU0UQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-03T14:30:26+01:00",
       "date": "2026-12-03"
     },
     {
@@ -45,6 +34,17 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-03T10:25:38+01:00",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "28190c425182e486",
+      "title": "Frontalieri con figli, dal 2027 scende il netto in busta paga. Chi pagherà davvero di più?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQU5MTTcwbUhEcERRbjJVQUpfTHI4TFlJbGZNUW9xbzZmVUw0ZGQ3VnVnRjRUZFg3SFZ4Tmcxa3RfRjZtTzFRMWR4Q0JWWnhUbjhOMlYzTjVkTnI2NlFLdWMtT19BZDQ5b2gtWDlmX0VGejBUQlFLVko1NEdGaVZuR1BfeTlmQWNoT0JST1JzU0YzbWZRSEs3cFV2N2dCTndHZTNHRXRtUEU0UQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-03T09:00:00+01:00",
       "date": "2026-12-03"
     },
     {
