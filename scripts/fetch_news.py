@@ -1,6 +1,7 @@
 import hashlib
 import json
 import re
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from time import mktime
@@ -132,7 +133,7 @@ REMOVED_SOURCES = {
     "Il Sole 24 Ore \u00b7 Norme e Tributi",
 }
 
-# Esclude bandi, gare, temi solo societari, telefonia/tariffe commerciali e cronaca
+# Esclude bandi, gare, temi solo societari, telefonia/tariffe, sport e cronaca
 STRICT_EXCLUDE = re.compile(
     r"\b(bando di gara|procedura aperta|procedura negoziata|affidamento del servizio|"
     r"brokeraggio assicurativo|elenco cig|appalto|soggiorni invernali|soggiorni estivi|"
@@ -140,18 +141,24 @@ STRICT_EXCLUDE = re.compile(
     r"cassa integrazione|cigo|cigs|fondo di solidariet\u00e0|fondi di solidariet\u00e0|"
     r"transfer pricing|consolidato fiscale|fusione societaria|scissione|dogane|accise|"
     r"marittimi|pescatori|aziende agricole|omicidio|omicidi|ergastolo|delitto|rapina|"
-    r"incidente stradale|calciomercato|allarme bomba|traffico in tilt|code al valico|"
+    r"incidente stradale|allarme bomba|traffico in tilt|code al valico|"
     r"telefonia|tariffe|tariffa|giga|5g|sim dati|esim|iliad|vodafone|windtre|fastweb|"
     r"postemobile|kena|very mobile|coopvoce|smartphone|smartwatch|fibra ottica|banda larga|"
     r"pay tv|offerte mobile|offerte telefonia|migliori tariffe|a confronto|"
-    r"conto corrente|conti correnti|carta di credito|carte di credito|rc auto|bollo auto)\b",
+    r"conto corrente|conti correnti|carta di credito|carte di credito|rc auto|bollo auto|"
+    r"calcio|calciomercato|calciatore|calciatori|basket|pallacanestro|cestista|openjobmetis|"
+    r"hockey|ciclismo|ciclista|gran fondo|tennis|volley|pallavolo|nuoto|atletica|podismo|"
+    r"maratona|formula 1|motogp|serie a|serie b|serie c|serie d|champions league|"
+    r"campionato|classifica|playoff|playout|derby|allenatore|stadio|palazzetto|"
+    r"lugano fc|fc lugano|hc lugano|ambr\u00ec|varese calcio|pallacanestro varese|"
+    r"torneo|trofeo|medaglia|podio|coppa italia|gol|rigore|partita|sport|sportivo|sportiva|nba)\b",
     re.IGNORECASE,
 )
 
 # Acronimi CAF solo maiuscoli per evitare falsi positivi
 CAF_ACRONYMS = re.compile(r"\b(?:RED|CU|DSU|ISEE|IMU|TARI|ADI|SFL|RLI|SPID|CAF|NASPI)\b")
 
-# Tutti gli ambiti operativi CAF (730, Redditi, Forfettario, Contenzioso, INPS, Casa, Famiglia, Frontalieri)
+# Tutti gli ambiti operativi CAF
 CAF_SERVICES_KEYWORDS = re.compile(
     r"\b(730|modello 730|modello redditi|redditi pf|dichiarazione dei redditi|precompilata|"
     r"certificazione unica|irpef|detrazione|detrazioni|deduzione|deduzioni|"
@@ -171,11 +178,19 @@ CAF_SERVICES_KEYWORDS = re.compile(
     re.IGNORECASE,
 )
 
-FRONTALIERI_KEYWORDS = re.compile(
-    r"\b(frontalieri|frontaliere|frontalierato|imposta alla fonte|ristorni|"
-    r"tassa salute|tassa sulla salute|decreto omnibus|vecchi frontalieri|nuovi frontalieri|"
-    r"secondo pilastro|ii pilastro|lpp|avs|ladi|naspi|telelavoro|franchigia|"
-    r"figli a carico|ocst|scambio automatico|comuni di confine|doppie imposizioni)\b",
+# Per i frontalieri servono sia il tema frontalieri che il contesto fiscale/lavorativo
+FRONTALIERI_CORE = re.compile(
+    r"\b(frontalieri|frontaliere|frontalierato|imposta alla fonte|"
+    r"tassa salute|tassa sulla salute|ocst|ristorni)\b",
+    re.IGNORECASE,
+)
+
+FRONTALIERI_FISCAL = re.compile(
+    r"\b(fisco|fiscale|fiscali|tasse|tassa|tassazione|imposta|imposte|imposizione|"
+    r"irpef|730|redditi|franchigia|ristorni|lpp|secondo pilastro|ii pilastro|avs|"
+    r"pensione|pensioni|naspi|ladi|disoccupazione|telelavoro|smart working|figli a carico|"
+    r"deduzioni|detrazioni|decreto omnibus|vecchi frontalieri|nuovi frontalieri|"
+    r"scambio automatico|accordo|accordi|ocst|inps|agenzia delle entrate|sindacato|stipendio|busta paga)\b",
     re.IGNORECASE,
 )
 
@@ -184,12 +199,19 @@ HEADERS = {
 }
 
 
+def normalize_title(title: str) -> str:
+    no_accents = "".join(
+        ch for ch in unicodedata.normalize("NFKD", title.lower()) if not unicodedata.combining(ch)
+    )
+    return re.sub(r"[^a-z0-9]+", "", no_accents)
+
+
 def is_relevant(title: str, summary: str, caf_filter: bool = False, frontalieri_filter: bool = False) -> bool:
     text = f"{title} {summary}"
     if STRICT_EXCLUDE.search(text):
         return False
     if frontalieri_filter:
-        return bool(FRONTALIERI_KEYWORDS.search(text))
+        return bool(FRONTALIERI_CORE.search(text) and FRONTALIERI_FISCAL.search(text))
     if caf_filter:
         return bool(CAF_ACRONYMS.search(text) or CAF_SERVICES_KEYWORDS.search(text))
     return True
@@ -365,8 +387,13 @@ def main():
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     now_rome = datetime.now(ROME_TZ)
     fetched_articles = []
+    seen_titles = set()
 
-    fetched_articles.extend(fetch_ocst_frontalieri(now_rome))
+    for ocst_art in fetch_ocst_frontalieri(now_rome):
+        norm = normalize_title(ocst_art["title"])
+        if norm and norm not in seen_titles:
+            seen_titles.add(norm)
+            fetched_articles.append(ocst_art)
 
     for feed_cfg in FEEDS:
         print(f"Scaricamento: {feed_cfg['name']}...")
@@ -417,6 +444,11 @@ def main():
             ):
                 continue
 
+            norm = normalize_title(title)
+            if not norm or norm in seen_titles:
+                continue
+            seen_titles.add(norm)
+
             pub_dt = parse_date(entry)
             if pub_dt > now_rome + timedelta(hours=2):
                 pub_dt = now_rome
@@ -445,9 +477,23 @@ def main():
     for date_str, new_items in by_date.items():
         archive_file = ARCHIVE_DIR / f"{date_str}.json"
         existing = load_json(archive_file, {"date": date_str, "articles": []})
-        merged_map = {item["id"]: item for item in existing.get("articles", [])}
+        merged_map = {}
+        merged_titles = set()
+
+        # Inserisce prima i nuovi (gia deduplicati), poi integra i vecchi non duplicati
         for item in new_items:
+            n_t = normalize_title(item.get("title", ""))
             merged_map[item["id"]] = item
+            if n_t:
+                merged_titles.add(n_t)
+
+        for item in existing.get("articles", []):
+            n_t = normalize_title(item.get("title", ""))
+            if item["id"] in merged_map or (n_t and n_t in merged_titles):
+                continue
+            merged_map[item["id"]] = item
+            if n_t:
+                merged_titles.add(n_t)
 
         merged_list = sorted(merged_map.values(), key=lambda x: x["published_at"], reverse=True)
         save_json(
@@ -473,15 +519,29 @@ def main():
             continue
 
         cleaned_arts = []
+        day_seen_titles = set()
         changed = False
         for a in arts:
             if a.get("source") in REMOVED_SOURCES:
                 changed = True
                 continue
-            if a.get("category") != "Frontalieri":
+            if a.get("category") == "Frontalieri":
+                if a.get("source") != "OCST \u00b7 Frontalieri" and not is_relevant(
+                    a.get("title", ""), a.get("summary", ""), frontalieri_filter=True
+                ):
+                    changed = True
+                    continue
+            else:
                 if not is_relevant(a.get("title", ""), a.get("summary", ""), caf_filter=True):
                     changed = True
                     continue
+
+            n_t = normalize_title(a.get("title", ""))
+            if n_t and n_t in day_seen_titles:
+                changed = True
+                continue
+            if n_t:
+                day_seen_titles.add(n_t)
             cleaned_arts.append(a)
 
         if changed:
@@ -500,9 +560,23 @@ def main():
         elif idx < 20:
             frontalieri_extra.extend([a for a in arts if a.get("category") == "Frontalieri"])
 
-    unique_recent = {a["id"]: a for a in all_recent}
+    unique_recent = {}
+    recent_titles = set()
+    for a in sorted(all_recent, key=lambda x: x["published_at"], reverse=True):
+        n_t = normalize_title(a.get("title", ""))
+        if a["id"] in unique_recent or (n_t and n_t in recent_titles):
+            continue
+        unique_recent[a["id"]] = a
+        if n_t:
+            recent_titles.add(n_t)
+
     for f_art in sorted(frontalieri_extra, key=lambda x: x["published_at"], reverse=True)[:12]:
-        unique_recent.setdefault(f_art["id"], f_art)
+        n_t = normalize_title(f_art.get("title", ""))
+        if f_art["id"] in unique_recent or (n_t and n_t in recent_titles):
+            continue
+        unique_recent[f_art["id"]] = f_art
+        if n_t:
+            recent_titles.add(n_t)
 
     latest_sorted = sorted(unique_recent.values(), key=lambda x: x["published_at"], reverse=True)[:100]
 
