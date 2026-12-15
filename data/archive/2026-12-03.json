@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-15T11:18:29.529508+01:00",
-  "count": 14,
+  "updated_at": "2026-12-15T12:24:47.065343+01:00",
+  "count": 8,
   "articles": [
     {
       "id": "c6d87e96e93dcdb3",
@@ -81,28 +81,6 @@
       "date": "2026-12-03"
     },
     {
-      "id": "f49ad7253e35929f",
-      "title": "Aggiornamento dell’Archivio Comuni e Stati Esteri a seguito del cambio di denominazione del Comune di Camino in Camino Monferrato (AL) (risoluzione n. 47)",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506768/Risoluzionen.+47+cambio+denominazione+CAMINO_B482+del+3+dicembre+2026/222e3e8e-0101-6d2e-b626-e15c89b96073",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "717a18376db24d6c",
-      "title": "Interpello: Trattamento ai fini dell'imposta di bollo e di registro di un accordo di collaborazione concluso tra una Commissione di un Ministero e l'ASL. Articoli 8 del d.P.R. 26 ottobre 1972, n. 642 e 16...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+238_2026/49df749d-ed7a-a42b-1c28-c1694a96f8fc",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
       "id": "a70aa61cd3e521a4",
       "title": "Interpello: Spettanza del credito d'imposta per l'acquisto della ''prima casa'' in caso di alienazione temporalmente frazionata dell'immobile agevolato. Nota II–bis all'articolo 1 della tariffa, parte I,...",
       "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+237_2026/5f4c9ea5-e0fd-7969-4ede-aa915bb21651",
@@ -110,50 +88,6 @@
       "image": "",
       "source": "Agenzia Entrate · Normativa e Prassi",
       "category": "Agenzia Entrate",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "0a720aa1469f3d41",
-      "title": "Ferie non godute entro il 31 dicembre cosa controllare quali sono le sanzioni",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17559-ferie-non-godute-entro-il-31-dicembre-2026-controlli-e-sanzioni.html",
-      "summary": "Entro fine anno i dipendenti devono aver goduto almeno due settimane delle ferie maturate nel 2026. Scadenze, regole su maturazione, contributi e sanzioni per i datori di lavoro",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "06fc818ec62d7ea5",
-      "title": "Condono edilizio 2027 contributo straordinario per chiudere le vecchie pratiche",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4896-condono-edilizio-2027-contributo-straordinario-per-chiudere-le-vecchie-pratiche.html",
-      "summary": "Manovra 2027: allo studio un emendamento per sbloccare le domande di condono edilizio ancora pendenti. Previsto un contributo straordinario da pagare",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "1ad2962c67cc3ae9",
-      "title": "Testo unico IVA 2027 niente sanzioni per i vecchi riferimenti normativi in fattura",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4895-testo-unico-iva-2027-niente-sanzioni-per-i-vecchi-riferimenti-normativi-in-fattura.html",
-      "summary": "L’Agenzia delle Entrate chiarisce quando l’indicazione delle disposizioni previgenti in fattura e nei documenti contabili costituisce violazione meramente formale non sanzionabile",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-03T01:00:00+01:00",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "3d8f8dfa8eff2589",
-      "title": "Avvisi bonari e alle lettere di compliance stop per il mese di dicembre",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4891-avvisi-bonari-e-alle-lettere-di-compliance-stop-per-il-mese-di-dicembre.html",
-      "summary": "Dal 1° al 31 dicembre 2026 sospeso l’invio di alcune comunicazioni dell’Agenzia delle Entrate, salvo i casi di urgenza e indifferibilità. Restano ferme le scadenze dei versamenti.",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
       "published_at": "2026-12-03T01:00:00+01:00",
       "date": "2026-12-03"
     }

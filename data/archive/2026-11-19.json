@@ -1,7 +1,7 @@
 {
   "date": "2026-11-19",
-  "updated_at": "2026-12-11T10:17:52.622101+01:00",
-  "count": 2,
+  "updated_at": "2026-12-15T12:24:47.065343+01:00",
+  "count": 1,
   "articles": [
     {
       "id": "c051503f06cd8f28",
@@ -12,17 +12,6 @@
       "source": "MoneyMag.ch",
       "category": "Frontalieri",
       "published_at": "2026-11-19T18:21:00+01:00",
-      "date": "2026-11-19"
-    },
-    {
-      "id": "6fb10fab2353137b",
-      "title": "Nuova campagna di phishing per rubare i dati degli utenti. Online un falso sito dell’Agenzia delle entrate: ecco come difendersi (comunicato stampa)",
-      "url": "https://www.agenziaentrate.gov.it/portale/-/nuova-campagna-di-phishing-per-rubare-i-dati-degli-utenti.-online-un-falso-sito-dell-agenzia-delle-entrate-ecco-come-difendersi",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · News",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-11-19T01:00:00+01:00",
       "date": "2026-11-19"
     }
   ]
