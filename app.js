@@ -198,7 +198,7 @@ function initFeedbackModal() {
         });
         const data = await res.json();
         if (data.success) {
-          statusEl.textContent = "Grazie! La tua proposta \u00e8 stata inviata correttamente.";
+          statusEl.textContent = "Grazie! Il tuo messaggio \u00e8 stato inviato correttamente.";
           statusEl.className = "form-feedback";
           statusEl.hidden = false;
           form.reset();
@@ -211,7 +211,7 @@ function initFeedbackModal() {
         statusEl.hidden = false;
       } finally {
         submitBtn.disabled = false;
-        submitBtn.textContent = "Invia proposta";
+        submitBtn.textContent = "Invia messaggio";
       }
       return;
     }
@@ -595,7 +595,8 @@ async function loadArchiveDate(dateStr) {
 
 function updateThemeUI(theme) {
   document.documentElement.setAttribute("data-theme", theme);
-  els.themeToggle.textContent = theme === "dark" ? "Dark" : "Light";
+  // Mostra il tema verso cui si passa al clic
+  els.themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
 }
 
 async function init() {
