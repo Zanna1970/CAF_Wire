@@ -14,8 +14,8 @@ const SOURCE_COLORS = {
 };
 
 function getSourceColorIndex(sourceName) {
-  if (sourceName.startsWith("Agenzia Entrate")) return 0; // Blu unico per tutta Agenzia Entrate
-  if (sourceName.startsWith("INPS")) return 3;            // Verde Smeraldo unico per tutto INPS
+  if (sourceName.startsWith("Agenzia Entrate")) return 0;
+  if (sourceName.startsWith("INPS")) return 3;
   if (Object.prototype.hasOwnProperty.call(SOURCE_COLORS, sourceName)) {
     return SOURCE_COLORS[sourceName];
   }
@@ -240,6 +240,48 @@ function formatDayLabel(dateStr) {
   }).format(dt);
 }
 
+function formatDayParts(dateStr) {
+  if (!dateStr) return { day: "--", month: "", weekday: "", tag: "" };
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const dt = new Date(y, m - 1, d);
+  const day = String(d).padStart(2, "0");
+  const month = new Intl.DateTimeFormat("it-IT", { month: "short" })
+    .format(dt)
+    .replace(".", "")
+    .toUpperCase();
+  const weekday = new Intl.DateTimeFormat("it-IT", { weekday: "long" }).format(dt);
+
+  const now = new Date();
+  const todayStr = now.toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+  const yest = new Date(now);
+  yest.setDate(yest.getDate() - 1);
+  const yesterdayStr = yest.toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+
+  let tag = "";
+  if (dateStr === todayStr) tag = "Oggi";
+  else if (dateStr === yesterdayStr) tag = "Ieri";
+
+  return { day, month: `${month} ${y}`, weekday, tag };
+}
+
+function getArticleDateKey(art) {
+  if (art.date) return art.date;
+  if (art.published_at) return art.published_at.slice(0, 10);
+  return "Senza data";
+}
+
+function groupArticlesByDate(articles) {
+  const map = new Map();
+  articles.forEach((art) => {
+    const key = getArticleDateKey(art);
+    if (!map.has(key)) map.set(key, []);
+    map.get(key).push(art);
+  });
+  return Array.from(map.entries())
+    .sort((a, b) => b[0].localeCompare(a[0]))
+    .map(([date, items]) => ({ date, articles: items }));
+}
+
 async function fetchJson(path) {
   const res = await fetch(`${path}?v=${Date.now()}`);
   if (!res.ok) throw new Error(`Impossibile caricare ${path}`);
@@ -346,6 +388,48 @@ function createCardElement(art) {
   return card;
 }
 
+function createDaySectionElement(dateStr, articles) {
+  const section = document.createElement("section");
+  section.className = "day-section";
+
+  const aside = document.createElement("aside");
+  aside.className = "day-aside";
+  const sticky = document.createElement("div");
+  sticky.className = "day-sticky-card";
+
+  const parts = formatDayParts(dateStr);
+  if (parts.tag) {
+    const tagEl = document.createElement("span");
+    tagEl.className = "day-rel-tag";
+    tagEl.textContent = parts.tag;
+    sticky.appendChild(tagEl);
+  }
+
+  const numEl = document.createElement("span");
+  numEl.className = "day-num";
+  numEl.textContent = parts.day;
+
+  const monthEl = document.createElement("span");
+  monthEl.className = "day-month";
+  monthEl.textContent = parts.month;
+
+  const weekdayEl = document.createElement("span");
+  weekdayEl.className = "day-weekday";
+  weekdayEl.textContent = parts.weekday;
+
+  sticky.append(numEl, monthEl, weekdayEl);
+  aside.appendChild(sticky);
+
+  const cardsWrap = document.createElement("div");
+  cardsWrap.className = "day-cards";
+  articles.forEach((art) => {
+    cardsWrap.appendChild(createCardElement(art));
+  });
+
+  section.append(aside, cardsWrap);
+  return section;
+}
+
 function updateSentinel() {
   if (!els.sentinel) return;
 
@@ -393,8 +477,8 @@ function renderArticles() {
           : "Nessun preferito trovato con i filtri selezionati.";
       els.grid.appendChild(empty);
     } else {
-      filteredFavs.forEach((art) => {
-        els.grid.appendChild(createCardElement(art));
+      groupArticlesByDate(filteredFavs).forEach((sec) => {
+        els.grid.appendChild(createDaySectionElement(sec.date, sec.articles));
       });
     }
 
@@ -409,17 +493,8 @@ function renderArticles() {
     const filtered = sec.articles.filter(matchesFilters);
     if (filtered.length === 0) return;
 
-    if (sec.label) {
-      const divider = document.createElement("div");
-      divider.className = "day-divider";
-      divider.textContent = sec.label;
-      els.grid.appendChild(divider);
-    }
-
-    filtered.forEach((art) => {
-      els.grid.appendChild(createCardElement(art));
-      totalVisible++;
-    });
+    els.grid.appendChild(createDaySectionElement(sec.date, filtered));
+    totalVisible += filtered.length;
   });
 
   els.statusBar.textContent = `Visualizzate ${totalVisible} notizie su ${totalAvailable} caricate`;
@@ -458,11 +533,16 @@ async function loadNextArchiveDays() {
 
       checkedDays++;
       fresh.forEach((art) => state.loadedIds.add(art.id));
-      state.sections.push({
-        date: dateEntry.date,
-        label: formatDayLabel(dateEntry.date),
-        articles: fresh,
-      });
+
+      const existingSec = state.sections.find((s) => s.date === dateEntry.date);
+      if (existingSec) {
+        existingSec.articles.push(...fresh);
+      } else {
+        state.sections.push({
+          date: dateEntry.date,
+          articles: fresh,
+        });
+      }
 
       addedVisible += fresh.filter(matchesFilters).length;
     }
@@ -487,7 +567,7 @@ async function loadLatest() {
   if (token !== state.loadToken) return;
 
   const arts = data.articles || [];
-  state.sections = [{ date: null, label: null, articles: arts }];
+  state.sections = groupArticlesByDate(arts);
   state.loadedIds = new Set(arts.map((a) => a.id));
   state.nextDateIndex = 0;
 
@@ -503,7 +583,7 @@ async function loadArchiveDate(dateStr) {
   if (token !== state.loadToken) return;
 
   const arts = data.articles || [];
-  state.sections = [{ date: dateStr, label: formatDayLabel(dateStr), articles: arts }];
+  state.sections = [{ date: dateStr, articles: arts }];
   state.loadedIds = new Set(arts.map((a) => a.id));
 
   const idx = state.dates.findIndex((d) => d.date === dateStr);
