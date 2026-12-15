@@ -30,9 +30,9 @@
           <nav class="header-menu" aria-label="Menu principale">
             <button id="open-about" class="menu-item" type="button" title="Informazioni sull'autore">About me</button>
             <span class="menu-sep" aria-hidden="true"></span>
-            <button id="open-feedback" class="menu-item" type="button" title="Proponi modifiche o nuove fonti">Proposte</button>
+            <button id="open-feedback" class="menu-item" type="button" title="Scrivimi per proposte o nuove fonti">Scrivimi!</button>
             <span class="menu-sep" aria-hidden="true"></span>
-            <button id="theme-toggle" class="menu-item" type="button" title="Passa tra Dark e Light">Dark</button>
+            <button id="theme-toggle" class="menu-item" type="button" title="Cambia tema">Light</button>
           </nav>
         </div>
       </div>
@@ -96,12 +96,12 @@
     </div>
   </div>
 
-  <!-- Finestra Proposte e Nuove Fonti -->
+  <!-- Finestra Scrivimi! -->
   <div id="feedback-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="feedback-title" hidden>
     <div class="modal-card">
       <div class="modal-header">
         <div>
-          <h2 id="feedback-title">Proposte e Nuove Fonti</h2>
+          <h2 id="feedback-title">Scrivimi!</h2>
           <p class="modal-subtitle">Suggerisci una modifica al sito oppure un nuovo ente o portale da seguire.</p>
         </div>
         <button id="close-feedback" class="modal-close" type="button" aria-label="Chiudi finestra">&times;</button>
@@ -123,8 +123,8 @@
         </label>
 
         <label class="field-label">
-          <span>Link della fonte o descrizione della proposta</span>
-          <textarea id="fb-message" rows="4" required placeholder="Incolla il link del sito/feed che vorresti aggiungere oppure descrivi la modifica..."></textarea>
+          <span>Link della fonte o descrizione del messaggio</span>
+          <textarea id="fb-message" rows="4" required placeholder="Incolla il link del sito/feed che vorresti aggiungere oppure scrivimi la tua proposta..."></textarea>
         </label>
 
         <div id="fb-status" class="form-feedback" hidden></div>
@@ -133,7 +133,7 @@
           <a id="fb-github-link" class="github-alt-link" href="https://github.com/Zanna1970/CAF_Wire/issues" target="_blank" rel="noopener noreferrer">
             Vedi proposte su GitHub &#8599;
           </a>
-          <button id="fb-submit" class="btn-primary" type="submit">Invia proposta</button>
+          <button id="fb-submit" class="btn-primary" type="submit">Invia messaggio</button>
         </div>
       </form>
     </div>
