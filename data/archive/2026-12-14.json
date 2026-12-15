@@ -1,8 +1,107 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T09:02:10.871754+01:00",
-  "count": 60,
+  "updated_at": "2026-12-15T03:16:13.686028+01:00",
+  "count": 71,
   "articles": [
+    {
+      "id": "1208e2ec23576035",
+      "title": "Calendario Legge di Bilancio 2027: alla Camera il 18 e al Senato il 28 dicembre",
+      "url": "https://www.pmi.it/impresa/normativa/281376/legge-di-bilancio-iter-calendario.html",
+      "summary": "Iter di approvazione della Manovra 2027: esame degli emendamenti in commissione Bilancio, votazioni alla Camera prima di Natale e al Senato dal 28 dicembre.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T18:30:20+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "f10044c126ecb281",
+      "title": "Assegno di inclusione dicembre 2026, al via i pagamenti di metà mese: a chi spettano",
+      "url": "https://www.lavoroediritti.com/soldi-e-diritti/assegno-inclusione-dicembre-2026-pagamenti-meta-mese",
+      "summary": "Prendono il via i pagamenti di metà dicembre dell’Assegno di inclusione (ADI). La data ufficiale indicata dall’INPS è quella di martedì 15 dicembre 2026, ma, come accade abitualmente per questa prestazione, gli accrediti sono attesi già da lunedì 14...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/assegno-inclusione-dicembre-2026-ricarica-meta-mese-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T13:57:06+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "095942676ed7628f",
+      "title": "Bonus tredicesima pensionati: 155 euro negati anche sotto il minimo",
+      "url": "https://www.pmi.it/economia/lavoro/319465/bonus-tredicesima-pensionati.html",
+      "summary": "Il bonus Natale può saltare anche con pensioni basse e redditi in regola: le esclusioni INPS, i casi particolari e le procedure per recuperare le somme spettanti.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T13:33:33+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "5baf0c02a1b6ef23",
+      "title": "Vendite online dei privati, nuove soglie UE per i controlli fiscali",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/404603/guadagni-vendite-private-online-tracciamento-e-controlli.html",
+      "summary": "Accordo UE per ridurre le segnalazioni fiscali delle vendite su Vinted, eBay e altri marketplace: le soglie attuali e future, gli obblighi IRPEF e IVA.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T12:14:38+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "f456bb5a66f6ff36",
+      "title": "Recupero ritenute IRPEF in F24: scadenze, codici tributo e compensazioni",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/483827/recupero-ritenute-irpef-f24.html",
+      "summary": "Conguagli fiscali 2026 entro il 1° marzo 2027: calendario versamenti, esempi F24 con i codici tributo 1627, 6781 e 1704 e crediti nel modello 770.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T12:02:33+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "7631a505be9535e3",
+      "title": "Riscatto congedo malattie oncologiche: contributi volontari solo con domanda durante l’assenza",
+      "url": "https://www.pmi.it/economia/lavoro/502450/riscatto-congedo-malattie-oncologiche-gravi-patologie.html",
+      "summary": "Riscatto del congedo fino a 24 mesi o contributi volontari: la circolare INPS 121/2026 fissa domanda, calcolo al 33% e scadenze trimestrali dei versamenti",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T11:29:51+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "15e24672356981ab",
+      "title": "Manovra 2027, emendamenti: intesa sul condono, ora si decide su pensioni e sanità",
+      "url": "https://www.pmi.it/impresa/normativa/504322/emendamenti-legge-di-bilancio.html",
+      "summary": "Emendamenti alla Manovra 2027: dal 15 dicembre riprende il voto in commissione Bilancio. Il Governo ha già chiesto di cancellare lo spalma crediti Superbonus",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T10:41:27+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "dcb13822e57b611d",
+      "title": "Osservatorio Welfare 2026: fringe benefit in prima linea contro il carovita",
+      "url": "https://www.pmi.it/impresa/business-e-project-management/505525/fringe-benefit-e-buoni-acquisto-osservatorio-welfare-edenred.html",
+      "summary": "Secondo l'Osservatorio Welfare 2026 di Edenred Italia i fringe benefit valgono il 55% del credito welfare utilizzato dai dipendenti, più del triplo rispetto al 2017, in un anno segnato dalle rinunce per il carovita.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T10:00:07+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "3094568f2be87e5e",
+      "title": "Pensione unica contributiva CNPADC anche con fatturato sotto soglia",
+      "url": "https://www.pmi.it/economia/lavoro/esperto/505092/pensione-unica-contributiva-cnpadc-fatturato-minimo.html",
+      "summary": "Mi sono iscritto alla Cassa Nazionale di Previdenza e Assistenza dei Dottori Commercialisti nel 2023 con le agevolazioni previste per iscritti over 35 (art.8 c.6 del regolamento). In questi anni ho fatturato meno di quanto previsto dall’art.5 del...",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T09:27:22+01:00",
+      "date": "2026-12-14"
+    },
     {
       "id": "1e1fcab6206362a5",
       "title": "Contributi figurativi per maternit fuori dal lavoro la domanda online passo per passo",
@@ -661,6 +760,28 @@
       "source": "Eco Risveglio",
       "category": "Frontalieri",
       "published_at": "2026-12-14T05:05:00+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "8b463ec41ebf11cc",
+      "title": "Interpello: Scissione parziale non proporzionale e asimmetrica a favore di società immobiliari riconducibili a distinti rami familiari – Assenza di abuso – Articolo 173 del TUIR, articolo 2, terzo comma,...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+247_2026/5ad38906-7adc-4b1b-3c67-3571f29b8b2b",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-14T01:00:00+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "9a841984d1e1dc76",
+      "title": "Interpello: Decadenza dall'esenzione dall'imposta sulle successioni e donazioni fruita per il trasferimento delle quote di controllo di una Holding al discendente – Irrilevanza della cessione, da parte di...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+246_2026/0ca4f4c2-ea6f-1303-62ac-91b888cec171",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-14T01:00:00+01:00",
       "date": "2026-12-14"
     }
   ]
