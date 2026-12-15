@@ -49,38 +49,43 @@ FEEDS = [
         "frontalieri_filter": True,
     },
 
-    # Agenzia delle Entrate (Sito Ufficiale)
+    # Agenzia delle Entrate (Sito Ufficiale - filtrata sui servizi CAF)
     {
         "name": "Agenzia Entrate \u00b7 News",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=79b071d0-a537-4a3d-86cc-7a7d5a36f2a9",
         "category": "Agenzia Entrate",
         "max_items": 15,
+        "caf_filter": True,
     },
     {
         "name": "Agenzia Entrate \u00b7 Normativa e Prassi",
         "url": "https://www.agenziaentrate.gov.it/portale/c/portal/rss/entrate?idrss=0753fcb1-1a42-4f8c-f40d-02793c6aefb4",
         "category": "Agenzia Entrate",
         "max_items": 15,
+        "caf_filter": True,
     },
 
-    # INPS & Ministero del Lavoro (Siti Ufficiali)
+    # INPS & Ministero del Lavoro (Siti Ufficiali - filtrati sui servizi CAF)
     {
         "name": "INPS \u00b7 News",
         "url": "https://www.inps.it/it/it.rss.news.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
+        "caf_filter": True,
     },
     {
         "name": "INPS \u00b7 Circolari",
         "url": "https://www.inps.it/it/it.rss.circolari.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
+        "caf_filter": True,
     },
     {
         "name": "INPS \u00b7 Messaggi",
         "url": "https://www.inps.it/it/it.rss.messaggi.xml",
         "category": "INPS & Lavoro",
         "max_items": 15,
+        "caf_filter": True,
     },
     {
         "name": "INPS \u00b7 Comunicati",
@@ -97,7 +102,7 @@ FEEDS = [
         "caf_filter": True,
     },
 
-    # Fisco & Prassi (solo testate 100% gratuite, senza paywall)
+    # Fisco & Prassi (solo testate 100% gratuite, filtrate sui servizi CAF)
     {
         "name": "FISCOeTASSE",
         "url": "https://www.fiscoetasse.com/feed",
@@ -127,28 +132,38 @@ REMOVED_SOURCES = {
     "Il Sole 24 Ore \u00b7 Norme e Tributi",
 }
 
-INTERNAL_OR_OFFTOPIC = re.compile(
+# Esclude bandi, gare, temi solo societari/aziendali e cronaca
+STRICT_EXCLUDE = re.compile(
     r"\b(bando di gara|procedura aperta|procedura negoziata|affidamento del servizio|"
     r"brokeraggio assicurativo|elenco cig|appalto|soggiorni invernali|soggiorni estivi|"
-    r"case del maestro|omicidio|omicidi|ergastolo|delitto|rapina|aggressione|"
+    r"case del maestro|borse di studio|concorso pubblico|concorsi pubblici|"
+    r"cassa integrazione|cigo|cigs|fondo di solidariet\u00e0|fondi di solidariet\u00e0|"
+    r"transfer pricing|consolidato fiscale|fusione societaria|scissione|dogane|accise|"
+    r"marittimi|pescatori|aziende agricole|omicidio|omicidi|ergastolo|delitto|rapina|"
     r"incidente stradale|calciomercato|allarme bomba|traffico in tilt|code al valico)\b",
     re.IGNORECASE,
 )
 
-CAF_KEYWORDS = re.compile(
-    r"\b(730|modello 730|modello redditi|redditi|precompilata|certificazione unica|cu\b|"
-    r"isee|dsu|red|icric|iclav|accas|imu|tari|tasi|catasto|visura|catastale|"
-    r"successione|successioni|donazione|locazione|locazioni|affitto|affitti|"
-    r"cedolare secca|canone concordato|irpef|detrazione|detrazioni|deduzione|deduzioni|"
-    r"bonus|assegno unico|assegno di inclusione|adi\b|sfl\b|naspi|dis-coll|discoll|"
-    r"pensione|pensioni|ape sociale|opzione donna|quota 103|invalidit\u00e0|legge 104|"
-    r"caregiver|f24|ravvedimento|scadenza|scadenze|proroga|circolare|risoluzione|"
-    r"provvedimento|interpello|agenzia delle entrate|inps|caf|intermediari|"
-    r"visto di conformit\u00e0|rottamazione|cartella|cartelle|riscossione|forfettario|"
-    r"partita iva|familiari a carico|spese sanitarie|ristrutturazione|ecobonus|"
-    r"superbonus|sismabonus|bonus mobili|welfare|fringe benefit|lavoro domestico|"
-    r"colf|badanti|tredicesima|legge di bilancio|manovra|aliquota|aliquote|"
-    r"frontalieri|frontaliere|carta dedicata a te|assegno sociale)\b",
+# Acronimi CAF solo maiuscoli per evitare falsi positivi
+CAF_ACRONYMS = re.compile(r"\b(?:RED|CU|DSU|ISEE|IMU|TARI|ADI|SFL|RLI|SPID|CAF|NASPI)\b")
+
+# Tutti gli ambiti operativi CAF (730, Redditi, SAPI, Contenzioso, INPS, Casa, Famiglia, Frontalieri)
+CAF_SERVICES_KEYWORDS = re.compile(
+    r"\b(730|modello 730|modello redditi|redditi pf|dichiarazione dei redditi|precompilata|"
+    r"certificazione unica|irpef|detrazione|detrazioni|deduzione|deduzioni|"
+    r"familiari a carico|spese sanitarie|ristrutturazione|ecobonus|superbonus|sismabonus|"
+    r"bonus mobili|barriere architettoniche|bonus casa|forfettario|regime forfettario|"
+    r"lavoratori autonomi|partite iva|partita iva|contenzioso tributario|cartella esattoriale|"
+    r"cartelle esattoriali|rottamazione|definizione agevolata|avviso bonario|controllo formale|"
+    r"f24|ravvedimento|visto di conformit\u00e0|isee|dsu|bonus sociali|bonus sociale|bonus bollette|"
+    r"carta dedicata a te|assegno di inclusione|supporto per la formazione|campagna red|modello red|"
+    r"icric|iclav|accas|acc\.as|assegno unico|bonus nido|bonus nuovi nati|assegno sociale|"
+    r"invalidit\u00e0 civile|legge 104|caregiver|pensione|pensioni|ape sociale|opzione donna|dis-coll|"
+    r"imu|tari|cedolare secca|canone concordato|contratto di locazione|contratti di locazione|"
+    r"locazione|locazioni|affitti brevi|modello rli|catasto|visura|visure|voltura|volture|"
+    r"variazione immobiliare|prima casa|successione|successioni|lavoro domestico|"
+    r"colf|badante|badanti|baby sitter|governanti|spid|firma elettronica|"
+    r"assistenza fiscale|frontalieri|frontaliere)\b",
     re.IGNORECASE,
 )
 
@@ -167,12 +182,12 @@ HEADERS = {
 
 def is_relevant(title: str, summary: str, caf_filter: bool = False, frontalieri_filter: bool = False) -> bool:
     text = f"{title} {summary}"
-    if INTERNAL_OR_OFFTOPIC.search(text):
+    if STRICT_EXCLUDE.search(text):
         return False
     if frontalieri_filter:
         return bool(FRONTALIERI_KEYWORDS.search(text))
-    if caf_filter and not CAF_KEYWORDS.search(text):
-        return False
+    if caf_filter:
+        return bool(CAF_ACRONYMS.search(text) or CAF_SERVICES_KEYWORDS.search(text))
     return True
 
 
@@ -453,8 +468,20 @@ def main():
         if not arts:
             continue
 
-        cleaned_arts = [a for a in arts if a.get("source") not in REMOVED_SOURCES]
-        if len(cleaned_arts) != len(arts):
+        # Pulizia retroattiva degli articoli non attinenti ai servizi CAF
+        cleaned_arts = []
+        changed = False
+        for a in arts:
+            if a.get("source") in REMOVED_SOURCES:
+                changed = True
+                continue
+            if a.get("category") != "Frontalieri":
+                if not is_relevant(a.get("title", ""), a.get("summary", ""), caf_filter=True):
+                    changed = True
+                    continue
+            cleaned_arts.append(a)
+
+        if changed:
             arts = cleaned_arts
             day_data["articles"] = arts
             day_data["count"] = len(arts)
