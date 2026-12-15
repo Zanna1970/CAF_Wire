@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-15T12:24:47.065343+01:00",
-  "count": 22,
+  "updated_at": "2026-12-15T12:32:50.102747+01:00",
+  "count": 20,
   "articles": [
     {
       "id": "9140c3b44a0002e5",
@@ -48,17 +48,6 @@
       "date": "2026-12-10"
     },
     {
-      "id": "8e844844a12e0b8b",
-      "title": "CA Vita Pensione Smart: il nuovo PIP con tariffa agevolata per i giovani",
-      "url": "https://www.pmi.it/finanza/risparmio/505056/ca-vita-pensione-smart.html",
-      "summary": "Il piano individuale pensionistico di Crédit Agricole combina gestione separata e fondi Amundi, con investimenti modulabili per età e coperture assicurative.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T09:54:44+01:00",
-      "date": "2026-12-10"
-    },
-    {
       "id": "06f475f8867a99a3",
       "title": "Rendita catastale aggiornata dopo il Superbonus: saldo IMU a conguaglio",
       "url": "https://www.pmi.it/impresa/contabilita-e-fisco/esperto/505224/variazione-rendita-catastale-saldo-imu.html",
@@ -78,17 +67,6 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-10T09:31:25+01:00",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "5a25de0d910c996d",
-      "title": "Sconti in bolletta 2027: tetto al gas e nuovo decreto da 2,5 miliardi",
-      "url": "https://www.pmi.it/impresa/normativa/505508/decreto-bollette-2027.html",
-      "summary": "Sconti bollette 2027: quanto si risparmia sulla luce con il tetto al gas, chi ha lo sconto ISEE fino a 60 euro e quali tariffe di rete vuole tagliare il Governo",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-10T08:57:58+01:00",
       "date": "2026-12-10"
     },
     {
