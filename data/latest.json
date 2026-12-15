@@ -1,16 +1,49 @@
 {
-  "updated_at": "2026-12-15T03:16:13.686028+01:00",
-  "count": 94,
+  "updated_at": "2026-12-15T11:18:29.529508+01:00",
+  "count": 100,
   "articles": [
     {
       "id": "485218b67d4f1da3",
-      "title": "Sicurezza lavoro accesso al DVR senza RLS squadre antincendio e mezzi navali",
+      "title": "Sicurezza lavoro accesso al DVR formazione antincendio e mezzi navali",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4935-sicurezza-lavoro-dvr-senza-rls-squadre-antincendio-e-mezzi-navali.html",
       "summary": "Nell'Interpello Sicurezza 6 2026 si precisa chi può consultare il DVR se manca il RLS, come si designano gli addetti antincendio e il valore del DVR dei lavoratori nautici",
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-15T03:16:22.937268+01:00",
+      "published_at": "2026-12-15T11:18:35.965937+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "98cd20065613e50e",
+      "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17573-crisi-dimpresa-come-ottenere-la-sospensione-della-cartella-esattoriale.html",
+      "summary": "Tutela cautelare tributaria ex art. 47 del D.Lgs. 546/1992 per evitare pignoramenti e blocco dei pagamenti prima dell’attivazione delle misure protettive del Codice della crisi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T11:18:35.965379+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "19f80558eda6dd4d",
+      "title": "Patto di famiglia e holding partecipazione ceduta e esenzione donazione",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4939-patto-di-famiglia-e-holding-partecipazione-ceduta-e-esenzione-donazione.html",
+      "summary": "Patto di famiglia e holding: la cessione di partecipazioni non fa perdere l'esenzione sulla donazione",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T11:18:35.964890+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "b2dd426d35db4e7b",
+      "title": "Start up e PMI innovative incentivo fiscale del 30 prorogato fino al 2031",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4941-start-up-e-pmi-innovative-incentivo-fiscale-del-30-prorogato-fino-al-2031.html",
+      "summary": "Ok della Commissione europea alla proroga dell’agevolazione fiscale per gli investimenti in start up e PMI innovative, con efficacia retroattiva dal 17 giugno 2026",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T11:18:35.964642+01:00",
       "date": "2026-12-15"
     },
     {
@@ -21,7 +54,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:20.945064+01:00",
+      "published_at": "2026-12-15T11:18:34.152248+01:00",
       "date": "2026-12-15"
     },
     {
@@ -32,7 +65,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:20.944904+01:00",
+      "published_at": "2026-12-15T11:18:34.152098+01:00",
       "date": "2026-12-15"
     },
     {
@@ -43,7 +76,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:20.708793+01:00",
+      "published_at": "2026-12-15T11:18:33.962200+01:00",
       "date": "2026-12-15"
     },
     {
@@ -54,7 +87,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:19.812456+01:00",
+      "published_at": "2026-12-15T11:18:33.906142+01:00",
       "date": "2026-12-15"
     },
     {
@@ -65,7 +98,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:19.812410+01:00",
+      "published_at": "2026-12-15T11:18:33.906095+01:00",
       "date": "2026-12-15"
     },
     {
@@ -76,7 +109,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:19.812365+01:00",
+      "published_at": "2026-12-15T11:18:33.906047+01:00",
       "date": "2026-12-15"
     },
     {
@@ -87,7 +120,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:19.812314+01:00",
+      "published_at": "2026-12-15T11:18:33.905996+01:00",
       "date": "2026-12-15"
     },
     {
@@ -98,7 +131,106 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-15T03:16:19.812217+01:00",
+      "published_at": "2026-12-15T11:18:33.905905+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "1a70c0edc1c1ac12",
+      "title": "Manovra 2027, Governo: credito Design e contributi alle PMI per AI e Cybersecurity",
+      "url": "https://www.pmi.it/impresa/normativa/505789/contributi-ai-cybersecurity-pmi-credito-design.html",
+      "summary": "Gli emendamenti del Governo stanziano in tutto 115 milioni di euro per agevolazioni destinate alla digitalizzazione delle PMI e un contributo per l'emittenza tv.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T08:58:30+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "ade4074970ad641a",
+      "title": "L'intervista - Fabrizio Besnati, il varesino che scova i talenti del basket per i Los Angeles Clippers - Sport - Varese News",
+      "url": "https://www.varesenews.it/2026/12/fabrizio-besnati-il-varesino-che-scova-i-talenti-del-basket-per-i-los-angeles-clippers/2769400/",
+      "summary": "Dalle giovanili con la Pallacanestro Varese al ruolo di direttore dello scouting internazionale per la franchigia NBA: \"Ho base in Serbia dal 2003, ho preferito l'Europa agli USA. Le nuove regole del college hanno cambiato il lavoro\"",
+      "image": "https://www.varesenews.it/photogallery_new/images/2026/12/fabrizio-besnati-basket-2230240.610x431.jpg",
+      "source": "VareseNews · Frontalieri",
+      "category": "Frontalieri",
+      "published_at": "2026-12-15T08:34:10+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "5de8f86f819ab075",
+      "title": "Rottamazione tributi locali: ultimo giorno per presentare domanda",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/501130/domanda-rottamazione-tributi-locali.html",
+      "summary": "Scade oggi il termine per aderire alla rottamazione di IMU, TARI, bollo auto e multe degli enti aderenti: procedura online, integrazioni e assistenza CAF.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T07:30:15+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "278f0866b43333be",
+      "title": "Startup innovative, torna il bonus 30% per chi ha investito dal 17 giugno",
+      "url": "https://www.pmi.it/finanza/investimenti-pmi/459645/startup-innovative-bonus-30.html",
+      "summary": "Startup innovative e PMI innovative: l'UE proroga detrazione IRPEF e deduzione IRES del 30% fino al 2031. Il confronto con il 65% e chi è escluso",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T07:30:07+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "c685e56fe87beb52",
+      "title": "Trattenuta Fondo Credito sulla pensione: quando scatta il conguaglio",
+      "url": "https://www.pmi.it/economia/lavoro/esperto/505118/trattenuta-fondo-credito-pensione-conguaglio.html",
+      "summary": "Vorrei sapere perché e a cosa è dovuta questa trattenuta di ben 200 € che mi sono trovato sul cedolino pensione di dicembre 2026.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T07:00:55+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "0c6557ab77cb4a7b",
+      "title": "Saldo IMU in scadenza il 16 dicembre, come si calcola e paga la tassa 2026",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/386452/imu-guida-in-10-passi.html",
+      "summary": "La formula con rendita rivalutata, coefficienti catastali ed esempio pratico per calcolare il saldo in scadenza il 16 dicembre, tra esenzioni e novità 2026.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T06:39:01+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "9cb1aef05140315b",
+      "title": "Accertamento delle medie dei cambi delle valute estere relative al mese di novembre 2026 (provvedimento)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506760/Provvedimento+cambi+valute+estere+novembre+2026+-+Per+pubblicazione/5ef0cfcd-ebae-20ff-ccba-80ad72fa74e2",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-15T01:00:00+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "dee498397b858b75",
+      "title": "Modifiche al Provvedimento del Direttore dell’Agenzia delle entrate n. 39069 del 9 febbraio 2021, recante comunicazione all’Anagrafe tributaria dei dati relativi alle spese per la frequenza scolastica, ai...",
+      "url": "https://www.agenziaentrate.gov.it/portale/provvedimento-del-14/12/2026",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-15T01:00:00+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "4ac05bc5a7acc639",
+      "title": "Modalità di riversamento all’Erario dell’acconto dell’imposta sul valore aggiunto del mese di dicembre 2026 (provvedimento)",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10556222/AGEDC001_427045_2026_3103.pdf+Provvedimento+del+14+dicembre+2026+-+Acconto+Iva/c298eea9-94f4-4a37-b937-1f62cf76bffc",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-15T01:00:00+01:00",
       "date": "2026-12-15"
     },
     {
@@ -969,72 +1101,6 @@
       "category": "Frontalieri",
       "published_at": "2026-12-07T03:16:32+01:00",
       "date": "2026-12-07"
-    },
-    {
-      "id": "b6f8bff52c24bccd",
-      "title": "Imposta alla fonte, dal 2027 niente deduzioni per figli ai nuovi frontalieri: 9 milioni in più per Cantone e Comuni",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZGEzX05tZ3NMVlRDZ2t2U3lCdHhtcEowUEZMd0VIUk9Ga2hqYjhobDFmU045dmlvQzJIcXNwMklRYWxERXlSSXduTXVMNU5OM1lBRUltNEJiQVRFeVUxVnZwYzF3NUlaUmtIYXBUR29naGV5dERWZ0FNVktuQQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "MoneyMag.ch",
-      "category": "Frontalieri",
-      "published_at": "2026-12-06T14:37:00+01:00",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "b6c462f180b0cff7",
-      "title": "M5S su ristorni frontalieri",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03c213dGVfcExBWGxjYmxyQnQ3SnZUSUhZZmxPNlk5V1JvVlZyZV9Yd0Y5emF0Q25meHljVnI4WDRXcGVrZjVCY0xQakdWa1poM0pPNlNFeExfS1hsUFg5Unp3Ql9NNFFTVUtWamltR1dOQVB0bUZVazZ5UdIBfEFVX3lxTFBCQkJVb2psMmgzV3VUNG1NMjVCN250NjRHdkU1SFVTYXd3ekNoWnNRTGx0MEtraXFSeloyVVhXQ3dIVU9ad3RUODZxZVl2YXNSR1ZmaFNOdUhuX2pqVm80ai1pbnRVREROOG0xZENQbUFDWjM4LTJBRnpYYVM?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Verbania Notizie",
-      "category": "Frontalieri",
-      "published_at": "2026-12-06T08:01:00+01:00",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "d669465b922e47fd",
-      "title": "Frontalieri con figli a carico, «il Ticino vuole togliere le deduzioni». Dal M5S un’interrogazione in Regione",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcE1BNm9zV29uN29yLS1jbTltYWdFYXI4T2VMZGVtdjJGcUZlbU5GLXRFTk41ZzEwcGs0bnRmQkp4eHFJZTQwTV8wTjVQZ1k5MHNDZVROLV85cHhMOUFQY1lVZGMwM3NKWkFyM3FCNl8xTGZHdDg3WklSdGozdzRDSE45U1hDUlphekQ5VU9TR3Bwdk5fTmY2Y2lBd2hzS1JUM1pqQ0NjREx3Zi1IZWY0UHR6UlR6MmZWRHV6bW5FVFpuWW41eVk2NEl1UzF3QU9HeFJ5aml3MWZJclF4LWdIeW9sZTI?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Luino Notizie",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T08:47:43+01:00",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "f8b990eb4fd02572",
-      "title": "Taglio alle deduzioni e stangata per i frontalieri, M5S all’attacco: “Servono più tutele”",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONzk2VFl4a3RXZW5nNHZENGVTYWF2RWowTm1HeV9KZmVwcHZKa0FfdnI0ZFVqS2hrMFVrS0VNVzBpM2lJVkh1TmYyQXU4ekFtSWk3ZUo5dFpGYkhRc0pEU2plcWFnYnA0cHBmdzRSU2ZEQmpjZDFncms5OUZ4Qm5QZjJMZElHSU16Z2VoNFZhd01VeUtmQ1ZyYzhtQQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Il Giorno",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T02:00:00+01:00",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "14779a35429111ab",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkZLb2cwSmdlVmN1VXk3SnNhUXNlWVZURDJDb2VBZ0xJNTYxUnpvMlN1V0J1WEo4YXdQeml1cHptNlZtc1F5cmZPMDd0dkxYX19MRlNYS2NTd0ZoSWpOdjQySEhJMlhHOGI2cjRIMEhGSi1OZFhuWi02a1NpY3laSkE3cnhQMGFobGtpcmt1aXXSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "0458ba2462e1bd94",
-      "title": "Ticino e Lombardia a confronto: verso una lettera di intenti sui frontalieri e i ristorni",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGJoN0F2STZJeWowM0JxZFJwSXpfeE1SVWhXLXpjcy01cktXSENzTXVpV3Y1VUo0a0lxZy00eFpBRURMRk5GaEFOV09SNll0U2NITG1QZU1NM0tRekd3TGUtd1dBdzRmOG9KeHNOelJQU2NGNTJEQ2RqdEthSWtCOHlUMExBdjhmMm9UWGFWN25FYk5EanfSAZYBQVVfeXFMUDhiaDdBdkk2SXlqMDNCcWRScEl6X3hNUlVoVy16Y3MtNXJLV0hDc011aVd2NVVKNGtJcWctNHhaQUVETEZORmhBTldPUjZZdFNjSExtUGVNTTNLUXpHd0xlLXdXQXc0ZjhvSnhzTnpSUFNjRjUyRENkanRLYUlrQjh5VDBMQXY4ZjJvVFhhVjduRWJORGp3?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-05T00:00:38+01:00",
-      "date": "2026-12-05"
     }
   ]
 }
