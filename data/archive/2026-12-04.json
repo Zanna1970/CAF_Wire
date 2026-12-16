@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-16T09:42:12.438416+01:00",
+  "updated_at": "2026-12-16T18:26:22.072143+01:00",
   "count": 25,
   "articles": [
     {
@@ -158,17 +158,6 @@
       "date": "2026-12-04"
     },
     {
-      "id": "4985a483e7e3ff31",
-      "title": "Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDNTUHlSLTByYXRkX3dIdWNJTEJJWlFQd0V6ZEZidWpiRDlqZFNObVpiZHhKUnpiR1NQV3V4a1dlQnJqSVBDWlFlQ212RTJXWE52UksyQ3Q4c3hPS2VJTmx3NFBxRmVicktrU3NUZm9JYXJYSVJnRm1XWXhwNWRmZVg5ZmZFeDBKa09CQ0V3a2dvdTBVdTI5Qi0tcFdMc0tEcjN5YnJvZkthc25POVlLbjNJYzA1SF9NQXEySnRUTVBIcnowak9SNzR4c1VTM2VLLTNBeS12cUtqaXJOeEFR?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "VareseNews",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:40:55+01:00",
-      "date": "2026-12-04"
-    },
-    {
       "id": "77e7396d5d0ba78e",
       "title": "Milano - Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti - - Varese News",
       "url": "https://www.varesenews.it/2026/12/regione-lombardia-e-canton-ticino-al-lavoro-sui-ristorni-drei-frontalieri-presto-una-lettera-di-intenti/2760271/",
@@ -230,6 +219,17 @@
       "summary": "",
       "image": "",
       "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T09:00:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "4985a483e7e3ff31",
+      "title": "Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDNTUHlSLTByYXRkX3dIdWNJTEJJWlFQd0V6ZEZidWpiRDlqZFNObVpiZHhKUnpiR1NQV3V4a1dlQnJqSVBDWlFlQ212RTJXWE52UksyQ3Q4c3hPS2VJTmx3NFBxRmVicktrU3NUZm9JYXJYSVJnRm1XWXhwNWRmZVg5ZmZFeDBKa09CQ0V3a2dvdTBVdTI5Qi0tcFdMc0tEcjN5YnJvZkthc25POVlLbjNJYzA1SF9NQXEySnRUTVBIcnowak9SNzR4c1VTM2VLLTNBeS12cUtqaXJOeEFR?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNews",
       "category": "Frontalieri",
       "published_at": "2026-12-04T09:00:00+01:00",
       "date": "2026-12-04"
