@@ -1,6 +1,6 @@
 {
   "date": "2026-11-16",
-  "updated_at": "2026-12-16T18:26:22.072143+01:00",
+  "updated_at": "2026-12-16T22:22:17.411937+01:00",
   "count": 4,
   "articles": [
     {
@@ -10,6 +10,17 @@
       "summary": "",
       "image": "",
       "source": "Lombardia Notizie Online",
+      "category": "Frontalieri",
+      "published_at": "2026-11-16T09:00:00+01:00",
+      "date": "2026-11-16"
+    },
+    {
+      "id": "bbc00f50a57d3927",
+      "title": "Ristorni: oltre 95 milioni per le zone lombarde di confine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3FuQnlYN1Ixa1ZNSG4wYVNKYnhvM1pEcjBsZEt2ZWM1UDhCT05PYk11NVN2bFVpakFrTTRybGZ5N0NWZGcxYmxaLUtMQ01jT29pdllCdVdUV0ZSSUkzaUhjbGlSZDlacGJ1UUJXaFlfT0ZOU25RYWtKSGZPSTcxOFY5NVY1MGhHa2F5ZUVWbDJHTDQ5?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Corriere del Ticino",
       "category": "Frontalieri",
       "published_at": "2026-11-16T09:00:00+01:00",
       "date": "2026-11-16"
@@ -32,17 +43,6 @@
       "summary": "",
       "image": "",
       "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-11-16T09:00:00+01:00",
-      "date": "2026-11-16"
-    },
-    {
-      "id": "0d374445b0278013",
-      "title": "Ristorni: oltre 95 milioni per le zone lombarde di confine",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTTBwdEQxN3NPb1FpNWlfNTF2bk1Tdy01dTlhM2k3RDU1R2dJSWhlWDBKeHZZSklRNmFHdkNUZ1lVLWNXeWlRYnl0ZmFDOGM3aHktYkdYUTRHcWZWdGpfUVRveWdKOWszUWN0OXJ6S2VncS1qR0dpN2ZId3VqT2lxYzItbGVOSGtiSUdFdXhGV2xnQmpCcERMc3B1YkVGQQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonews",
       "category": "Frontalieri",
       "published_at": "2026-11-16T09:00:00+01:00",
       "date": "2026-11-16"

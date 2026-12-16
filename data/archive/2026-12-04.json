@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-16T18:26:22.072143+01:00",
+  "updated_at": "2026-12-16T22:22:17.411937+01:00",
   "count": 25,
   "articles": [
     {
@@ -213,17 +213,6 @@
       "date": "2026-12-04"
     },
     {
-      "id": "cf39032f34da346f",
-      "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T09:00:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
       "id": "4985a483e7e3ff31",
       "title": "Regione Lombardia e Canton Ticino al lavoro sui ristorni drei frontalieri: presto una lettera di intenti",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWDNTUHlSLTByYXRkX3dIdWNJTEJJWlFQd0V6ZEZidWpiRDlqZFNObVpiZHhKUnpiR1NQV3V4a1dlQnJqSVBDWlFlQ212RTJXWE52UksyQ3Q4c3hPS2VJTmx3NFBxRmVicktrU3NUZm9JYXJYSVJnRm1XWXhwNWRmZVg5ZmZFeDBKa09CQ0V3a2dvdTBVdTI5Qi0tcFdMc0tEcjN5YnJvZkthc25POVlLbjNJYzA1SF9NQXEySnRUTVBIcnowak9SNzR4c1VTM2VLLTNBeS12cUtqaXJOeEFR?oc=5",
@@ -241,6 +230,17 @@
       "summary": "",
       "image": "",
       "source": "ANSA",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T09:00:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "cf39032f34da346f",
+      "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
       "category": "Frontalieri",
       "published_at": "2026-12-04T09:00:00+01:00",
       "date": "2026-12-04"
