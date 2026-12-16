@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-16T03:29:27.529769+01:00",
-  "count": 24,
+  "updated_at": "2026-12-16T07:06:15.118897+01:00",
+  "count": 25,
   "articles": [
     {
       "id": "62d7625d77864d02",
@@ -125,6 +125,17 @@
       "date": "2026-12-04"
     },
     {
+      "id": "31dd91175d5225f8",
+      "title": "Ristorni, Ticino e Lombardia firmeranno una lettera di intenti: in gioco 50,2 milioni di franchi bloccati",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSFpnaFVrQW9GLXpJczZXSWxiUlhqUFBLMVV0eFhCZU5MWlJpNWo2bHhUcjYxYXdFNFZDblJwam15OU1Md2tjQnloUURaY05LOHgybFdmbXFUZzk1TTk1a3Rld0xKYTdtN25ZVF9SeTJjSzUzWXM3b2Z2LW1SWWRyZlNaUFhBZzVQY1FzNkpB?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "MoneyMag.ch",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T17:31:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
       "id": "042ee264a4385027",
       "title": "Ristorni, Ticino e Lombardia verso la firma di una lettera d'intenti",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajhodUg1OWR5cmZUd0lVaHFBY05PUGJVZnVmTVdiclphTVlBUHJWbDhzZ1E5QzhMQXRmSHNfcVpITUZWWkFXYVhDOUV3UWhnWF9OYUdzZmZlWW14N2l4NHZzTXNYMmZqT1QwVlRkUk1GaWxrUmIzbHlLTThsRWxTaU9DNmVDQWgxX3JvVmk2Rm9xcHdxdUoxNWh3eEtHWC02TnBWbEJDdXdfb2xQSjdSdlpFbEE2Y2lQZHIwSmJ1MnM?oc=5",
@@ -213,23 +224,23 @@
       "date": "2026-12-04"
     },
     {
-      "id": "f806a32250599cdf",
-      "title": "Ristorni ai frontalieri, Fontana incontra delegazione ticinese",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeUstM0dvTFBMNnVsVXhZb3NaLWU0NkJvenJGUzlDc0lfQTVDN1VtOVE3blNFa0dBMkZYNTJ3SEJpVFRhWi1sUnZFMUM2WC0yZGpycHF6dGlrcG5XbXVTZlBRQ2xhby1QWG1fclJRY19CUk9rZWFjVzQtVkRwTTBWdkdPZjRVZGF1TGltaGQ1WnEwSWE1NWFiZ1ZoaUI0cnhuRFg5cFVFVVVTSDNTVXhZdkdWRTlZdEJqTlhDRy00M2FqczFJR3NYRUVwM0VaNnFFMTlrMURFYTBJTENtWl9GZzlwZUZvdWJGSGZpaEVDd3FucTBxcDZ1SFpWRTYzY1l3SmfSAYcCQVVfeXFMUDBLY1VDSndUOTFlVE1wRjEzWk5UQk1YMXB0R0hkSE1WZGs4dVZKVk5qSjBadUgwX2FrYnZEdm1JSGhRLTJ4dk55cTlkdXk4azB2dTVFWnJLek8ySnk1S1ltRlE4SUNZbmdqeWl5OEpGSFZOMDZkMUVQMkR2WG1Mel9pR055ZjJPYVpmdVlVd3daZVZHczg2Y0VHSmZNQ29XcTFQRVNVRDZaQ0V5dC1vcC1GQXc0RGpVcVRhWlVUVDZtOG1yRWlUQ0FYbmlaRVF4Rk5LcXFybEdScEFLQ2dMZVExakdPMW5aZ2M0UlRSQ2NoQ2ZnUkxHOFAwakRhY3VqRUppZTZzbXc?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ANSA",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T09:00:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
       "id": "cf39032f34da346f",
       "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
       "summary": "",
       "image": "",
       "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T09:00:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "f806a32250599cdf",
+      "title": "Ristorni ai frontalieri, Fontana incontra delegazione ticinese",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeUstM0dvTFBMNnVsVXhZb3NaLWU0NkJvenJGUzlDc0lfQTVDN1VtOVE3blNFa0dBMkZYNTJ3SEJpVFRhWi1sUnZFMUM2WC0yZGpycHF6dGlrcG5XbXVTZlBRQ2xhby1QWG1fclJRY19CUk9rZWFjVzQtVkRwTTBWdkdPZjRVZGF1TGltaGQ1WnEwSWE1NWFiZ1ZoaUI0cnhuRFg5cFVFVVVTSDNTVXhZdkdWRTlZdEJqTlhDRy00M2FqczFJR3NYRUVwM0VaNnFFMTlrMURFYTBJTENtWl9GZzlwZUZvdWJGSGZpaEVDd3FucTBxcDZ1SFpWRTYzY1l3SmfSAYcCQVVfeXFMUDBLY1VDSndUOTFlVE1wRjEzWk5UQk1YMXB0R0hkSE1WZGs4dVZKVk5qSjBadUgwX2FrYnZEdm1JSGhRLTJ4dk55cTlkdXk4azB2dTVFWnJLek8ySnk1S1ltRlE4SUNZbmdqeWl5OEpGSFZOMDZkMUVQMkR2WG1Mel9pR055ZjJPYVpmdVlVd3daZVZHczg2Y0VHSmZNQ29XcTFQRVNVRDZaQ0V5dC1vcC1GQXc0RGpVcVRhWlVUVDZtOG1yRWlUQ0FYbmlaRVF4Rk5LcXFybEdScEFLQ2dMZVExakdPMW5aZ2M0UlRSQ2NoQ2ZnUkxHOFAwakRhY3VqRUppZTZzbXc?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ANSA",
       "category": "Frontalieri",
       "published_at": "2026-12-04T09:00:00+01:00",
       "date": "2026-12-04"
