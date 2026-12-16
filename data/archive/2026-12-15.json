@@ -1,8 +1,30 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T15:09:00.784871+01:00",
-  "count": 28,
+  "updated_at": "2026-12-16T03:29:27.529769+01:00",
+  "count": 31,
   "articles": [
+    {
+      "id": "316da8820601023f",
+      "title": "Pensione, attenzione alla domanda INPS da fare in caso di congedo per malattie gravi",
+      "url": "https://www.lavoroediritti.com/pensioni-oggi/congedo-malattie-gravi-pensione-contributi-inps",
+      "summary": "Potersi assentare dal lavoro per affrontare una malattia grave, conservando il proprio posto, rappresenta una tutela importante per migliaia di lavoratori. Tuttavia, quando l’assenza si prolunga per diversi mesi, oltre alla mancanza dello stipendio bisogna...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/congedo-malattie-gravi-pensione-contributi-inps-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T16:33:07+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "1bb78584326d2f3f",
+      "title": "Quota 64, accordo in Manovra: pensione da maggio 2027 con tagli",
+      "url": "https://www.pmi.it/economia/lavoro/383720/riforma-pensioni-si-riparte-dal-contributivo.html",
+      "summary": "La proposta del Governo prevede 38 anni di contributi per le donne e 39 per gli uomini: simulazioni sulle perdite da ricalcolo e dal nuovo tetto alla pensione.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T15:13:45+01:00",
+      "date": "2026-12-15"
+    },
     {
       "id": "6b1c59e8315834d7",
       "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
@@ -34,17 +56,6 @@
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-15T15:09:08.065216+01:00",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "98cd20065613e50e",
-      "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17573-crisi-dimpresa-come-ottenere-la-sospensione-della-cartella-esattoriale.html",
-      "summary": "Tutela cautelare tributaria ex art. 47 del D.Lgs. 546/1992 per evitare pignoramenti e blocco dei pagamenti prima dell’attivazione delle misure protettive del Codice della crisi",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-15T15:09:08.064825+01:00",
       "date": "2026-12-15"
     },
     {
@@ -309,6 +320,28 @@
       "source": "PMI.it",
       "category": "Fisco & Prassi",
       "published_at": "2026-12-15T06:39:01+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "6c23ba2ea4807730",
+      "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17575-iperammortamento-2026-gli-adempimenti-di-fine-anno-per-gestire-il-vantaggio-fiscale.html",
+      "summary": "La trasmissione al GSE della comunicazione di completamento dell’investimento entro il 31 dicembre 2026 assume particolare rilevanza per le imprese per il modello Redditi 2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T01:00:00+01:00",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "98cd20065613e50e",
+      "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17573-crisi-dimpresa-come-ottenere-la-sospensione-della-cartella-esattoriale.html",
+      "summary": "Tutela cautelare tributaria ex art. 47 del D.Lgs. 546/1992 per evitare pignoramenti e blocco dei pagamenti prima dell’attivazione delle misure protettive del Codice della crisi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-15T01:00:00+01:00",
       "date": "2026-12-15"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-15T15:09:00.784871+01:00",
+  "updated_at": "2026-12-16T03:29:27.529769+01:00",
   "count": 24,
   "articles": [
     {
@@ -169,17 +169,6 @@
       "date": "2026-12-04"
     },
     {
-      "id": "cf39032f34da346f",
-      "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Ticinonline",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T16:37:06+01:00",
-      "date": "2026-12-04"
-    },
-    {
       "id": "f54b2dbb3296325e",
       "title": "Frontalieri, presidente Fontana e assessore Sertori incontrano delegazione del Canton Ticino. Condiviso l'impegno ad affrontare le problematiche aperte sul tema ristorni",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNb2xjcVBZTE4zd0t2VGJoeHluS2RjNjBjT3dzZkxwUk53ZnJjcy1WaWZLa2cwNTlrTTF4bExfQmtrVDF4TkYxR2x6SkU2T2hISG80dE83QzkyY1dneFJETHJGaDVWNVJJWDhNUTlPUVN2VW44T2JBQllRRHR6TEM4Yi1ieEZKX1huUXhHd0ZGd280b2dkNjVaY05BdnJoZ1lISzBuc3FHNFF0VGQxSFRGZHh6cm1pT0w2a3MzVzFNWGFPSDZvNTNoTTA3TE5ITlg2QS1NZkxXTVM0czV0eXhpOXJWS0dlblBJM1daUFYwSGpLOTB1bjc1X1dDUGRKSTdIQ0Jrcjlha1p6QXdvdGtLbFBTLUpBSkltMXZuR1hUenVNSU9VQTU0TjlCTGZHajBDcG1EQg?oc=5",
@@ -230,6 +219,17 @@
       "summary": "",
       "image": "",
       "source": "ANSA",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T09:00:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "cf39032f34da346f",
+      "title": "Frontalieri e ristorni, Ticino e Lombardia verso un'intesa",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWU5OUTFXN3JGNmh2bUI0anh1eFJEc0tUXzlQbmlHMndpejljc2tLRUFzOU5YNW00NW5PNGtvNWJGNWxtTVF4TnRvM0w4R0NWSkxPVU10a2VoTnpzUUlCSThvWXpBdUVsZTExNkdMR0xyWU4wM0tCaFJIdkd3TzZna1Vsc3BFZ2tMS05DT1VhdUxQTVU?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
       "category": "Frontalieri",
       "published_at": "2026-12-04T09:00:00+01:00",
       "date": "2026-12-04"

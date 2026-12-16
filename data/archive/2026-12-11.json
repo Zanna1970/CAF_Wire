@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-15T15:09:00.784871+01:00",
-  "count": 20,
+  "updated_at": "2026-12-16T03:29:27.529769+01:00",
+  "count": 21,
   "articles": [
     {
       "id": "d0d1c03bf4b416b7",
@@ -209,6 +209,17 @@
       "image": "",
       "source": "Agenzia Entrate · Normativa e Prassi",
       "category": "Agenzia Entrate",
+      "published_at": "2026-12-11T01:00:00+01:00",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "6b1c59e8315834d7",
+      "title": "IMU accertamenti in scadenza il 31 dicembre 2026 quali annualit sono interessate",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17570-imu-accertamenti-in-scadenza-il-31-dicembre-2026-quali-annualita-sono-interessate.html",
+      "summary": "Dagli omessi o insufficienti versamenti alle omesse dichiarazioni: quadro normativo, decadenza per la notifica avvisi di accertamento e la possibilità di accertamenti integrativi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
       "published_at": "2026-12-11T01:00:00+01:00",
       "date": "2026-12-11"
     },

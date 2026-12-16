@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-15T15:09:00.784871+01:00",
+  "updated_at": "2026-12-16T03:29:27.529769+01:00",
   "count": 17,
   "articles": [
     {
@@ -92,28 +92,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "4d3c443c5a0e3207",
-      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
-      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T09:02:16.018411+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "8fb06a977c7da215",
-      "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
-      "summary": "Obbligo del contribuente di vigilare sull’operato del professionista incaricato degli adempimenti fiscali: non basta la denuncia penale per essere esonerati dalle sanzioni",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T09:02:16.018133+01:00",
-      "date": "2026-12-14"
-    },
-    {
       "id": "1af8baa8681d2f0d",
       "title": "Messaggio numero 3697 del 12-11-2026",
       "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.messaggio-numero-3697-del-12-11-2026_16413.html",
@@ -187,6 +165,28 @@
       "image": "",
       "source": "Agenzia Entrate · Normativa e Prassi",
       "category": "Agenzia Entrate",
+      "published_at": "2026-12-14T01:00:00+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "8fb06a977c7da215",
+      "title": "Omessa dichiarazione dei redditi la denuncia del consulente non esclude le sanzioni",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4936-omessa-dichiarazione-dei-redditi-la-denuncia-del-consulente-non-esclude-le-sanzioni.html",
+      "summary": "Obbligo del contribuente di vigilare sull’operato del professionista incaricato degli adempimenti fiscali: non basta la denuncia penale per essere esonerati dalle sanzioni",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-14T01:00:00+01:00",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "4d3c443c5a0e3207",
+      "title": "Legge di Bilancio 2027 rivalutazione immobili per professionisti novit IMU superbollo",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4933-legge-di-bilancio-2027-rivalutazione-immobili-per-professionisti-novita-imu-superbollo.html",
+      "summary": "Presentati i nuovi emendamenti dei relatori alla Manovra 2027: rivalutazione immobiliare estesa ai professionisti, IMU precompilata dal 2028, e superbollo ridotto",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
       "published_at": "2026-12-14T01:00:00+01:00",
       "date": "2026-12-14"
     }
