@@ -1,8 +1,19 @@
 {
   "date": "2026-11-24",
-  "updated_at": "2026-12-15T12:40:58.522299+01:00",
-  "count": 1,
+  "updated_at": "2026-12-17T23:14:12.222438+01:00",
+  "count": 2,
   "articles": [
+    {
+      "id": "a81e19a9aa848ece",
+      "title": "Il Nord fa fronte sui ristorni",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV1lsbjJjZ1NjSWJmNGh1cTNUaWYzQ29lNFFUUWZ1a2w5ZzA4M19UVHpReDVlOUZuTXFJTzRGN3cxZHFWUWhhYjVIZUpiM0xLNUtnV2RJSFNLUFg0ODEyaUh5dWhSTC1YVkdGNHZGTmw0Q1p4V1djc0pwUUw2RFlGX2xoRVAwRkk?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "La Prealpina",
+      "category": "Frontalieri",
+      "published_at": "2026-11-24T09:00:00+01:00",
+      "date": "2026-11-24"
+    },
     {
       "id": "37e17fc48821db99",
       "title": "Interpello: Detrazione IVA interventi di ristrutturazione eseguiti su unità immobiliari strumentali – Articolo 19–bis1, comma 1, lettera i), del decreto del Presidente della Repubblica 26 ottobre 1972, n....",
