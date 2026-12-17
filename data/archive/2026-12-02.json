@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-16T22:22:17.411937+01:00",
-  "count": 4,
+  "updated_at": "2026-12-17T14:31:34.666899+01:00",
+  "count": 5,
   "articles": [
     {
       "id": "8a34fb77d8a78e9c",
@@ -34,6 +34,17 @@
       "source": "Ticinonline",
       "category": "Frontalieri",
       "published_at": "2026-12-02T10:08:23+01:00",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "252d592dbe3a41e1",
+      "title": "Frontalieri e pensioni, schiaffo pesante: \"No tredicesima per chi non abita in Svizzera\"",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzhHOVczdkV6X0l0SWM2Si10YmxKMnZZZTJLMVRxQjgwd29nb1NQZWY3NDNIdGZ5dVdvSU9kaHY3QVU3VlR4NTBvM01KTzRHTFBVUDhhOGFyZTBZQnY3SFhQYV9iVnJVandwMi10SXVrbXR2bGNjWUc5S1hoRUExT1Q5WDZ5bEI0ZDY4ME5kQ2h3b2t4czFTU1JMeUYyc0FTa3NjVzd1bUl2OTBJOGN6cl9zRnE0Zw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ComoZero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-02T09:00:00+01:00",
       "date": "2026-12-02"
     },
     {

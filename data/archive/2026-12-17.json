@@ -1,19 +1,8 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T01:18:30.901015+01:00",
-  "count": 25,
+  "updated_at": "2026-12-17T14:31:34.666899+01:00",
+  "count": 31,
   "articles": [
-    {
-      "id": "98cd20065613e50e",
-      "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17573-crisi-dimpresa-come-ottenere-la-sospensione-della-cartella-esattoriale.html",
-      "summary": "Tutela cautelare tributaria ex art. 47 del D.Lgs. 546/1992 per evitare pignoramenti e blocco dei pagamenti prima dell’attivazione delle misure protettive del Codice della crisi",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T01:18:37.325509+01:00",
-      "date": "2026-12-17"
-    },
     {
       "id": "6c23ba2ea4807730",
       "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
@@ -22,7 +11,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T01:18:37.323308+01:00",
+      "published_at": "2026-12-17T14:31:41.459108+01:00",
       "date": "2026-12-17"
     },
     {
@@ -33,7 +22,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T01:18:37.321219+01:00",
+      "published_at": "2026-12-17T14:31:41.458044+01:00",
       "date": "2026-12-17"
     },
     {
@@ -44,7 +33,18 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T01:18:37.320812+01:00",
+      "published_at": "2026-12-17T14:31:41.457764+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "58b2d3e308866a1a",
+      "title": "Saldo IMU 2026 non versato come rimediare con il ravvedimento operoso",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4952-saldo-imu-2026-non-versato-come-rimediare-con-il-ravvedimento-operoso.html",
+      "summary": "Scaduto il termine del 16 dicembre per il versamento del saldo IMU 2026, i contribuenti ritardatari possono regolarizzare la propria posizione beneficiando delle sanzioni ridotte",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T14:31:41.457416+01:00",
       "date": "2026-12-17"
     },
     {
@@ -55,7 +55,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.474033+01:00",
+      "published_at": "2026-12-17T14:31:39.707715+01:00",
       "date": "2026-12-17"
     },
     {
@@ -66,7 +66,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.473724+01:00",
+      "published_at": "2026-12-17T14:31:39.707564+01:00",
       "date": "2026-12-17"
     },
     {
@@ -77,7 +77,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.472593+01:00",
+      "published_at": "2026-12-17T14:31:39.706974+01:00",
       "date": "2026-12-17"
     },
     {
@@ -88,7 +88,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.471834+01:00",
+      "published_at": "2026-12-17T14:31:39.706537+01:00",
       "date": "2026-12-17"
     },
     {
@@ -99,7 +99,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.470500+01:00",
+      "published_at": "2026-12-17T14:31:39.705837+01:00",
       "date": "2026-12-17"
     },
     {
@@ -110,7 +110,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.469638+01:00",
+      "published_at": "2026-12-17T14:31:39.705367+01:00",
       "date": "2026-12-17"
     },
     {
@@ -121,7 +121,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.468042+01:00",
+      "published_at": "2026-12-17T14:31:39.704484+01:00",
       "date": "2026-12-17"
     },
     {
@@ -132,7 +132,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.467633+01:00",
+      "published_at": "2026-12-17T14:31:39.704286+01:00",
       "date": "2026-12-17"
     },
     {
@@ -143,7 +143,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.466129+01:00",
+      "published_at": "2026-12-17T14:31:39.703493+01:00",
       "date": "2026-12-17"
     },
     {
@@ -154,7 +154,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.465449+01:00",
+      "published_at": "2026-12-17T14:31:39.703036+01:00",
       "date": "2026-12-17"
     },
     {
@@ -165,7 +165,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.464367+01:00",
+      "published_at": "2026-12-17T14:31:39.702396+01:00",
       "date": "2026-12-17"
     },
     {
@@ -176,7 +176,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.464062+01:00",
+      "published_at": "2026-12-17T14:31:39.702233+01:00",
       "date": "2026-12-17"
     },
     {
@@ -187,7 +187,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:35.462575+01:00",
+      "published_at": "2026-12-17T14:31:39.701406+01:00",
       "date": "2026-12-17"
     },
     {
@@ -198,7 +198,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.984019+01:00",
+      "published_at": "2026-12-17T14:31:39.643011+01:00",
       "date": "2026-12-17"
     },
     {
@@ -209,7 +209,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.983240+01:00",
+      "published_at": "2026-12-17T14:31:39.642545+01:00",
       "date": "2026-12-17"
     },
     {
@@ -220,7 +220,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.977502+01:00",
+      "published_at": "2026-12-17T14:31:39.639664+01:00",
       "date": "2026-12-17"
     },
     {
@@ -231,7 +231,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.975274+01:00",
+      "published_at": "2026-12-17T14:31:39.638433+01:00",
       "date": "2026-12-17"
     },
     {
@@ -242,7 +242,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.974715+01:00",
+      "published_at": "2026-12-17T14:31:39.638056+01:00",
       "date": "2026-12-17"
     },
     {
@@ -253,7 +253,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.941917+01:00",
+      "published_at": "2026-12-17T14:31:39.569797+01:00",
       "date": "2026-12-17"
     },
     {
@@ -264,7 +264,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.940366+01:00",
+      "published_at": "2026-12-17T14:31:39.568961+01:00",
       "date": "2026-12-17"
     },
     {
@@ -275,7 +275,73 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T01:18:34.939604+01:00",
+      "published_at": "2026-12-17T14:31:39.568577+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "6260bce1b10ae771",
+      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-17T14:31:39.567366+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "2f9b12b27a718b0b",
+      "title": "Reddito di base europeo da 1.100 euro al mese? Ecco cosa sapere",
+      "url": "https://www.lavoroediritti.com/soldi-e-diritti/reddito-di-base-europeo-raccolta-firme-2027",
+      "summary": "Un assegno mensile per tutti, indipendentemente dal reddito, dal patrimonio, dalla situazione lavorativa e dall’ISEE. Un sostegno economico che spetterebbe al lavoratore dipendente, al pensionato, al disoccupato e persino a chi dispone già di un reddito...",
+      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/reddito-di-base-europeo-1100-euro-1-300x169.jpg",
+      "source": "Lavoro e Diritti",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T12:45:20+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "68911cbe32608e00",
+      "title": "Ravvedimento operoso IMU: sanzioni e interessi per regolarizzare il versamento",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/472897/ravvedimento-operoso-imu-importo-sanzioni-e-interessi.html",
+      "summary": "Come regolarizzare il versamento IMU non pagato con il ravvedimento operoso, tra sanzioni ridotte per fascia di ritardo e interessi al tasso legale vigente",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T09:57:45+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "72b04a9cf09700d7",
+      "title": "Ecobonus 2027 senza 65% in Manovra: detrazioni, massimali e lavori ammessi",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/503240/ecobonus-detrazioni-massimali.html",
+      "summary": "Ecobonus 2027 al 50% sulla prima casa e al 36% sulle altre: nuovo tetto di spesa, pompe di calore e quando pagare infissi, cappotto e impianti ibridi",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T09:46:59+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "48daba6dd22538fb",
+      "title": "Imprese, la Manovra 2027 premia lavoro e patrimonio ma anticipa le tasse",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/506008/tasse-imprese-manovra.html",
+      "summary": "Deduzioni e rivalutazione degli immobili rafforzano i bilanci, la ritenuta tra aziende riduce la liquidità: l'analisi di Flavio Brenna, head of tax di WST",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T09:00:41+01:00",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "98cd20065613e50e",
+      "title": "Crisi dimpresa come ottenere la sospensione della cartella esattoriale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17573-crisi-dimpresa-come-ottenere-la-sospensione-della-cartella-esattoriale.html",
+      "summary": "Tutela cautelare tributaria ex art. 47 del D.Lgs. 546/1992 per evitare pignoramenti e blocco dei pagamenti prima dell’attivazione delle misure protettive del Codice della crisi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T01:18:37.325509+01:00",
       "date": "2026-12-17"
     }
   ]
