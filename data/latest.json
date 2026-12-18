@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-17T23:14:12.222438+01:00",
-  "count": 68,
+  "updated_at": "2026-12-18T14:04:47.775329+01:00",
+  "count": 82,
   "articles": [
-    {
-      "id": "6c23ba2ea4807730",
-      "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
-      "url": "https://www.fiscoetasse.com/approfondimenti/17575-iperammortamento-2026-gli-adempimenti-di-fine-anno-per-gestire-il-vantaggio-fiscale.html",
-      "summary": "La trasmissione al GSE della comunicazione di completamento dell’investimento entro il 31 dicembre 2026 assume particolare rilevanza per le imprese per il modello Redditi 2027",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T23:14:17.842140+01:00",
-      "date": "2026-12-17"
-    },
     {
       "id": "3a288892a20d2ac9",
       "title": "IVA vendita di mais aliquote e percentuali di compensazione",
@@ -21,8 +10,8 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T23:14:17.840679+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:55.675681+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "6caa82c7356b2d72",
@@ -32,8 +21,8 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T23:14:17.840290+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:55.675288+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "58b2d3e308866a1a",
@@ -43,8 +32,30 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-17T23:14:17.839857+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:55.674950+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "58bb6348ef41b867",
+      "title": "Manovra sconto Irpef giovani neoassunti del 30 ma stop sugli aumenti",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4958-manovra-sconto-irpef-giovani-neoassunti-del-30-ma-stop-sugli-aumenti.html",
+      "summary": "Negli emendamenti alla legge di bilancio salta la flat tax all'1% sugli aumenti e si introduce la riduzione IRPEF per i neoassunti under 30. Quanto si puo risparmiare",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T14:04:55.673461+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "8789c58d30bc3387",
+      "title": "Dichiarazioni 2027 online le bozze di 730 Redditi CU e 770",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4961-dichiarazioni-2027-online-le-bozze-di-730-redditi-cu-e-770.html",
+      "summary": "Dalla riduzione dell'IRPEF al 33% alle agevolazioni sulle retribuzioni e alle nuove regole sugli affitti brevi: cosa cambia nei modelli dichiarativi 2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T14:04:55.673043+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "3425d400a4bf409b",
@@ -54,8 +65,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.191075+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.772328+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "a11ab2411c091d9a",
@@ -65,8 +76,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.190851+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.772135+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "c39fd85c6418e277",
@@ -76,8 +87,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.190010+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.771408+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "bcaa60c6687d5017",
@@ -87,8 +98,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.189428+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.770912+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "fa59d5734511f6fb",
@@ -98,8 +109,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.188431+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.770043+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "c48e97362ced15e0",
@@ -109,8 +120,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.187778+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.769474+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "25dcd1fb43c581e5",
@@ -120,8 +131,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.186480+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.768375+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "3dc26ce925dc94d9",
@@ -131,8 +142,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.186192+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.768133+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "c515aa31d34f94ae",
@@ -142,8 +153,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.185005+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.767190+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "1af8baa8681d2f0d",
@@ -153,8 +164,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.184534+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.766735+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "6134b7af3277b1d1",
@@ -164,8 +175,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.183745+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.766050+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "0b9f8df9e24f3fc7",
@@ -175,8 +186,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.183541+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.765856+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "9e0d11e97619b7b7",
@@ -186,8 +197,8 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.182417+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.764879+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "971e33f9d3288a4f",
@@ -197,8 +208,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.143811+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.559049+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "0f55d072697c6c54",
@@ -208,8 +219,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.143265+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.558570+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "a7cd3058bc97fcf3",
@@ -219,8 +230,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.138967+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.555007+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "c7268c847edf6d5c",
@@ -230,8 +241,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.137310+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.553575+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "7f84a2aa3d9e010d",
@@ -241,8 +252,8 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.136872+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:53.553146+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "2a566d3648fb057a",
@@ -252,8 +263,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.097286+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:52.874213+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "10b9c96ed2b265bb",
@@ -263,8 +274,8 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.096793+01:00",
-      "date": "2026-12-17"
+      "published_at": "2026-12-18T14:04:52.873764+01:00",
+      "date": "2026-12-18"
     },
     {
       "id": "6260bce1b10ae771",
@@ -274,7 +285,271 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-17T23:14:16.095265+01:00",
+      "published_at": "2026-12-18T14:04:52.872365+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "a0e6fe456f1bf5b3",
+      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-18T14:04:52.871997+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "0c964612584eddae",
+      "title": "Cure dentistiche all’estero: detrazione a rischio fuori UE con la Manovra 2027",
+      "url": "https://www.pmi.it/impresa/normativa/443849/detrazione-cure-dentistiche-estero.html",
+      "summary": "Spese del dentista in Albania, Turchia e Svizzera senza sconto IRPEF dal 2027 se passa l’emendamento: i pagamenti salvi e il confronto con i prezzi UE",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T13:33:58+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "f3e50a371020a98d",
+      "title": "Contributi INPS ai rider, maxi conto a Deliveroo: cosa spetta ai fattorini",
+      "url": "https://www.pmi.it/economia/lavoro/424176/contributi-inps-ai-fattorini-obbligo-versamenti-ai-riders.html",
+      "summary": "Contributi INPS dei rider, chiesti a Deliveroo sei anni di arretrati: chi li paga, quanto valgono per la pensione e come recuperare i versamenti mancanti",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T13:31:18+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "e266226cb2b50026",
+      "title": "IVA nel Turismo, la UE apre alla detrazione sui viaggi aziendali",
+      "url": "https://www.pmi.it/economia/mercati/475723/turismo-e-viaggi-cambia-nella-ue-la-tassazione-iva.html",
+      "summary": "Le agenzie di viaggio potranno scegliere il regime IVA ordinario per le vendite alle imprese. Risparmi fiscali stimati fino a 5,3 miliardi di euro l’anno.",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T13:19:24+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "8746ea6605f1928f",
+      "title": "Frontalieri, sbloccati i 50 milioni di franchi di ristorni: accordo tra Lombardia e Canton Ticino",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcTZ5dG54ajFlLUYyRXRwSUJQdTFmSk9hYzBKRU9mMDJDN1U1OExld3pjU0NQQzZwTGdFVzhiYmVNcU5MM3JJb3E4dVltZDBEUEJSMUE0UEltMWYwYlFaRW9sRHp6R3MzU3lEQUlyWEhpUUVUTUxkZDZ0cGhieW5LdnJqcWJMVTItYjRlSWVKYmJ1NHBOODUxVDRsanJERmtvMjdjZ1JleW1aMzMzM3N5VExFNU04TnRxb3h0UGY0N1pIOTZh?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ComoZero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T12:31:11+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "266b27dcf7ba7de5",
+      "title": "Frontalieri, è arrivata la svolta sulla ‘tassa della salute’. Il Ticino verserà alla Lombardia i 52,2 milioni di franchi congelati",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNURudnd0c3NON2p3S1diNGJFN09jNjA0c3N5VXBJdUxkVDAwMjVzcHJEbms1cUotZGl5WElaeGk0U1FCNEZqa3NBdXhCWlUyeldtMjJ3TFZhMGxuMXAwLU9jclJjbkZ1SmdjS0t3YmNCRkxic1VGcXZRQTBjendaWDVmZzkzZ055SXNfMG8yTjJFQk54ZHg4a1FTY2s4aXQtNXFjNWNLY3VuZw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Il Giorno",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T12:11:53+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "96a67f72124e0140",
+      "title": "Intesa tra Regione Lombardia e Ticino sui ristorni dei frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wc1RpbUs3ejg1eEpEOUdhdFRHbThzbzJmdzFTVHZrMm92SEpWWkFnRWZkZWRwb3dFaEtaY2drZFdhX1IxeEJxeGd3WXM0M1YtOFpoRmJpQ2k3WWFMUUJjNE9zazIyd2JpS3JNNjk3MnA1WE1IbjYyWHVkMS1ISzQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Lombardia Notizie Online",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:55:47+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "c8e400756bb92a88",
+      "title": "Ristorni dei frontalieri: Regione Lombardia e Cantone Ticino firmano l’intesa",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHowZzFGTVlTTlBpMzJHclNLdG5rUEtUUzFxMmRESjlEQkFRd0J0VlN6d2UwUU9kOTdrVmNSbzREdjRHblVRTWNBa2JTVkw4cWgxdl9DWldHaGNodWdZZTAxdFZiV2QtZTQ0YXk3UXdCUTdVLTZCdXplWHBQZUl4QzVSRGxjcExHU0JyYlNLQnVLZw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:55:29+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "0ec5c1d63fcfbb4d",
+      "title": "Lavoro - Ristorni dei frontalieri: Regione Lombardia e Cantone Ticino firmano l’intesa - - Varese News",
+      "url": "https://www.varesenews.it/2026/12/ristorni-frontalieri-lombardia-ticino-accordo/2773564/",
+      "summary": "Siglata la lettera d'intenti per sbloccare i flussi finanziari. Il Cantone Ticino versa oltre 50 milioni di franchi dopo il chiarimento sulla tassa sulla salute",
+      "image": "https://www.varesenews.it/photogallery_new/images/2026/10/frontalieri-dogana-frontiera-svizzera-2189893.610x431.jpg",
+      "source": "VareseNews · Frontalieri",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:46:40+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "3e7f69055046ec1e",
+      "title": "Milano e Canton Ticino firmano l’intesa sui ristorni: sbloccati oltre 50 milioni per i Comuni",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUZyeEo5VzJSWW5qQTNiTEZGR2ZyWk9KT3NadjJhbXNnQTRVeEtDZklYWHRCNl95WXVwclFwdGQxNUxRbVJaeFU5RG9oTi1qdHhPbDlmMWxQNi13YkNoZHZzcTVxQ08xeUtaWFdEYXB0Y2pwS2ZvZ0dLUU5WNm9CV3RnUElRcG1oUjZBSHRJbWZtRy1FbnNEVEtnaW9Hd1dKMEE?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "VareseNews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:44:45+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "197539826b88b51f",
+      "title": "Milano - Milano e Canton Ticino firmano l’intesa sui ristorni: sbloccati oltre 50 milioni per i Comuni - - Varese News",
+      "url": "https://www.varesenews.it/2026/12/milano-canton-ticino-ristorni-frontalieri-lettera-intenti/2773522/",
+      "summary": "Regione Lombardia e Canton Ticino siglano la lettera d'intenti per i flussi finanziari e definiscono un tavolo tecnico. Bellinzona sblocca i ristorni 2025",
+      "image": "https://www.varesenews.it/photogallery_new/images/2012/06/frontalieri-ristorni-apertura-142167.610x431.jpg",
+      "source": "VareseNews · Frontalieri",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:42:10+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "87819fda8d01731b",
+      "title": "Ristorni sbloccati, dal Ticino oltre 50 milioni: firmata la lettera d’intenti con Regione Lombardia",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVVlTZnVBdGxmNkpobnQ0dFNXZWpjVXhoWXFLVTU4bGNvTXRJVXJjb0dDd0k3TFNITDljbGNSSXYwOERfeXBTalRNM09BOXIxT3NDT2U5NGN0NFdDNl9qa29wb1pSSTRwUWc3Yl82VWE5M2hOaFBjOU1LSXZCbFpoeG82VWhicGc4WnQtczlrOER5TmhoS0NrLUNESGRBcEY2NVZtZlZNWmoxVjNJNmJPVDJrQjdIamw1NDBaTUN2OVBPQ2JEeFRpb1lvM3c1RjczcHJjd1ZnNGY2N2xFaTRoeHlaQmFGQUk?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "La Prealpina",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:39:59+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "88d17f9f6f6b7acd",
+      "title": "Ristorni dei frontalieri, il Ticino versa 50 milioni dopo l'intesa",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1fOWRqNTZidGRKaFpyYVFva0FPakQ3ZHRNNmJOZWZ3aDVuWGFPakp0UjBrSWJIODhTa3dRb2JZbDBjVjFxZ2x6cndPWmY4ZmZSRFM2YVc3eFFiMUtZYnlOdWpXOGtzSHB2TVEwNUNxeU9QRC1wOUphZXdnV3lnOTQtT21TWWRQZGg1QXc5RWVPSUN1NlU3cGQxRXpjOExaM05OeEtaSQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:16:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "68a2480ab9b2c242",
+      "title": "Ristorni dei frontalieri, il Ticino verserà i 50,2 milioni «congelati»",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWNNTGJZcV9QUFBmNzNFVlh1S2xodGhLR0pFbHJqbmN0S2N5c0RHVDhJVTYzODdVbVpZYlkzaUpSekNpeU9BcTJJbnk3bVNUS3ZIYUQwemZIYVZIZm5WN2FiVGQ0QWtTUVFhX0xWTUxteUZuSDVlUTRLSlJOT3d0b1NzbWlUeXNpRVlxamhmSFJmdjBuMk0zYjM1M3psam9HWklnMzA2Mmlwdw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Corriere del Ticino",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:15:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "6e382abf1550fafc",
+      "title": "Ristorni, il Ticino verserà i 50,2 milioni «congelati»",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVlHYkppbmkwdjVzQzJMUHN3QnpTOXp3R05SdEhHZTBEN3pKY05hSUl3NUwxR1JINWJ3LXFQMC14ZzJGamRMV0gtdVBwSTM3SEVodGRNalF3RkEzV0FNUFZXdXhBNjU5TUY0MlRmTzRtNlJfQ1NqRHh0MmM3QlJZZlo3UzFDSWxZTm9oUHpTTlNidzBX?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Corriere del Ticino",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:15:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "8ba0e4102d6b5ed7",
+      "title": "Ristorni dei frontalieri: Ticino e Regione Lombardia firmano una lettera d’intenti per l’istituzione di un tavolo tecnico",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV1dLZWItZVd4aGEwQlBlQVpEcUxNR0RTenUweTR1ZG1YS19Jc24tSmJRdkZWOGR4T1NPaUJzVlExMW1nWnhWU1VtbW9seUxtYjRRYlM4UmdrcUdiMzczUEFVTS1EQjNrNzVjMGtCOTM1bDNUaExHU011V2Zrci1vLWJyV0FwRTlzelQtaWxhdkZaVjlmTHNYVGEtZUhNLUhoUGpEaUJEbE9JRk9TZTRMaW5XTUsxZU14cU9rQTAzQk85Yy15cVJScEw1bXZhb1YzSmdTU2NadDdSUWJEZlQ4b01NaFRXR00td3JJX3lxNWpRLWdkTWR3bFZ5cThacFdud19mZTR3Zw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "blue News",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:11:58+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "ef39bcfef18bb32b",
+      "title": "Agevolazioni prima casa: requisiti, imposte ridotte e quando si perdono",
+      "url": "https://www.pmi.it/card/agevolazioni-prima-casa",
+      "summary": "Agevolazioni sulla prima casa: chi compra l'abitazione principale paga la tassa di registro al 2% o versa l'IVA al 4%. Requisiti, credito d'imposta e casi in cui il beneficio decade",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T10:13:16+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "278f0866b43333be",
+      "title": "Startup innovative, bonus 30% solo per le quote ordinarie: la circolare MIMIT",
+      "url": "https://www.pmi.it/finanza/investimenti-pmi/459645/startup-innovative-bonus-30.html",
+      "summary": "Detrazione e deduzione per startup e PMI innovative: escluse azioni ibride e società pubbliche, termini di certificazione già scaduti per molti investimenti",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T09:46:07+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "23d3af087b6036ef",
+      "title": "Figli a carico con i compensi da collaborazione studentesca",
+      "url": "https://www.pmi.it/economia/lavoro/esperto/505689/figlio-a-carico-collaborazione-studentesca.html",
+      "summary": "Mio figlio nel 2026 ha avuto una somma di poco superiore a 3000 euro per una collaborazione studentesca retribuita dalla sua Università; posso ancora considerarlo a mio carico anche quest’anno nel prossimo 730/2027?",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T09:33:32+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "647000de59a47d47",
+      "title": "Sconto IRPEF under 30 in Manovra 2027 per chi è assunto dal 2026",
+      "url": "https://www.pmi.it/economia/mercati/495319/bonus-2500-euro-under-30.html",
+      "summary": "IRPEF sul 70% del reddito a chi firma il primo contratto stabile tra 2026 e 2027: quanto vale lo sconto e chi perderebbe la tassa all’1% sugli aumenti",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-18T09:23:21+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "768671e3ad0e9a3f",
+      "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYktnTGlHS1VBa1NFMUYzTXU2am9WWmQwTnRrNTMtNVhqRWQySUdQWURrNzZIY1AyZHoxREY5Z1dxY2lvUnFVSjhydmxDczV4ckdvOEtGaWF0UXo5Zi0xOUQ5YlRIcnpGbnp1NV9vYUp6ZGJfbGdXTi1OWDJVVHVqc2dJcjNUVzRwbnJkOW5HX195ZjZXVnhwbGNRVklzclRQbjNRLVlzRUlKVUhYRWhIXzBILThROTFhYmRCY2lJTnI2NTQxM0E?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Libera TV",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T09:22:14+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "77606ca199e93695",
+      "title": "Dichiarazioni 2027, online i modelli in bozza. Ai nastri di partenza 730, Redditi, Certificazione unica (Cu) e 770 (comunicato stampa)",
+      "url": "https://www.agenziaentrate.gov.it/portale/-/dichiarazioni-2027-online-i-modelli-in-bozza.-ai-nastri-di-partenza-730-redditi-certificazione-unica-cu-e-770",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · News",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-18T01:00:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "26cb77c1c3c635bf",
+      "title": "Interpello: Differente applicazione dell'imposta di registro in ragione della soggettività IVA del locatore; modifica soggettiva della parte locatrice del contratto di locazione in corso di annualità;...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+249_2026/1214b894-045d-2c2f-6e81-fee86378cb9b",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-18T01:00:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "6c23ba2ea4807730",
+      "title": "Iperammortamento 2026 gli adempimenti di fine anno per gestire il vantaggio fiscale",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17575-iperammortamento-2026-gli-adempimenti-di-fine-anno-per-gestire-il-vantaggio-fiscale.html",
+      "summary": "La trasmissione al GSE della comunicazione di completamento dell’investimento entro il 31 dicembre 2026 assume particolare rilevanza per le imprese per il modello Redditi 2027",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-17T23:14:17.842140+01:00",
       "date": "2026-12-17"
     },
     {
@@ -487,17 +762,6 @@
       "date": "2026-12-15"
     },
     {
-      "id": "278f0866b43333be",
-      "title": "Startup innovative, torna il bonus 30% per chi ha investito dal 17 giugno",
-      "url": "https://www.pmi.it/finanza/investimenti-pmi/459645/startup-innovative-bonus-30.html",
-      "summary": "Startup innovative e PMI innovative: l'UE proroga detrazione IRPEF e deduzione IRES del 30% fino al 2031. Il confronto con il 65% e chi è escluso",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-15T07:30:07+01:00",
-      "date": "2026-12-15"
-    },
-    {
       "id": "c685e56fe87beb52",
       "title": "Trattenuta Fondo Credito sulla pensione: quando scatta il conguaglio",
       "url": "https://www.pmi.it/economia/lavoro/esperto/505118/trattenuta-fondo-credito-pensione-conguaglio.html",
@@ -520,83 +784,6 @@
       "date": "2026-12-15"
     },
     {
-      "id": "f10044c126ecb281",
-      "title": "Assegno di inclusione dicembre 2026, al via i pagamenti di metà mese: a chi spettano",
-      "url": "https://www.lavoroediritti.com/soldi-e-diritti/assegno-inclusione-dicembre-2026-pagamenti-meta-mese",
-      "summary": "Prendono il via i pagamenti di metà dicembre dell’Assegno di inclusione (ADI). La data ufficiale indicata dall’INPS è quella di martedì 15 dicembre 2026, ma, come accade abitualmente per questa prestazione, gli accrediti sono attesi già da lunedì 14...",
-      "image": "https://www.lavoroediritti.com/wp-content/uploads/2026/12/assegno-inclusione-dicembre-2026-ricarica-meta-mese-1-300x169.jpg",
-      "source": "Lavoro e Diritti",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T13:57:06+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "095942676ed7628f",
-      "title": "Bonus tredicesima pensionati: 155 euro negati anche sotto il minimo",
-      "url": "https://www.pmi.it/economia/lavoro/319465/bonus-tredicesima-pensionati.html",
-      "summary": "Il bonus Natale può saltare anche con pensioni basse e redditi in regola: le esclusioni INPS, i casi particolari e le procedure per recuperare le somme spettanti.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T13:33:33+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "5baf0c02a1b6ef23",
-      "title": "Vendite online dei privati, nuove soglie UE per i controlli fiscali",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/404603/guadagni-vendite-private-online-tracciamento-e-controlli.html",
-      "summary": "Accordo UE per ridurre le segnalazioni fiscali delle vendite su Vinted, eBay e altri marketplace: le soglie attuali e future, gli obblighi IRPEF e IVA.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T12:14:38+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "f456bb5a66f6ff36",
-      "title": "Recupero ritenute IRPEF in F24: scadenze, codici tributo e compensazioni",
-      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/483827/recupero-ritenute-irpef-f24.html",
-      "summary": "Conguagli fiscali 2026 entro il 1° marzo 2027: calendario versamenti, esempi F24 con i codici tributo 1627, 6781 e 1704 e crediti nel modello 770.",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T12:02:33+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "15e24672356981ab",
-      "title": "Manovra 2027, emendamenti: intesa sul condono, ora si decide su pensioni e sanità",
-      "url": "https://www.pmi.it/impresa/normativa/504322/emendamenti-legge-di-bilancio.html",
-      "summary": "Emendamenti alla Manovra 2027: dal 15 dicembre riprende il voto in commissione Bilancio. Il Governo ha già chiesto di cancellare lo spalma crediti Superbonus",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T10:41:27+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "3094568f2be87e5e",
-      "title": "Pensione unica contributiva CNPADC anche con fatturato sotto soglia",
-      "url": "https://www.pmi.it/economia/lavoro/esperto/505092/pensione-unica-contributiva-cnpadc-fatturato-minimo.html",
-      "summary": "Mi sono iscritto alla Cassa Nazionale di Previdenza e Assistenza dei Dottori Commercialisti nel 2023 con le agevolazioni previste per iscritti over 35 (art.8 c.6 del regolamento). In questi anni ho fatturato meno di quanto previsto dall’art.5 del...",
-      "image": "",
-      "source": "PMI.it",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T09:27:22+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "56bc68c77a872226",
-      "title": "Master con fondazione privata detrazione come universit statale",
-      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4921-master-con-fondazione-privata-detrazione-come-universita-statale.html",
-      "summary": "L'Ade riconosce la detrazione del 19% sull'intera spesa per un master attivato da un ateneo statale, anche per la quota pagata alla fondazione privata che lo eroga",
-      "image": "",
-      "source": "FISCOeTASSE",
-      "category": "Fisco & Prassi",
-      "published_at": "2026-12-14T09:02:16.020198+01:00",
-      "date": "2026-12-14"
-    },
-    {
       "id": "8820cf3a773dece1",
       "title": "Ristorni sempre più bassi",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlp1Xzc0SHZ4aUZxYXpLak8ycVRWRUpXUGFxSDU5LTZBTEgzU0V1YnFDTGJyeGV4bU9zanluUjF6UjFldUc0bERhZTdXX1l2cldXUWlIWkFyandQZGYyZUgtWExyb2V4cU00QjVjalhjWHI4UVJlQVdjUkgyTlJtc0I5WXF3QQ?oc=5",
@@ -605,17 +792,6 @@
       "source": "Eco Risveglio",
       "category": "Frontalieri",
       "published_at": "2026-12-14T05:05:00+01:00",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "9a841984d1e1dc76",
-      "title": "Interpello: Decadenza dall'esenzione dall'imposta sulle successioni e donazioni fruita per il trasferimento delle quote di controllo di una Holding al discendente – Irrilevanza della cessione, da parte di...",
-      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+246_2026/0ca4f4c2-ea6f-1303-62ac-91b888cec171",
-      "summary": "",
-      "image": "",
-      "source": "Agenzia Entrate · Normativa e Prassi",
-      "category": "Agenzia Entrate",
-      "published_at": "2026-12-14T01:00:00+01:00",
       "date": "2026-12-14"
     },
     {
@@ -638,17 +814,6 @@
       "source": "Aise.it - Agenzia Internazionale Stampa Estero",
       "category": "Frontalieri",
       "published_at": "2026-12-07T16:35:00+01:00",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "768671e3ad0e9a3f",
-      "title": "Frontalieri con figli, scatta la stretta fiscale. L’OCST: \"Una scelta sleale\"",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYktnTGlHS1VBa1NFMUYzTXU2am9WWmQwTnRrNTMtNVhqRWQySUdQWURrNzZIY1AyZHoxREY5Z1dxY2lvUnFVSjhydmxDczV4ckdvOEtGaWF0UXo5Zi0xOUQ5YlRIcnpGbnp1NV9vYUp6ZGJfbGdXTi1OWDJVVHVqc2dJcjNUVzRwbnJkOW5HX195ZjZXVnhwbGNRVklzclRQbjNRLVlzRUlKVUhYRWhIXzBILThROTFhYmRCY2lJTnI2NTQxM0E?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "Libera TV",
-      "category": "Frontalieri",
-      "published_at": "2026-12-07T03:16:32+01:00",
       "date": "2026-12-07"
     },
     {
@@ -737,17 +902,6 @@
       "source": "blue News",
       "category": "Frontalieri",
       "published_at": "2026-12-04T17:28:00+01:00",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "8d1a985bd51f7651",
-      "title": "Frontalieri, Regione Lombardia incontra il Canton Ticino. «Soluzione per i ristorni»",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45aDdBekNNNk1KV0FxajVKX1RmUTNIZjJQVUFDVEYxdlVWQTZpVWY2c3RmbTFJd1ZROW9PQXVIbGhZM09LMTg0WXU1Z205MVlCaUJNbVZoWk5BaGwyLU1zN3NXbU15UmJqdjYzcWJXcXJkZw?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "malpensa24",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T17:16:11+01:00",
       "date": "2026-12-04"
     }
   ]
