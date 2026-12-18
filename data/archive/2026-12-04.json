@@ -1,19 +1,8 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-18T18:51:52.465098+01:00",
+  "updated_at": "2026-12-18T23:09:31.815562+01:00",
   "count": 26,
   "articles": [
-    {
-      "id": "62d7625d77864d02",
-      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFFycHliWHJHVUd1enQtN1V0UE5DMDFzb2tKZk1tWXVLb2FqbGVTVTJWSFh2cEZDaGd4VG5nTnE4RE9PeVRsQzFQLTVBQTJ1QnJSZE5aOGdlZE9iekY5NkxYWFA2SGJ5bzhrTElKbHFSWUJ5MlhrWGpVV2tsM2l2ZTYzaDhUd3lSdmZkWndGNmQtOGhhc2haVURR0gGfAUFVX3lxTE9qNlJlMUFxR2JDcFlJNFYwOXhEajkzOVA3RlRiZTJiZTQteDdSYXBoQ01qR0h3NzJIR3hpQkI4NXhsSFFaRW5YMDVGQzBBTklyeTE1TGxIcUk3MTN2WjgyUmxLTEEzaGNsdG5xU1otUzE1RXk1WUFra0NobDNpX0JwOXdrbVJ5enVWTGpzOUE3c3NxWjJaSHVpblBLRDd4QQ?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "ticino politica",
-      "category": "Frontalieri",
-      "published_at": "2026-12-04T23:59:45+01:00",
-      "date": "2026-12-04"
-    },
     {
       "id": "b9eafbba14b4ea71",
       "title": "Varese - Frontalieri con figli, dal 2027 buste paga più leggere: Massarenti (UDC) chiede un confronto tra Italia e Svizzera - - Varese News",
@@ -241,6 +230,17 @@
       "summary": "",
       "image": "",
       "source": "Varese7Press",
+      "category": "Frontalieri",
+      "published_at": "2026-12-04T09:00:00+01:00",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "62d7625d77864d02",
+      "title": "Ticino e Lombardia firmano una lettera d'intenti sui ristorni dei lavoratori frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFFycHliWHJHVUd1enQtN1V0UE5DMDFzb2tKZk1tWXVLb2FqbGVTVTJWSFh2cEZDaGd4VG5nTnE4RE9PeVRsQzFQLTVBQTJ1QnJSZE5aOGdlZE9iekY5NkxYWFA2SGJ5bzhrTElKbHFSWUJ5MlhrWGpVV2tsM2l2ZTYzaDhUd3lSdmZkWndGNmQtOGhhc2haVURR0gGfAUFVX3lxTE9qNlJlMUFxR2JDcFlJNFYwOXhEajkzOVA3RlRiZTJiZTQteDdSYXBoQ01qR0h3NzJIR3hpQkI4NXhsSFFaRW5YMDVGQzBBTklyeTE1TGxIcUk3MTN2WjgyUmxLTEEzaGNsdG5xU1otUzE1RXk1WUFra0NobDNpX0JwOXdrbVJ5enVWTGpzOUE3c3NxWjJaSHVpblBLRDd4QQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "ticino politica",
       "category": "Frontalieri",
       "published_at": "2026-12-04T09:00:00+01:00",
       "date": "2026-12-04"
