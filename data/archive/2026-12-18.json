@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T23:09:31.815562+01:00",
-  "count": 61,
+  "updated_at": "2026-12-19T13:34:49.235527+01:00",
+  "count": 62,
   "articles": [
     {
       "id": "3a288892a20d2ac9",
@@ -363,7 +363,7 @@
       "image": "",
       "source": "laRegione",
       "category": "Frontalieri",
-      "published_at": "2026-12-18T16:31:41+01:00",
+      "published_at": "2026-12-18T16:29:00+01:00",
       "date": "2026-12-18"
     },
     {
@@ -539,7 +539,7 @@
       "image": "",
       "source": "La Prealpina",
       "category": "Frontalieri",
-      "published_at": "2026-12-18T11:39:59+01:00",
+      "published_at": "2026-12-18T11:40:00+01:00",
       "date": "2026-12-18"
     },
     {
@@ -594,7 +594,18 @@
       "image": "",
       "source": "blue News",
       "category": "Frontalieri",
-      "published_at": "2026-12-18T11:11:58+01:00",
+      "published_at": "2026-12-18T11:10:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "e344b8f412e482a7",
+      "title": "Ristorni, il Ticino sblocca i 50 milioni",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbi04VHU4U292UGZVWWpGSTRDNWdFRzMxTmxLNWZ3YjVFcl9tMWhJdDFVRnpBMC14VkkxdU95VWRiMWRIdGFMNnFEV3F3Rk9ieDRtS0pPODNCazIxMHh3OXdTSnBrSWFTNGt6MkZ3aXlmQkFkY05LcUp3Z0pjRzREUEFMWEVDall2VGNvWFZDUzFuUQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Ticinonline",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:09:00+01:00",
       "date": "2026-12-18"
     },
     {
