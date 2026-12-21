@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-20T22:45:10.580304+01:00",
+  "updated_at": "2026-12-21T16:51:16.139694+01:00",
   "count": 62,
   "articles": [
     {
@@ -367,17 +367,6 @@
       "date": "2026-12-18"
     },
     {
-      "id": "fc3c7d7e572d2241",
-      "title": "Ristorni dei frontalieri, il Ticino sblocca e versa 50 milioni",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlpuQXl6ZkJkNVdQNC1wMW5iaW8xdmRRYWZYSExvVTFLb2otU3NMaUxWT2J3YklXZG5GWXIxOTAwbzdtTnRWdE40ZF9sd213QUZtRVdEZXJWRWtrbVdIdGJ1M1NTbnRPRENYU2FPbzEzbnBBeWUtWlcyVnhJcmNmX0xvd1VUX1pKQW5UNlVmUHpYQmQ0X01NX1Z3LUhKdG1UU1dfN0MtbzJSTmlWYzJfbTluZE5USDFRMGNzQmk5WGcwZGto?oc=5",
-      "summary": "",
-      "image": "",
-      "source": "RSI",
-      "category": "Frontalieri",
-      "published_at": "2026-12-18T16:22:14+01:00",
-      "date": "2026-12-18"
-    },
-    {
       "id": "c7617f07f72119b1",
       "title": "Rimborso 730 senza sostituto, a dicembre gli accrediti del Fisco",
       "url": "https://www.pmi.it/impresa/contabilita-e-fisco/430817/rimborso-730-senza-sostituto-tutti-i-modi-per-averlo-subito.html",
@@ -595,6 +584,17 @@
       "source": "blue News",
       "category": "Frontalieri",
       "published_at": "2026-12-18T11:10:00+01:00",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "fc3c7d7e572d2241",
+      "title": "Ristorni dei frontalieri, il Ticino sblocca e versa 50 milioni",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlpuQXl6ZkJkNVdQNC1wMW5iaW8xdmRRYWZYSExvVTFLb2otU3NMaUxWT2J3YklXZG5GWXIxOTAwbzdtTnRWdE40ZF9sd213QUZtRVdEZXJWRWtrbVdIdGJ1M1NTbnRPRENYU2FPbzEzbnBBeWUtWlcyVnhJcmNmX0xvd1VUX1pKQW5UNlVmUHpYQmQ0X01NX1Z3LUhKdG1UU1dfN0MtbzJSTmlWYzJfbTluZE5USDFRMGNzQmk5WGcwZGto?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "RSI",
+      "category": "Frontalieri",
+      "published_at": "2026-12-18T11:09:00+01:00",
       "date": "2026-12-18"
     },
     {
