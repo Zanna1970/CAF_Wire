@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T15:05:38.841031+01:00",
-  "count": 37,
+  "updated_at": "2026-12-23T20:16:45.803679+01:00",
+  "count": 38,
   "articles": [
     {
       "id": "bad8cbceaa982c02",
@@ -11,7 +11,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.199289+01:00",
+      "published_at": "2026-12-23T20:16:50.481094+01:00",
       "date": "2026-12-23"
     },
     {
@@ -22,7 +22,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.198905+01:00",
+      "published_at": "2026-12-23T20:16:50.480539+01:00",
       "date": "2026-12-23"
     },
     {
@@ -33,7 +33,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.198079+01:00",
+      "published_at": "2026-12-23T20:16:50.479449+01:00",
       "date": "2026-12-23"
     },
     {
@@ -44,7 +44,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.197864+01:00",
+      "published_at": "2026-12-23T20:16:50.479189+01:00",
       "date": "2026-12-23"
     },
     {
@@ -55,18 +55,18 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.196405+01:00",
+      "published_at": "2026-12-23T20:16:50.477318+01:00",
       "date": "2026-12-23"
     },
     {
       "id": "39815a8f78945492",
       "title": "Compensazioni F24 dal 2027 divieto con debiti superiori a 30000 euro",
       "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4982-compensazioni-f24-dal-2027-divieto-con-debiti-superiori-a-30000-euro.html",
-      "summary": "La Legge di Bilancio 2027 riduce ulteriormente la soglia dei debiti scaduti che impedisce la compensazione dei crediti fiscali. Dal 1° luglio nuove condizioni anche per le rateizza",
+      "summary": "Hai crediti fiscali ma anche debito con il Fisco? Dal 2027 potrebbe cambiare tutto attenzione alla soglia dei 30.000 euro, per tutti i contribuenti",
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T15:05:44.195898+01:00",
+      "published_at": "2026-12-23T20:16:50.476715+01:00",
       "date": "2026-12-23"
     },
     {
@@ -77,7 +77,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.691323+01:00",
+      "published_at": "2026-12-23T20:16:49.677689+01:00",
       "date": "2026-12-23"
     },
     {
@@ -88,7 +88,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.691086+01:00",
+      "published_at": "2026-12-23T20:16:49.677373+01:00",
       "date": "2026-12-23"
     },
     {
@@ -99,7 +99,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.690201+01:00",
+      "published_at": "2026-12-23T20:16:49.676269+01:00",
       "date": "2026-12-23"
     },
     {
@@ -110,7 +110,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.689699+01:00",
+      "published_at": "2026-12-23T20:16:49.675620+01:00",
       "date": "2026-12-23"
     },
     {
@@ -121,7 +121,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.688565+01:00",
+      "published_at": "2026-12-23T20:16:49.674173+01:00",
       "date": "2026-12-23"
     },
     {
@@ -132,7 +132,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.687870+01:00",
+      "published_at": "2026-12-23T20:16:49.673228+01:00",
       "date": "2026-12-23"
     },
     {
@@ -143,7 +143,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.686626+01:00",
+      "published_at": "2026-12-23T20:16:49.670877+01:00",
       "date": "2026-12-23"
     },
     {
@@ -154,7 +154,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.686328+01:00",
+      "published_at": "2026-12-23T20:16:49.670476+01:00",
       "date": "2026-12-23"
     },
     {
@@ -165,7 +165,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.685136+01:00",
+      "published_at": "2026-12-23T20:16:49.669003+01:00",
       "date": "2026-12-23"
     },
     {
@@ -176,7 +176,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.684807+01:00",
+      "published_at": "2026-12-23T20:16:49.668552+01:00",
       "date": "2026-12-23"
     },
     {
@@ -187,7 +187,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.683855+01:00",
+      "published_at": "2026-12-23T20:16:49.667337+01:00",
       "date": "2026-12-23"
     },
     {
@@ -198,7 +198,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.683640+01:00",
+      "published_at": "2026-12-23T20:16:49.667048+01:00",
       "date": "2026-12-23"
     },
     {
@@ -209,7 +209,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.682511+01:00",
+      "published_at": "2026-12-23T20:16:49.665655+01:00",
       "date": "2026-12-23"
     },
     {
@@ -220,7 +220,106 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.681181+01:00",
+      "published_at": "2026-12-23T20:16:49.664006+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "0f55d072697c6c54",
+      "title": "Circolare numero 79 del 24-07-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.circolare-numero-79-del-24-07-2026_15332.html",
+      "summary": "Disciplina del cumulo delle pensioni con il compenso spettante ai magistrati onorari",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.514892+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "a7cd3058bc97fcf3",
+      "title": "Circolare numero 99 del 11-09-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.09.circolare-numero-99-del-11-09-2026_15370.html",
+      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale rappresentativa dei medici convenzionati esterni incaricati di assolvere alle attività relative alla invalidità civile e alle altre attività medico legali in materia previdenziale e assistenziale di...",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.509258+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "c7268c847edf6d5c",
+      "title": "Circolare numero 107 del 20-10-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.10.circolare-numero-107-del-20-10-2026_16396.html",
+      "summary": "Pensione in regime di cumulo ai sensi della legge 24 dicembre 2012, n. 228, come modificata dalla legge 11 dicembre 2016, n. 232. Valutazione dei periodi assicurativi esteri",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.507320+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "7f84a2aa3d9e010d",
+      "title": "Circolare numero 109 del 02-11-2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
+      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
+      "image": "",
+      "source": "INPS · Circolari",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.506748+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "10b9c96ed2b265bb",
+      "title": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.465003+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "6260bce1b10ae771",
+      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.462896+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "f43c36c004146479",
+      "title": "Assegno sociale: nuova funzionalità nel servizio",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-sociale-nuova-funzionalit-nel-servizio.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.462362+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "a0e6fe456f1bf5b3",
+      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
+      "summary": "",
+      "image": "",
+      "source": "INPS · News",
+      "category": "INPS & Lavoro",
+      "published_at": "2026-12-23T20:16:49.462053+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "40340f32edf2b6e1",
+      "title": "Intesa tra Lombardia e Cantone Ticino sui ristorni dei frontalieri: via libera al tavolo tecnico",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVGpTMHJJYVBpLURPd1JuX0UweHpraEVmVDh5V0llMzZ6eUNWUkZfd0hjQmRmR0tmT0pUUkUzd0JaaDJEVDkwcTNBQ2dSN0xtTlJLcG9lZzQtQ3BWSnRXeXY0TGdDZXpLU1B4aW1kM2lQM2JNSFZLSy1OclBBSHRpQXdwYUZ5Y1BiWVRneDd2b3pvbjRJV01jYVFYYmtFV2NLRmR3TkVLbHNSMlJna2hkTmQza0xxYXJnRGxURVNrZm9oSWhORWVnSmdPQjF3QQ?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Aise.it - Agenzia Internazionale Stampa Estero",
+      "category": "Frontalieri",
+      "published_at": "2026-12-23T16:10:00+01:00",
       "date": "2026-12-23"
     },
     {
@@ -232,94 +331,6 @@
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
       "published_at": "2026-12-23T15:05:42.646419+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "0f55d072697c6c54",
-      "title": "Circolare numero 79 del 24-07-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.07.circolare-numero-79-del-24-07-2026_15332.html",
-      "summary": "Disciplina del cumulo delle pensioni con il compenso spettante ai magistrati onorari",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.645815+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "a7cd3058bc97fcf3",
-      "title": "Circolare numero 99 del 11-09-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.09.circolare-numero-99-del-11-09-2026_15370.html",
-      "summary": "Convenzione fra l'INPS e l’Organizzazione sindacale rappresentativa dei medici convenzionati esterni incaricati di assolvere alle attività relative alla invalidità civile e alle altre attività medico legali in materia previdenziale e assistenziale di...",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.641268+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "c7268c847edf6d5c",
-      "title": "Circolare numero 107 del 20-10-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.10.circolare-numero-107-del-20-10-2026_16396.html",
-      "summary": "Pensione in regime di cumulo ai sensi della legge 24 dicembre 2012, n. 228, come modificata dalla legge 11 dicembre 2016, n. 232. Valutazione dei periodi assicurativi esteri",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.639705+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "7f84a2aa3d9e010d",
-      "title": "Circolare numero 109 del 02-11-2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/atti/circolari-messaggi-e-normativa/dettaglio.circolari-e-messaggi.2026.11.circolare-numero-109-del-02-11-2026_16404.html",
-      "summary": "Cessione fino a un quinto della pensione e traslazione sulla pensione della cessione del quinto dello stipendio. Quadro riepilogativo delle indicazioni e delle direttive applicabili all’INPS quale terzo debitore ceduto",
-      "image": "",
-      "source": "INPS · Circolari",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.639010+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "10b9c96ed2b265bb",
-      "title": "Date e scadenze per ADI, AUU e Carta \"Dedicata a te\" a dicembre 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.date-e-scadenze-per-adi-auu-e-carta-dedicata-a-te-a-dicembre-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.599880+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "6260bce1b10ae771",
-      "title": "Assegno unico e universale: l’Osservatorio con i dati di ottobre 2026",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-unico-e-universale-l-osservatorio-con-i-dati-di-ottobre-2026.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.598336+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "f43c36c004146479",
-      "title": "Assegno sociale: nuova funzionalità nel servizio",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.assegno-sociale-nuova-funzionalit-nel-servizio.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.597930+01:00",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "a0e6fe456f1bf5b3",
-      "title": "Pensionati: il cedolino di pensione di gennaio 2027",
-      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.12.pensionati-il-cedolino-di-pensione-di-gennaio-2027.html",
-      "summary": "",
-      "image": "",
-      "source": "INPS · News",
-      "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T15:05:42.597675+01:00",
       "date": "2026-12-23"
     },
     {
