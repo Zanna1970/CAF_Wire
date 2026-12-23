@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T00:17:06.976099+01:00",
-  "count": 27,
+  "updated_at": "2026-12-23T15:05:38.841031+01:00",
+  "count": 37,
   "articles": [
     {
       "id": "bad8cbceaa982c02",
@@ -11,7 +11,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T00:17:13.871033+01:00",
+      "published_at": "2026-12-23T15:05:44.199289+01:00",
       "date": "2026-12-23"
     },
     {
@@ -22,7 +22,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T00:17:13.870650+01:00",
+      "published_at": "2026-12-23T15:05:44.198905+01:00",
       "date": "2026-12-23"
     },
     {
@@ -33,7 +33,7 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T00:17:13.869872+01:00",
+      "published_at": "2026-12-23T15:05:44.198079+01:00",
       "date": "2026-12-23"
     },
     {
@@ -44,7 +44,29 @@
       "image": "",
       "source": "FISCOeTASSE",
       "category": "Fisco & Prassi",
-      "published_at": "2026-12-23T00:17:13.869628+01:00",
+      "published_at": "2026-12-23T15:05:44.197864+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "db90426866ff4c64",
+      "title": "Due anni per detrarre lIVA ma portare al 2026 le fatture arrivate nel 2027 un rischio",
+      "url": "https://www.fiscoetasse.com/approfondimenti/17594-due-anni-per-detrarre-liva-ma-portare-al-2026-le-fatture-arrivate-nel-2027-e-un-rischio.html",
+      "summary": "Assonime difende la detrazione nell’anno dell’acquisto, la sentenza C-167/26 RX la rende contestabile: quali scadenze seguire e come tutelarsi",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T15:05:44.196405+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "39815a8f78945492",
+      "title": "Compensazioni F24 dal 2027 divieto con debiti superiori a 30000 euro",
+      "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4982-compensazioni-f24-dal-2027-divieto-con-debiti-superiori-a-30000-euro.html",
+      "summary": "La Legge di Bilancio 2027 riduce ulteriormente la soglia dei debiti scaduti che impedisce la compensazione dei crediti fiscali. Dal 1° luglio nuove condizioni anche per le rateizza",
+      "image": "",
+      "source": "FISCOeTASSE",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T15:05:44.195898+01:00",
       "date": "2026-12-23"
     },
     {
@@ -55,7 +77,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.111477+01:00",
+      "published_at": "2026-12-23T15:05:42.691323+01:00",
       "date": "2026-12-23"
     },
     {
@@ -66,7 +88,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.111256+01:00",
+      "published_at": "2026-12-23T15:05:42.691086+01:00",
       "date": "2026-12-23"
     },
     {
@@ -77,7 +99,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.110404+01:00",
+      "published_at": "2026-12-23T15:05:42.690201+01:00",
       "date": "2026-12-23"
     },
     {
@@ -88,7 +110,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.109913+01:00",
+      "published_at": "2026-12-23T15:05:42.689699+01:00",
       "date": "2026-12-23"
     },
     {
@@ -99,7 +121,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.108821+01:00",
+      "published_at": "2026-12-23T15:05:42.688565+01:00",
       "date": "2026-12-23"
     },
     {
@@ -110,7 +132,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.108171+01:00",
+      "published_at": "2026-12-23T15:05:42.687870+01:00",
       "date": "2026-12-23"
     },
     {
@@ -121,7 +143,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.106901+01:00",
+      "published_at": "2026-12-23T15:05:42.686626+01:00",
       "date": "2026-12-23"
     },
     {
@@ -132,7 +154,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.106601+01:00",
+      "published_at": "2026-12-23T15:05:42.686328+01:00",
       "date": "2026-12-23"
     },
     {
@@ -143,7 +165,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.105437+01:00",
+      "published_at": "2026-12-23T15:05:42.685136+01:00",
       "date": "2026-12-23"
     },
     {
@@ -154,7 +176,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.105110+01:00",
+      "published_at": "2026-12-23T15:05:42.684807+01:00",
       "date": "2026-12-23"
     },
     {
@@ -165,7 +187,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.104214+01:00",
+      "published_at": "2026-12-23T15:05:42.683855+01:00",
       "date": "2026-12-23"
     },
     {
@@ -176,7 +198,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.103996+01:00",
+      "published_at": "2026-12-23T15:05:42.683640+01:00",
       "date": "2026-12-23"
     },
     {
@@ -187,7 +209,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.102875+01:00",
+      "published_at": "2026-12-23T15:05:42.682511+01:00",
       "date": "2026-12-23"
     },
     {
@@ -198,7 +220,7 @@
       "image": "",
       "source": "INPS · Messaggi",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.101597+01:00",
+      "published_at": "2026-12-23T15:05:42.681181+01:00",
       "date": "2026-12-23"
     },
     {
@@ -209,7 +231,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.054045+01:00",
+      "published_at": "2026-12-23T15:05:42.646419+01:00",
       "date": "2026-12-23"
     },
     {
@@ -220,7 +242,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.053094+01:00",
+      "published_at": "2026-12-23T15:05:42.645815+01:00",
       "date": "2026-12-23"
     },
     {
@@ -231,7 +253,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.046068+01:00",
+      "published_at": "2026-12-23T15:05:42.641268+01:00",
       "date": "2026-12-23"
     },
     {
@@ -242,7 +264,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.044385+01:00",
+      "published_at": "2026-12-23T15:05:42.639705+01:00",
       "date": "2026-12-23"
     },
     {
@@ -253,7 +275,7 @@
       "image": "",
       "source": "INPS · Circolari",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:12.043815+01:00",
+      "published_at": "2026-12-23T15:05:42.639010+01:00",
       "date": "2026-12-23"
     },
     {
@@ -264,7 +286,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:11.986555+01:00",
+      "published_at": "2026-12-23T15:05:42.599880+01:00",
       "date": "2026-12-23"
     },
     {
@@ -275,7 +297,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:11.985039+01:00",
+      "published_at": "2026-12-23T15:05:42.598336+01:00",
       "date": "2026-12-23"
     },
     {
@@ -286,7 +308,7 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:11.984632+01:00",
+      "published_at": "2026-12-23T15:05:42.597930+01:00",
       "date": "2026-12-23"
     },
     {
@@ -297,7 +319,95 @@
       "image": "",
       "source": "INPS · News",
       "category": "INPS & Lavoro",
-      "published_at": "2026-12-23T00:17:11.984380+01:00",
+      "published_at": "2026-12-23T15:05:42.597675+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "156eacefbe41308b",
+      "title": "Intesa tra Regione Lombardia e Ticino sui ristorni dei frontalieri",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVjJSczduVWpKNTN5ZHN5SXlZdThEUVlOb1FjcVlHbHZORFp5SXZPaEQzM2dmdGQ1Q1NQdDUyY3hyR0VuQVY5UjltcVk2MDV2RnFFQzF5eUZScEk5QzBvbHprWGZsZ3B6T241OVlvU3pYOVlGRERtMXdsVl9Id3U5OUJPZm1yQ1paVHU4cDlkSkkta2ZIMHJqLVh2V1FnQnJLYjhuN05PaFV5dG5FVXRaOFJGMA?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "Strade & Autostrade",
+      "category": "Frontalieri",
+      "published_at": "2026-12-23T12:47:16+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "7f85b6bfb1d4e392",
+      "title": "Transito ai ruoli civili, con la pensione privilegiata gli anni non si sommano",
+      "url": "https://www.pmi.it/pubblica-amministrazione/pubblico-impiego/esperto/504064/transito-ruoli-civili-pensione-privilegiata.html",
+      "summary": "Sono un ex ispettore della Guardia di finanza in fase di transito ai ruoli civili del MEF. Con 27 anni di servizio e quasi 49 di età, se chiedo pensione privilegiata (visto che ho una causa di servizio in tabella A 8^ categoria), al raggiungimento dei 67...",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T09:30:24+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "7a9bfd82620db994",
+      "title": "Sollecito RED INPS a 785mila pensionati: quattordicesima a rischio",
+      "url": "https://www.pmi.it/economia/lavoro/478374/campagna-red-al-via-per-i-pensionati-istruzioni-e-scadenze-inps.html",
+      "summary": "Solleciti RED sui redditi 2024: la lettera INPS indica chi deve rispondere entro il 1° marzo 2027, anche il solo coniuge. Per il 2025 serve un secondo invio",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T09:07:22+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "d72f01858955162a",
+      "title": "Bonus prima casa in nuda proprietà: recupero parziale con la cessione di quote",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/275798/agevolazioni-prima-casa-anche-con-nuda-proprieta.html",
+      "summary": "La prima casa in nuda proprietà dà diritto al credito d'imposta sul riacquisto, limitato alle quote della vecchia casa cedute entro un anno: calcolo e rischi",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T09:00:34+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "22ebdd0cd5067235",
+      "title": "Dichiarazione dei redditi 2027: online tutti i modelli con le novità IRPEF e flat tax",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/484322/modelli-dichiarazione-dei-redditi.html",
+      "summary": "Nelle bozze di 730, Redditi, CU e IVA la scelta sulla tassazione di aumenti, notturni e festivi, i limiti agli affitti brevi e le regole per autonomi e imprese",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T08:00:23+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "9f4f68fadc1b0b36",
+      "title": "Manovra 2027 approvata alla Camera: novità su fisco, pensioni, casa e lavoro",
+      "url": "https://www.pmi.it/economia/mercati/498637/manovra-2027.html",
+      "summary": "Legge di Bilancio 2027 al Senato dopo la nota di variazioni: tutte le misure, da Quota 64 allo sconto IRPEF under 30, forfettari, bonus mamme, casa e imprese",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T07:00:37+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "852a9214490ae108",
+      "title": "Carta d’identità cartacea, stop rinviato a fine 2027 dal Milleproroghe",
+      "url": "https://www.pmi.it/tecnologia/prodotti-e-servizi-ict/480994/carta-didentita-cartacea-cie.html",
+      "summary": "La carta d’identità cartacea ha undici mesi in più in uffici pubblici, banche e Poste: esclusi viaggi all’estero, nuovi contratti, SPID e firma digitale",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-23T06:47:33+01:00",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "44d21ae4af8e2f1e",
+      "title": "Interpello: Comunicazione all'Anagrafe Tributaria ex art. 7, comma 13, d.P.R. n. 605 del 1973 – Esonero emissione CU ex art.4, comma 6–septies, d.P.R. n. 322 del 1998 – Professionisti sanitari in regime...",
+      "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/10506778/Risposta+n.+258_2026/0fc01622-1db8-8c11-c845-b756d954b0f7",
+      "summary": "",
+      "image": "",
+      "source": "Agenzia Entrate · Normativa e Prassi",
+      "category": "Agenzia Entrate",
+      "published_at": "2026-12-23T01:00:00+01:00",
       "date": "2026-12-23"
     }
   ]
