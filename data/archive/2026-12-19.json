@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-25T15:06:07.004263+01:00",
-  "count": 32,
+  "updated_at": "2026-12-25T19:57:55.878304+01:00",
+  "count": 33,
   "articles": [
     {
       "id": "3a288892a20d2ac9",
@@ -331,6 +331,17 @@
       "source": "La Provincia di Como",
       "category": "Frontalieri",
       "published_at": "2026-12-19T17:00:50+01:00",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "17625127f2173735",
+      "title": "RISTORNI FRONTALIERI, AZIONE: “UN PRIMO PASSO, RAPPORTI DA COSTRUIRE”",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWlIUzJaNlJTQ0RoUWdNUWpRUy1CR3UycHB1ZDJfaDdQTkhaOVJKbDlyUWxDS2pmckdZUEtTZHlJOS1lVG04bTRIX01QaER4cFdJazRLT1ZURmtWM0gyQ1g4VjFOUEF4YjAzbWpKZS1UWjh6OVBNV2w5WHF6UjlDdDBHNmRndGg1Y282c0dJTFFmMW45OGZ1S2c1LVhrMy0yd2tlaExMaw?oc=5",
+      "summary": "",
+      "image": "",
+      "source": "LeccoNews",
+      "category": "Frontalieri",
+      "published_at": "2026-12-19T10:43:00+01:00",
       "date": "2026-12-19"
     },
     {
