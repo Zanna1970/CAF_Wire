@@ -1,8 +1,30 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-26T00:03:04.299508+01:00",
-  "count": 30,
+  "updated_at": "2026-12-26T14:29:13.200945+01:00",
+  "count": 32,
   "articles": [
+    {
+      "id": "5a25de0d910c996d",
+      "title": "Il Decreto Bollette 2027 è legge: in dettaglio chi risparmia su luce e gas",
+      "url": "https://www.pmi.it/impresa/normativa/505508/decreto-bollette-2027.html",
+      "summary": "Via libera definitivo della Camera: luce meno cara con il contratto variabile, oneri del gas ridotti per tutti e sconto con ISEE. La simulazione dei risparmi",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-25T22:00:58+01:00",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "2c418df093d21355",
+      "title": "Forfettari senza fattura elettronica, quando i sanitari evitano la CU",
+      "url": "https://www.pmi.it/impresa/contabilita-e-fisco/295185/minimi-e-forfettari-obblighi-cu-e-770.html",
+      "summary": "Assicurazioni esonerate dalla CU se il professionista è tenuto all’invio al Sistema TS. Obbligo confermato per medici SSN e produttori assicurativi",
+      "image": "",
+      "source": "PMI.it",
+      "category": "Fisco & Prassi",
+      "published_at": "2026-12-25T21:40:46+01:00",
+      "date": "2026-12-25"
+    },
     {
       "id": "bad8cbceaa982c02",
       "title": "Assegno sociale 2027 dal 4 gennaio controlli sui redditi in domanda",
